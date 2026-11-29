@@ -1,0 +1,278 @@
+{
+  "updated": "2026-11-29T14:01+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25441.2,
+      "unit": "Pkt.",
+      "change_pct": 0.9,
+      "history": [
+        25463.8,
+        24802.8,
+        25337.3,
+        25017.8,
+        24702.1,
+        25215.5,
+        25441.2
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26726.4,
+      "unit": "Pkt.",
+      "change_pct": 2.61,
+      "history": [
+        27116.3,
+        26517.1,
+        25029.0,
+        26746.1,
+        26214.2,
+        26046.9,
+        26726.4
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7297.5,
+      "unit": "Pkt.",
+      "change_pct": 1.6,
+      "history": [
+        7323.6,
+        7175.8,
+        6910.4,
+        7237.2,
+        7201.1,
+        7182.8,
+        7297.5
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.8,
+      "unit": "$",
+      "change_pct": -4.02,
+      "history": [
+        92.0,
+        92.6,
+        89.4,
+        91.4,
+        94.6,
+        90.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3668.5,
+      "unit": "$",
+      "change_pct": 3.75,
+      "history": [
+        3685.5,
+        3515.4,
+        3651.4,
+        3561.9,
+        3535.8,
+        3668.5
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0972,
+      "unit": "",
+      "change_pct": 0.02,
+      "history": [
+        1.0972,
+        1.097,
+        1.0972,
+        1.0908,
+        1.0962,
+        1.097,
+        1.0972
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
+    "text": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
+    "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
+        "text": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wie der geplante Spritpreisdeckel aussehen soll",
+        "text": "Zu Silvester endet der \"Tankrabatt\". Er soll ab dem 4. Januar durch einen Spritpreisdeckel ersetzt werden, also eine Preis-Obergrenze an den Zapfsäulen. Allerdings begrenzt und mit Ausnahmen. Was ist konkret geplant?",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
+        "text": "Hat es sich gelohnt, im vergangenen Winter die Heizung herunterzudrehen? Das erfahren viele Mieter mit der Heizkostenabrechnung. Falls trotzdem eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen. Von J. Sagmeister und M. Wenzel.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+        "text": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
+        "link": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
+        "text": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Beach-Boys-Mitgründer Mike Love ist tot",
+        "text": "Mit dem Sound von Sommer, Strand und guter Laune sind die Beach Boys von der US-Westküste in den 1960er-Jahren berühmt geworden. Nun ist der Mitgründer der Band, Mike Love, im Alter von 85 Jahren gestorben.",
+        "link": "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+        "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+        "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+        "text": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
+        "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
+        "text": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
+        "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+        "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
+        "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+        "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
+        "text": "Bei erneuten Protesten in Albanien ist es zu Zusammenstößen zwischen Demonstrierenden und der Polizei gekommen. Der Unmut richtet sich seit Monaten gegen Großinvestoren und vermeintlich korrupte Politiker.",
+        "link": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission bereitet vorübergehende Flexibilität für Plug-in-Hybrid-Elektrofahrzeuge vor",
+        "text": "European Commission Pressemitteilung Brussels, 28 Nov 2026 Die Europäische Kommission konsultiert heute den Technischen Ausschuss für Kraftfahrzeuge (TCMV), der sich aus Vertretern der Mitgliedstaaten zusammensetzt, zu Änderungen der Typgenehmigungsvorschriften (Euro 6 und Euro 7",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2604"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Keynote speech by Commissioner Albuquerque at the Training Day' of the 10th Anniversary of the ECB Simulation Conference for University Students",
+        "text": "European Commission Speech Online, 27 Nov 2026 Good morning, everyone.\nI am delighted to join you for the opening of the 10th ECB Simulation Conference.\nLet me begin by congratulating the organisers on a dec...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2613"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Daily News 27 / 11 / 2026",
+        "text": "European Commission Daily news Brussels, 27 Nov 2026 Commission unconditionally approves Deutsche Börse's acquisition of Allfunds\nThe European Commission has unconditionally approved, under the EU Merger Regulatio...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2609"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commission unconditionally approves Deutsche Börse's acquisition of Allfunds",
+        "text": "European Commission Press release Brussels, 27 Nov 2026 The European Commission has unconditionally approved, under the EU Merger Regulation, the proposed acquisition by Deutsche Börse of Allfunds.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2592"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Erklärung von Präsidentin von der Leyen mit dem Präsidenten Costa nach der außerordentlichen Tagung des Europäischen Rates vom November 2026",
+        "text": "European Commission Erklärung Brussels, 27 Nov 2026 Guten Abend.\nWir hatten einen langen Tag voller informativer Gespräche. Zunächst möchte ich Ihnen, António, für Ihre Bemühungen danken, uns einer Einigung über ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2603"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Speech by Commissioner Marta Kos at the Albanian National Council for European Integration",
+        "text": "European Commission Speech Tirana, 26 Nov 2026 Dear Members of Parliament,  \nDear representatives of civil society,  \nLadies and Gentlemen,  \nIt is a pleasure and honour to be with you today.  \nThis Council ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2602"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Schnäppchenjagd an der Börse",
+        "text": "Dank starker US-Börsen am Black Friday kann auch der DAX seine Erholung fortsetzen. Nach einer tiefroten Vorwoche geht er am Ende versöhnlich ins Wochenende. Vor allem Technologie-Werte steigen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Breakpoint: Creepy Functions",
+      "text": "Alt genug?    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Andrey KMisstrauen gegenüber staatlichen Überwachungsfunktionen ist eine demokratische Notwendigkeit. Manche Werkzeuge sollte man dem Staat gar nicht erst in die Hand geben. Das zeigt sich besonders an den gepla",
+      "link": "https://netzpolitik.org/2026/breakpoint-creepy-functions/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 48: Die Woche, in der zivilgesellschaftliche Projekte um ihre Existenz ringen",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 48. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 170.252 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-48-die-woche-in-der-zivilgesellschaftliche-projekte-um-ihre-existenz-ringen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KI-Kritik für Imbiss-Flyer: Im Auge des Betrachters",
+      "text": "Breites Angebot: Ein Kiosk wirbt mit KI generierter Schaufensterwerbung in Bremen-Neustadt.     –   : Lucas FiolaSich über ästhetisch fragwürdige, KI-generierte Imbissbuden-Flyer zu echauffieren, ist leicht. Doch der Spott und die Häme treffen die Falschen. Ein Kommentar.",
+      "link": "https://netzpolitik.org/2026/ki-kritik-imbissbude-im-auge-des-betrachters/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
+      "text": "Die Prominenten warnen: „Das Überleben der Demokratien und die Lebensfähigkeit unseres Planeten stehen auf dem Spiel.“    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: fsefefs sefesfesfesfMehrere Nobelpreisträger und zahlreiche angesehene Wissenschaftler:innen aus der ga",
+      "link": "https://netzpolitik.org/2026/pariser-manifest-promi-wissenschaftler-schlagen-alarm-gegen-die-oligarchie/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Staatliche Werbung: Transparenz am unteren Limit",
+      "text": "Immer wieder schalten staatliche Stellen Werbung in Zeitungen und anderen Medien, wie hier die Bundesregierung in der Bild-Zeitung. Durch ein EU-Gesetz kann man jetzt recherchieren, wie viel Geld an wen fließt.    –   Alle Rechte vorbehalten: Imago / MiSDie EU verpflichtet staatl",
+      "link": "https://netzpolitik.org/2026/staatliche-werbung-transparenz-am-unteren-limit/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Hilfe für Kranke ohne Papiere: „Da hängt vielleicht das Leben einer schwangeren Frau dran“",
+      "text": "Nicht alle, die sie brauchen, bekommen ärztliche Beratung (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Vitaly GarievGeschätzt Hunderttausende Menschen in Deutschland können nicht einfach so zum Arzt gehen. Kostenfreie und anonyme Hilfe organisiert das Ne",
+      "link": "https://netzpolitik.org/2026/hilfe-fuer-kranke-ohne-papiere-da-haengt-vielleicht-das-leben-einer-schwangeren-frau-dran/"
+    }
+  ]
+}
