@@ -1,92 +1,92 @@
 {
-  "updated": "2026-11-29T14:01+00:00",
+  "updated": "2026-11-30T16:42+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25441.2,
+      "value": 25390.9,
       "unit": "Pkt.",
-      "change_pct": 0.9,
+      "change_pct": -0.2,
       "history": [
-        25463.8,
         24802.8,
         25337.3,
         25017.8,
         24702.1,
         25215.5,
-        25441.2
+        25441.2,
+        25390.9
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 26726.4,
+      "value": 26967.7,
       "unit": "Pkt.",
-      "change_pct": 2.61,
+      "change_pct": 0.9,
       "history": [
-        27116.3,
         26517.1,
         25029.0,
         26746.1,
         26214.2,
         26046.9,
-        26726.4
+        26726.4,
+        26967.7
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7297.5,
+      "value": 7326.7,
       "unit": "Pkt.",
-      "change_pct": 1.6,
+      "change_pct": 0.4,
       "history": [
-        7323.6,
         7175.8,
         6910.4,
         7237.2,
         7201.1,
         7182.8,
-        7297.5
+        7297.5,
+        7326.7
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 90.8,
+      "value": 88.8,
       "unit": "$",
-      "change_pct": -4.02,
+      "change_pct": -6.92,
       "history": [
-        92.0,
         92.6,
         89.4,
         91.4,
         94.6,
-        90.8
+        95.4,
+        88.8
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3668.5,
+      "value": 3657.5,
       "unit": "$",
-      "change_pct": 3.75,
+      "change_pct": 0.49,
       "history": [
-        3685.5,
         3515.4,
         3651.4,
         3561.9,
         3535.8,
-        3668.5
+        3639.6,
+        3657.5
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0972,
+      "value": 1.0872,
       "unit": "",
-      "change_pct": 0.02,
+      "change_pct": -0.91,
       "history": [
-        1.0972,
         1.097,
         1.0972,
         1.0908,
         1.0962,
         1.097,
-        1.0972
+        1.0972,
+        1.0872
       ]
     },
     "fed_rate": {
@@ -109,135 +109,147 @@
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
-    "text": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
-    "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html"
+    "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+    "text": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
-        "text": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html"
+        "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+        "text": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wie der geplante Spritpreisdeckel aussehen soll",
-        "text": "Zu Silvester endet der \"Tankrabatt\". Er soll ab dem 4. Januar durch einen Spritpreisdeckel ersetzt werden, also eine Preis-Obergrenze an den Zapfsäulen. Allerdings begrenzt und mit Ausnahmen. Was ist konkret geplant?",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html"
+        "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+        "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+        "link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
-        "text": "Hat es sich gelohnt, im vergangenen Winter die Heizung herunterzudrehen? Das erfahren viele Mieter mit der Heizkostenabrechnung. Falls trotzdem eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen. Von J. Sagmeister und M. Wenzel.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html"
+        "title": "Schweden: Kristersson wird wieder Ministerpräsident",
+        "text": "Seine Partei wurde nur zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
+        "link": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-        "text": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
-        "link": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html"
+        "title": "Mit Motivation zu guten Leistungen",
+        "text": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
-        "text": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
+        "title": "Preise und Steuern steigen - der Frust auch",
+        "text": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Beach-Boys-Mitgründer Mike Love ist tot",
-        "text": "Mit dem Sound von Sommer, Strand und guter Laune sind die Beach Boys von der US-Westküste in den 1960er-Jahren berühmt geworden. Nun ist der Mitgründer der Band, Mike Love, im Alter von 85 Jahren gestorben.",
-        "link": "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html"
+        "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
+        "text": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-        "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-        "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
+        "title": "USA melden Zerstörung von iranischer Seedrohne",
+        "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+        "link": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-        "text": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
-        "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html"
+        "title": "Israelische Siedler greifen Journalisten im Westjordanland an",
+        "text": "Erneut sind Journalisten im Westjordanland angegriffen worden. Zwei von ihnen arbeiten für deutsche Medien. Die Polizei hat Ermittlungen aufgenommen, doch der Auslandspresseverband befürchtet, dass die Täter davonkommen.",
+        "link": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-        "text": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
-        "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
+        "title": "Nordkoreas Machthaber Kim vor Besuch in China",
+        "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+        "link": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-        "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-        "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html"
+        "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+        "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-        "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-        "text": "Bei erneuten Protesten in Albanien ist es zu Zusammenstößen zwischen Demonstrierenden und der Polizei gekommen. Der Unmut richtet sich seit Monaten gegen Großinvestoren und vermeintlich korrupte Politiker.",
-        "link": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html"
+        "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+        "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Kommission bereitet vorübergehende Flexibilität für Plug-in-Hybrid-Elektrofahrzeuge vor",
-        "text": "European Commission Pressemitteilung Brussels, 28 Nov 2026 Die Europäische Kommission konsultiert heute den Technischen Ausschuss für Kraftfahrzeuge (TCMV), der sich aus Vertretern der Mitgliedstaaten zusammensetzt, zu Änderungen der Typgenehmigungsvorschriften (Euro 6 und Euro 7",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2604"
+        "title": "Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)",
+        "text": "European Commission Speech Brussels, 30 Nov 2026 Good afternoon. Today's agenda was indeed packed, so let me focus on the main things.\nBeginning with EU-U.S. trade relations, where our efforts to restore stabi...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
       },
       {
         "source": "EU-Kommission",
-        "title": "Keynote speech by Commissioner Albuquerque at the Training Day' of the 10th Anniversary of the ECB Simulation Conference for University Students",
-        "text": "European Commission Speech Online, 27 Nov 2026 Good morning, everyone.\nI am delighted to join you for the opening of the 10th ECB Simulation Conference.\nLet me begin by congratulating the organisers on a dec...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2613"
+        "title": "Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space",
+        "text": "European Commission Speech Brussels, 30 Nov 2026 Distinguished representatives of Europe's space industry,\nLadies and gentlemen,\n \nWelcome, and thank you for being here in Brussels for this second Implementati...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632"
       },
       {
         "source": "EU-Kommission",
-        "title": "Daily News 27 / 11 / 2026",
-        "text": "European Commission Daily news Brussels, 27 Nov 2026 Commission unconditionally approves Deutsche Börse's acquisition of Allfunds\nThe European Commission has unconditionally approved, under the EU Merger Regulatio...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2609"
+        "title": "Tägliche Nachrichten 30 / 11 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 30 Nov 2026 Kommission akzeptiert Verpflichtungen von Meta im Rahmen des Gesetzes über digitale Dienste zur Vereinfachung der Meldung illegaler Inhalte und zur Anfechtung d...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2625"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commission unconditionally approves Deutsche Börse's acquisition of Allfunds",
-        "text": "European Commission Press release Brussels, 27 Nov 2026 The European Commission has unconditionally approved, under the EU Merger Regulation, the proposed acquisition by Deutsche Börse of Allfunds.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2592"
+        "title": "Kommission gibt grünes Licht für Spaniens siebten und letzten Zahlungsantrag in Höhe von 25,9 Mrd. EUR im Rahmen von NextGenerationEU",
+        "text": "European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den siebten und letzten Zahlungsantrag Spaniens in Höhe von 25,9 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegeb",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2622"
       },
       {
         "source": "EU-Kommission",
-        "title": "Erklärung von Präsidentin von der Leyen mit dem Präsidenten Costa nach der außerordentlichen Tagung des Europäischen Rates vom November 2026",
-        "text": "European Commission Erklärung Brussels, 27 Nov 2026 Guten Abend.\nWir hatten einen langen Tag voller informativer Gespräche. Zunächst möchte ich Ihnen, António, für Ihre Bemühungen danken, uns einer Einigung über ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2603"
+        "title": "Kommission gibt Rumäniens Antrag auf Abschlusszahlung in Höhe von 6 Mrd. EUR im Rahmen von NextGenerationEU teilweise grünes Licht",
+        "text": "European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den sechsten und letzten Zahlungsantrag Rumäniens in Höhe von 6 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegebe",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2621"
       },
       {
         "source": "EU-Kommission",
-        "title": "Speech by Commissioner Marta Kos at the Albanian National Council for European Integration",
-        "text": "European Commission Speech Tirana, 26 Nov 2026 Dear Members of Parliament,  \nDear representatives of civil society,  \nLadies and Gentlemen,  \nIt is a pleasure and honour to be with you today.  \nThis Council ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2602"
+        "title": "Kommission gibt grünes Licht für Abschlusszahlungsantrag der Slowakei in Höhe von 647 Mio. EUR im Rahmen von NextGenerationEU",
+        "text": "European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den neunten und letzten Zahlungsantrag der Slowakei in Höhe von 647 Mio. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht ge",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2620"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: Schnäppchenjagd an der Börse",
-        "text": "Dank starker US-Börsen am Black Friday kann auch der DAX seine Erholung fortsetzen. Nach einer tiefroten Vorwoche geht er am Ende versöhnlich ins Wochenende. Vor allem Technologie-Werte steigen.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html"
+        "title": "Kurskapriolen im November: Von Höhenflügen und Abstürzen",
+        "text": "Mit dem November geht heute ein besonders wilder Börsenmonat zuende. Die Anleger erlebten eine wahre Achterbahnfahrt mit Kursrekorden und tiefen Abstürzen. Von Detlev Landmesser.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-rueckblick-november-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX legt vor Inflationsdaten zu",
+        "text": "Die Kurserholung am Aktienmarkt setzt sich zwar fort, aber das Tempo nimmt ab. Das Thema Geldpolitik wird in den kommenden Tagen immer wichtiger, heute stehen die deutschen Inflationsdaten an.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "SocialCard for asylum seekers: „It feels like a collective punishment“",
+      "text": "50 Euro in cash per month – the SocialCard does not allow for more than that in most German municipalities.    –   Alle Rechte vorbehalten: epdFlea markets, haircuts, the laundromat: Much of daily life still runs on cash. So how do refugees manage on €50 cash a month? A visit to ",
+      "link": "https://netzpolitik.org/2026/socialcard-for-asylum-seekers-it-feels-like-a-collective-punishment/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Bezahlkarte für Geflüchtete: „Es fühlt sich an wie eine Kollektivstrafe“",
+      "text": "50 Euro Bargeld im Monat – mehr erlaubt die Bezahlkarte in den meisten Kommunen nicht.    –   Alle Rechte vorbehalten: epdFlohmarkt, Friseur, Waschsalon: Vieles im Alltag läuft noch immer über Bargeld. Wie kommen Geflüchtete mit 50 Euro im Monat aus? Ein Besuch bei einer Gutschei",
+      "link": "https://netzpolitik.org/2026/bezahlkarte-fuer-gefluechtete-es-fuehlt-sich-an-wie-eine-kollektivstrafe/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Breakpoint: Creepy Functions",
@@ -261,18 +273,6 @@
       "title": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
       "text": "Die Prominenten warnen: „Das Überleben der Demokratien und die Lebensfähigkeit unseres Planeten stehen auf dem Spiel.“    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: fsefefs sefesfesfesfMehrere Nobelpreisträger und zahlreiche angesehene Wissenschaftler:innen aus der ga",
       "link": "https://netzpolitik.org/2026/pariser-manifest-promi-wissenschaftler-schlagen-alarm-gegen-die-oligarchie/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Staatliche Werbung: Transparenz am unteren Limit",
-      "text": "Immer wieder schalten staatliche Stellen Werbung in Zeitungen und anderen Medien, wie hier die Bundesregierung in der Bild-Zeitung. Durch ein EU-Gesetz kann man jetzt recherchieren, wie viel Geld an wen fließt.    –   Alle Rechte vorbehalten: Imago / MiSDie EU verpflichtet staatl",
-      "link": "https://netzpolitik.org/2026/staatliche-werbung-transparenz-am-unteren-limit/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Hilfe für Kranke ohne Papiere: „Da hängt vielleicht das Leben einer schwangeren Frau dran“",
-      "text": "Nicht alle, die sie brauchen, bekommen ärztliche Beratung (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Vitaly GarievGeschätzt Hunderttausende Menschen in Deutschland können nicht einfach so zum Arzt gehen. Kostenfreie und anonyme Hilfe organisiert das Ne",
-      "link": "https://netzpolitik.org/2026/hilfe-fuer-kranke-ohne-papiere-da-haengt-vielleicht-das-leben-einer-schwangeren-frau-dran/"
     }
   ]
 }
