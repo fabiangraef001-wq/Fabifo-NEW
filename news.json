@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T16:42+00:00",
+  "updated": "2026-12-01T23:37+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25390.9,
+      "value": 25373.7,
       "unit": "Pkt.",
-      "change_pct": -0.2,
+      "change_pct": -0.27,
       "history": [
         24802.8,
         25337.3,
@@ -13,80 +13,80 @@
         24702.1,
         25215.5,
         25441.2,
-        25390.9
+        25373.7
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 26967.7,
+      "value": 27523.8,
       "unit": "Pkt.",
-      "change_pct": 0.9,
+      "change_pct": 1.69,
       "history": [
-        26517.1,
         25029.0,
         26746.1,
         26214.2,
         26046.9,
         26726.4,
-        26967.7
+        27065.4,
+        27523.8
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7326.7,
+      "value": 7404.2,
       "unit": "Pkt.",
-      "change_pct": 0.4,
+      "change_pct": 0.81,
       "history": [
-        7175.8,
         6910.4,
         7237.2,
         7201.1,
         7182.8,
         7297.5,
-        7326.7
+        7344.7,
+        7404.2
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 88.8,
+      "value": 91.8,
       "unit": "$",
-      "change_pct": -6.92,
+      "change_pct": -4.08,
       "history": [
-        92.6,
         89.4,
         91.4,
         94.6,
         95.4,
-        88.8
+        95.7,
+        91.8
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3657.5,
+      "value": 3627.0,
       "unit": "$",
-      "change_pct": 0.49,
+      "change_pct": -1.06,
       "history": [
-        3515.4,
         3651.4,
         3561.9,
         3535.8,
         3639.6,
-        3657.5
+        3665.8,
+        3627.0
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0872,
+      "value": 1.0864,
       "unit": "",
-      "change_pct": -0.91,
+      "change_pct": -0.63,
       "history": [
-        1.097,
         1.0972,
         1.0908,
         1.0962,
         1.097,
         1.0972,
-        1.0872
+        1.0933,
+        1.0864
       ]
     },
     "fed_rate": {
@@ -105,174 +105,187 @@
     }
   },
   "ticker_relevant": [
-    "dax"
+    "dax",
+    "brent"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
-    "text": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html"
+    "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
+    "text": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler. Von S. Fritz.",
+    "link": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
-        "text": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html"
+        "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
+        "text": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler. Von S. Fritz.",
+        "link": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-        "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-        "link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html"
+        "title": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+        "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+        "link": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Schweden: Kristersson wird wieder Ministerpräsident",
-        "text": "Seine Partei wurde nur zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
-        "link": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html"
+        "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
+        "text": "Dass Ford die Produktion am Standort Köln einstellen will, sorgt in der Politik für Bestürzung. NRW-Wirtschaftsministerin Neubaur appellierte an die Verantwortung des Unternehmens - und sicherte den Beschäftigten Hilfe zu.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Mit Motivation zu guten Leistungen",
-        "text": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html"
+        "title": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+        "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
+        "link": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Preise und Steuern steigen - der Frust auch",
-        "text": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
-        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html"
+        "title": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?",
+        "text": "Ende 2027 will die SPD ein neues Grundsatzprogramm beschließen. Schon jetzt haben die Sozialdemokraten ein Papier mit 111 Thesen vorgelegt, das eine Debatte über den künftigen Kurs anstoßen soll - der die Partei nach links führen könnte.",
+        "link": "https://www.tagesschau.de/inland/spd-111-thesen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
-        "text": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html"
+        "title": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
+        "text": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier und Jens Gleisberg.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "USA melden Zerstörung von iranischer Seedrohne",
-        "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-        "link": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html"
+        "title": "Zwei mutmaßliche Russland-Spione in Bayern angeklagt",
+        "text": "Ihr Ziel soll ein Unternehmer aus Bayern gewesen sein, der Drohnen in die Ukraine liefert: Die Bundesanwaltschaft hat Anklage gegen zwei mutmaßliche Russland-Spione erhoben. Der Vorwurf lautet \"Vorbereitung einer geheimdienstlichen Tötungsoperation\".",
+        "link": "https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Israelische Siedler greifen Journalisten im Westjordanland an",
-        "text": "Erneut sind Journalisten im Westjordanland angegriffen worden. Zwei von ihnen arbeiten für deutsche Medien. Die Polizei hat Ermittlungen aufgenommen, doch der Auslandspresseverband befürchtet, dass die Täter davonkommen.",
-        "link": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html"
+        "title": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+        "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
+        "link": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Nordkoreas Machthaber Kim vor Besuch in China",
-        "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-        "link": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html"
+        "title": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
+        "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
+        "link": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-        "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-        "link": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
+        "title": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+        "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
+        "link": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-        "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
+        "title": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität",
+        "text": "Mit dem Einmarsch auf der Krim 2014 begann die Verschleppung Tausender ukrainischer Kinder nach Russland. Nun entschied das Europäische Menschenrechtsgericht im Fall von zehn Kindern: Russland hat Menschenrechtsverletzungen begangen. Von M. Bauer.",
+        "link": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
+        "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)",
-        "text": "European Commission Speech Brussels, 30 Nov 2026 Good afternoon. Today's agenda was indeed packed, so let me focus on the main things.\nBeginning with EU-U.S. trade relations, where our efforts to restore stabi...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+        "title": "Commissioner Roswall's speech at a Press Point during a visit of the Belpaire building",
+        "text": "European Commission Speech Brussels, 01 Dec 2026 Ladies and gentlemen,\nAs you know we are putting the finishing touches on the new Circular Economy Act.\nTo me this building perfectly captures what we are tryin...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2656"
       },
       {
         "source": "EU-Kommission",
-        "title": "Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space",
-        "text": "European Commission Speech Brussels, 30 Nov 2026 Distinguished representatives of Europe's space industry,\nLadies and gentlemen,\n \nWelcome, and thank you for being here in Brussels for this second Implementati...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632"
+        "title": "Remarks by Executive Vice-President Fitto on the 10th Cohesion Report",
+        "text": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon,\nFirst, let me apologise for the delay in presenting this important Report to the press. Unfortunately, I could not be in Strasbourg last week.\nT...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655"
       },
       {
         "source": "EU-Kommission",
-        "title": "Tägliche Nachrichten 30 / 11 / 2026",
-        "text": "European Commission Nachrichten des Tages Brussels, 30 Nov 2026 Kommission akzeptiert Verpflichtungen von Meta im Rahmen des Gesetzes über digitale Dienste zur Vereinfachung der Meldung illegaler Inhalte und zur Anfechtung d...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2625"
+        "title": "Speech by Commissioner Albuquerque at the Kangaroo Group event on the Competitiveness of the Banking Sector and the Single Market in Banking",
+        "text": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, many thanks to the Kangaroo group for organising this timely debate.\nIt is a pleasure to be here. Happy to see so many familiar faces in the cro...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2652"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission gibt grünes Licht für Spaniens siebten und letzten Zahlungsantrag in Höhe von 25,9 Mrd. EUR im Rahmen von NextGenerationEU",
-        "text": "European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den siebten und letzten Zahlungsantrag Spaniens in Höhe von 25,9 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegeb",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2622"
+        "title": "Speech by Commissioner Šefčovič at the EU Investment and Business Forum in Argentina",
+        "text": "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen.\nIt is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2647"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission gibt Rumäniens Antrag auf Abschlusszahlung in Höhe von 6 Mrd. EUR im Rahmen von NextGenerationEU teilweise grünes Licht",
-        "text": "European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den sechsten und letzten Zahlungsantrag Rumäniens in Höhe von 6 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht gegebe",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2621"
+        "title": "Global Gateway continues to mobilise growing investments and to deliver strategic benefits for the EU and its partners",
+        "text": "European Commission Press release Brussels, 01 Dec 2026 Today, the Global Gateway Board reviewed progress on the implementation of Global Gateway, its growing portfolio of investment partnerships, and their contribution to shared strategic objectives. It confirmed that the EU's s",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2645"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission gibt grünes Licht für Abschlusszahlungsantrag der Slowakei in Höhe von 647 Mio. EUR im Rahmen von NextGenerationEU",
-        "text": "European Commission Pressemitteilung Brussels, 30 Nov 2026 Die Europäische Kommission hat heute den neunten und letzten Zahlungsantrag der Slowakei in Höhe von 647 Mio. EUR im Rahmen der Aufbau- und Resilienzfazilität, dem Kernstück von NextGenerationEU, teilweise grünes Licht ge",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2620"
+        "title": "Readout of the meeting between Commissioner Šefčovič and Foreign Minister Quirno",
+        "text": "European Commission Statement Buenos Aires, 01 Dec 2026 EU-Argentina: Commissioner Šefčovič and Foreign Minister Quirno reaffirm strong economic partnership and cooperation on sustainable trade - readout \nOn the marg...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Kurskapriolen im November: Von Höhenflügen und Abstürzen",
-        "text": "Mit dem November geht heute ein besonders wilder Börsenmonat zuende. Die Anleger erlebten eine wahre Achterbahnfahrt mit Kursrekorden und tiefen Abstürzen. Von Detlev Landmesser.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-rueckblick-november-100.html"
+        "title": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
+        "text": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX legt vor Inflationsdaten zu",
-        "text": "Die Kurserholung am Aktienmarkt setzt sich zwar fort, aber das Tempo nimmt ab. Das Thema Geldpolitik wird in den kommenden Tagen immer wichtiger, heute stehen die deutschen Inflationsdaten an.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html"
+        "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+        "text": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX wieder auf Erholungskurs",
+        "text": "Die Unruhe im Technologiesektor hat sich etwas gelegt, und der neue Monat verheißt neuen Schwung. Der DAX konnte seinen Erholungskurs wieder aufnehmen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html"
       }
     ]
   },
   "independent": [
     {
       "source": "netzpolitik.org",
+      "title": "Verfassungsbeschwerden: Wer verteidigt unsere Grundrechte?",
+      "text": "Franziska Görlitz, Juristin bei der GFF.    –   CC-BY-SA 4.0: re:publicaDie zivilgesellschaftliche Arbeit zum Schutz der Grund- und Menschenrechte wird auch vor Gerichten ausgetragen. Es lohnt sich, juristisch Widerstand zu leisten. Das sagt Franziska Görlitz. Wir sprechen mit ih",
+      "link": "https://netzpolitik.org/2026/verfassungsbeschwerden-wer-verteidigt-unsere-grundrechte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Geplante Obsoleszenz: Wenn dein Auto keine Updates mehr bekommt",
+      "text": "Das Auto von Samuel Schwanzer sieht hübsch aus, ist aber nur noch eingeschränkt nutzbar.    –   Alle Rechte vorbehalten: Samuel SchwanzerSamuel Schwanzer hat sich ein gebrauchtes E‑Auto von Mercedes gekauft. Dann brachen immer mehr Funktionen weg. Werden moderne Fahrzeuge zu Schr",
+      "link": "https://netzpolitik.org/2026/geplante-obsoleszenz-wenn-dein-auto-keine-updates-mehr-bekommt/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Forscher legt Finger in die Wunde: Vier unbequeme Fragen an den Kids Act",
+      "text": "Schwierig. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO/Depositphotos; Bearbeitung: netzpolitik.orgDer von der EU-Kommission vorgelegte Kids Act kann selbst harmlose Anbieter zu Alterskontrollen verdonnern und Kinder in schwierigen Familienverhältnissen gefährden. Das und m",
+      "link": "https://netzpolitik.org/2026/forscher-legt-finger-in-die-wunde-vier-unbequeme-fragen-an-den-kids-act/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Der Fall Autistici/Inventati: Europa ist schutzlos gegen willkürliche US-Sanktionen",
+      "text": "Wie unabhängig sind Europas Gesellschaften vor politischer Einflussnahme aus den USA? (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Evgenii VasilenkoDie Niederlande sehen die US-Sanktionen gegen das italienische Internetkollektiv A/I als „ungewöhnlich“, e",
+      "link": "https://netzpolitik.org/2026/der-fall-autistici-inventati-europa-ist-schutzlos-gegen-willkuerliche-us-sanktionen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Wir machen Menschen sichtbar: Hand in Hand für eine solidarische Gesellschaft",
+      "text": "Täglich prasselt auf uns ein, wie alles autoritärer und schlimmer wird. Wir machen Menschen sichtbar, die sich dagegen stellen und für eine solidarische Gesellschaft streiten. Hilf uns mit deiner Spende!",
+      "link": "https://netzpolitik.org/2026/wir-machen-menschen-sichtbar-hand-in-hand-fuer-eine-solidarische-gesellschaft/"
+    },
+    {
+      "source": "netzpolitik.org",
       "title": "SocialCard for asylum seekers: „It feels like a collective punishment“",
       "text": "50 Euro in cash per month – the SocialCard does not allow for more than that in most German municipalities.    –   Alle Rechte vorbehalten: epdFlea markets, haircuts, the laundromat: Much of daily life still runs on cash. So how do refugees manage on €50 cash a month? A visit to ",
       "link": "https://netzpolitik.org/2026/socialcard-for-asylum-seekers-it-feels-like-a-collective-punishment/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Bezahlkarte für Geflüchtete: „Es fühlt sich an wie eine Kollektivstrafe“",
-      "text": "50 Euro Bargeld im Monat – mehr erlaubt die Bezahlkarte in den meisten Kommunen nicht.    –   Alle Rechte vorbehalten: epdFlohmarkt, Friseur, Waschsalon: Vieles im Alltag läuft noch immer über Bargeld. Wie kommen Geflüchtete mit 50 Euro im Monat aus? Ein Besuch bei einer Gutschei",
-      "link": "https://netzpolitik.org/2026/bezahlkarte-fuer-gefluechtete-es-fuehlt-sich-an-wie-eine-kollektivstrafe/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Breakpoint: Creepy Functions",
-      "text": "Alt genug?    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Andrey KMisstrauen gegenüber staatlichen Überwachungsfunktionen ist eine demokratische Notwendigkeit. Manche Werkzeuge sollte man dem Staat gar nicht erst in die Hand geben. Das zeigt sich besonders an den gepla",
-      "link": "https://netzpolitik.org/2026/breakpoint-creepy-functions/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "KW 48: Die Woche, in der zivilgesellschaftliche Projekte um ihre Existenz ringen",
-      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 48. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 170.252 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
-      "link": "https://netzpolitik.org/2026/kw-48-die-woche-in-der-zivilgesellschaftliche-projekte-um-ihre-existenz-ringen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "KI-Kritik für Imbiss-Flyer: Im Auge des Betrachters",
-      "text": "Breites Angebot: Ein Kiosk wirbt mit KI generierter Schaufensterwerbung in Bremen-Neustadt.     –   : Lucas FiolaSich über ästhetisch fragwürdige, KI-generierte Imbissbuden-Flyer zu echauffieren, ist leicht. Doch der Spott und die Häme treffen die Falschen. Ein Kommentar.",
-      "link": "https://netzpolitik.org/2026/ki-kritik-imbissbude-im-auge-des-betrachters/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
-      "text": "Die Prominenten warnen: „Das Überleben der Demokratien und die Lebensfähigkeit unseres Planeten stehen auf dem Spiel.“    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: fsefefs sefesfesfesfMehrere Nobelpreisträger und zahlreiche angesehene Wissenschaftler:innen aus der ga",
-      "link": "https://netzpolitik.org/2026/pariser-manifest-promi-wissenschaftler-schlagen-alarm-gegen-die-oligarchie/"
     }
   ]
 }
