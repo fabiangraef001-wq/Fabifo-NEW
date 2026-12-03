@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:37+00:00",
+  "updated": "2026-12-03T04:45+00:00",
   "etfs": [
     {
       "name": "L&G Gerd Kommer Multifactor",
@@ -10,16 +10,16 @@
       "category": "Welt (Multifaktor)",
       "distribution": "thesaurierend",
       "key": "gerd",
-      "price": 15.1,
-      "change_pct": 1.14,
+      "price": 15.21,
+      "change_pct": 0.73,
       "history": [
-        14.39,
         14.77,
         14.45,
         14.34,
         14.65,
         14.93,
-        15.1
+        15.1,
+        15.21
       ]
     },
     {
@@ -31,16 +31,16 @@
       "category": "Welt",
       "distribution": "thesaurierend",
       "key": "vwce",
-      "price": 167.84,
-      "change_pct": 1.44,
+      "price": 169.64,
+      "change_pct": 1.07,
       "history": [
-        159.34,
         165.04,
         161.88,
         158.72,
         163.46,
         165.46,
-        167.84
+        167.84,
+        169.64
       ]
     },
     {
@@ -52,16 +52,16 @@
       "category": "Welt",
       "distribution": "thesaurierend",
       "key": "eunl",
-      "price": 128.7,
-      "change_pct": 1.18,
+      "price": 129.98,
+      "change_pct": 0.99,
       "history": [
-        122.71,
         126.64,
         124.57,
         122.24,
         125.82,
         127.2,
-        128.7
+        128.7,
+        129.98
       ]
     },
     {
@@ -73,16 +73,16 @@
       "category": "Welt",
       "distribution": "thesaurierend",
       "key": "xmwo",
-      "price": 140.84,
-      "change_pct": 1.11,
+      "price": 142.27,
+      "change_pct": 1.02,
       "history": [
-        134.26,
         138.52,
         136.44,
         133.79,
         137.65,
         139.3,
-        140.84
+        140.84,
+        142.27
       ]
     },
     {
@@ -94,16 +94,16 @@
       "category": "Thema (Tech)",
       "distribution": "thesaurierend",
       "key": "xaix",
-      "price": 198.44,
-      "change_pct": 2.61,
+      "price": 200.75,
+      "change_pct": 1.16,
       "history": [
-        184.42,
         193.96,
         187.62,
         180.84,
         188.94,
         193.4,
-        198.44
+        198.44,
+        200.75
       ]
     },
     {
@@ -115,16 +115,16 @@
       "category": "USA",
       "distribution": "thesaurierend",
       "key": "sxr8",
-      "price": 728.72,
-      "change_pct": 1.33,
+      "price": 735.82,
+      "change_pct": 0.97,
       "history": [
-        694.06,
         718.66,
         705.18,
         690.04,
         712.14,
         719.18,
-        728.72
+        728.72,
+        735.82
       ]
     },
     {
@@ -136,16 +136,16 @@
       "category": "Schwellenländer",
       "distribution": "thesaurierend",
       "key": "is3n",
-      "price": 45.07,
-      "change_pct": 3.63,
+      "price": 45.67,
+      "change_pct": 1.33,
       "history": [
-        40.96,
         43.74,
         42.1,
         40.72,
         42.4,
         43.49,
-        45.07
+        45.07,
+        45.67
       ]
     },
     {
@@ -157,16 +157,16 @@
       "category": "USA Tech",
       "distribution": "ausschüttend",
       "key": "eqqq",
-      "price": 607.1,
-      "change_pct": 2.15,
+      "price": 617.2,
+      "change_pct": 1.66,
       "history": [
-        571.2,
         600.4,
         579.9,
         558.9,
         584.3,
         594.3,
-        607.1
+        607.1,
+        617.2
       ]
     },
     {
@@ -178,16 +178,16 @@
       "category": "Rohstoffe",
       "distribution": "-",
       "key": "gold",
-      "price": 107.42,
-      "change_pct": 0.66,
+      "price": 106.69,
+      "change_pct": -0.68,
       "history": [
-        103.78,
         108.37,
         104.61,
         101.43,
         104.69,
         106.72,
-        107.42
+        107.42,
+        106.69
       ]
     }
   ],
@@ -197,16 +197,16 @@
       "ticker": "BTCE.DE",
       "category": "Krypto",
       "key": "bitcoin",
-      "price": 47.46,
-      "change_pct": -2.06,
+      "price": 48.96,
+      "change_pct": 3.16,
       "history": [
-        47.25,
         50.31,
         47.5,
         46.81,
         48.26,
         48.46,
-        47.46
+        47.46,
+        48.96
       ]
     },
     {
@@ -214,16 +214,16 @@
       "ticker": "RHM.DE",
       "category": "Aktie",
       "key": "rheinmetall",
-      "price": 774.4,
-      "change_pct": -2.11,
+      "price": 766.2,
+      "change_pct": -1.06,
       "history": [
-        693.4,
         725.2,
         734.5,
         735.8,
         765.7,
         791.1,
-        774.4
+        774.4,
+        766.2
       ]
     },
     {
@@ -232,16 +232,16 @@
       "category": "Aktie",
       "currency": "$",
       "key": "nvidia",
-      "price": 156.67,
-      "change_pct": 2.7,
+      "price": 151.72,
+      "change_pct": -3.0,
       "history": [
-        125.53,
-        165.05,
-        155.38,
-        149.3,
-        150.49,
-        152.55,
-        156.67
+        164.79,
+        155.13,
+        149.06,
+        150.25,
+        152.31,
+        156.42,
+        151.72
       ]
     }
   ]
