@@ -1,0 +1,281 @@
+{
+  "updated": "2026-12-04T05:49+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25812.7,
+      "unit": "Pkt.",
+      "change_pct": 0.04,
+      "history": [
+        24702.1,
+        25215.5,
+        25441.2,
+        25373.7,
+        25558.8,
+        25801.2,
+        25812.7
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27611.0,
+      "unit": "Pkt.",
+      "change_pct": 0.89,
+      "history": [
+        26214.2,
+        26046.9,
+        26726.4,
+        27065.4,
+        27523.8,
+        27367.6,
+        27611.0
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7406.0,
+      "unit": "Pkt.",
+      "change_pct": 0.06,
+      "history": [
+        7201.1,
+        7182.8,
+        7297.5,
+        7344.7,
+        7404.2,
+        7401.3,
+        7406.0
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 89.3,
+      "unit": "$",
+      "change_pct": -3.88,
+      "history": [
+        94.6,
+        95.4,
+        95.7,
+        94.8,
+        95.3,
+        92.9,
+        89.3
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3677.9,
+      "unit": "$",
+      "change_pct": -2.47,
+      "history": [
+        3535.8,
+        3639.6,
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3677.9
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0813,
+      "unit": "",
+      "change_pct": -0.29,
+      "history": [
+        1.097,
+        1.0972,
+        1.0933,
+        1.0883,
+        1.0858,
+        1.0844,
+        1.0813
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Europas Konservative blockieren das Ethikgremium",
+    "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+    "link": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Europas Konservative blockieren das Ethikgremium",
+        "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
+        "text": "Ein AfD-Politiker steht künftig an der Spitze des Kontrollgremiums in Sachsen-Anhalt, das die Arbeit des Verfassungsschutzes überwacht. Die AfD wird in Sachsen-Anhalt vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+        "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+        "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+        "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
+        "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
+        "link": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein",
+        "text": "Wie viel Rente gibt es - und was ist, wenn sie nicht reicht? Vielen Deutschen macht das Sorgen, ebenso wie die Absicherung im Pflegefall. Zur Wahl eines möglichen AfD-Ministerpräsidenten ist die Meinung im ARD-DeutschlandTrend gespalten. Von C. Müller.",
+        "link": "https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+        "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+        "link": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+        "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+        "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+        "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
+        "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
+        "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
+        "link": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+        "text": "European Commission Speech Montevideo, 03 Dec 2026 Thank you, Minister Lubetkin – dear Mario – for your hospitality.\nTwo years ago in Montevideo, we concluded the EU-Mercosur Partnership Agreement. It was the fi...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Joint statement following the first MERCOSUR-European Union Trade Council",
+        "text": "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Speech by Commissioner Lahbib at the UNRWA Advisory Commission",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 Thank you for two days of honest and constructive discussions. Let me close with five points.\nFirst, more than a year after the so-called ceasefire, Gaza is sti...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Speech by Commissioner Serafin during the Warsaw European Conversation 2026 - Brussels Edition",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 Ladies and Gentlemen, It is a real pleasure to be here today with you and I would like to talk about topics that have been already raised. The 24 February 2022 ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2684"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 President Macron, dear Emmanuel,\nLadies and gentlemen,\nWelcome to the 2026 Adopt AI Summit. You have come together from different countries, industries, and dis...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Keynote speech by Commissioner Albuquerque at the Digital Finance Summit 2026",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 Good morning, ladies and gentlemen.\nMany thanks to Fintech Belgium for the opportunity to take part in today's event. And I would like to congratulate the organ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+        "text": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpfert.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX-Erholung gerät ins Stocken",
+        "text": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
+      "text": "Für Bürger*innen zeichnen sich hohe Hürden bei der Datenkontrolle ab. (Symbolbild)    –   CC public domain: Hürdenläufer Eugène Choisel 1906: Wiki Commons / La Vie au grand air; Hürdenlauf Olympische Spiele London 1948: Flickr Commons / National Media Museum UKKünftig sollen Behö",
+      "link": "https://netzpolitik.org/2026/verwaltungsdigitalisierung-niedrige-huerden-fuer-datenaustausch-hohe-huerden-fuer-transparenz-und-widerspruch/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik",
+      "text": "Bekommen mit einer rot-grün-roten Regierung in Berlin die Grundrechte wieder mehr Bedeutung? (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Florian WehdeMenschenrechtsorganisationen erinnern die Verhandelnden daran, gefährliche Überwachungsprojekte abzuwic",
+      "link": "https://netzpolitik.org/2026/brief-an-rot-gruen-rot-ccc-amnesty-und-co-fordern-kurswechsel-in-berlins-sicherheitspolitik/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+      "text": "Die Pläne für die Datenschutzaufsicht stammen von Innenminister Alexander Dobrindt.    –   Alle Rechte vorbehalten: dts NachrichtenagenturWir veröffentlichen das Eckpunktepapier der Bundesregierung zur Reform der Datenschutzaufsicht. Während die Landesdatenschützer:innen die Aufs",
+      "link": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
+      "text": "Die Mitgliedstaaten der EU wollen bei der freiwilligen Chatkontrolle anlasslos überwachen.     –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Volodymyr HryshchenkoAm 8. Dezember sollen die Verhandlungen zur Chatkontrolle eigentlich abgeschlossen sein. Doch über wichtige P",
+      "link": "https://netzpolitik.org/2026/chatkontrolle-verhandlungen-zivilgesellschaft-warnt-vor-ausweitung-der-ueberwachung/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "EU-Vorschlag: In welche Richtung die Digitalsteuer gehen kann",
+      "text": "Bundeskanzler Merz scheint auf António Costa zu hören – zumindest bei der Digitalsteuer.    –   Alle Rechte vorbehalten: dts NachrichtenagenturAuf eine Digitalsteuer konnte sich die EU lange nicht einigen. Fast aus dem Nichts beschlossen nun die EU-Länder, einen erneuten Anlauf z",
+      "link": "https://netzpolitik.org/2026/eu-vorschlag-in-welche-richtung-die-digitalsteuer-gehen-kann/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist",
+      "text": "Nichts gegen Faultiere. Anders als Verbraucherschutz-Gesetze können die sich ruhig hängen lassen.    –   Alle Rechte vorbehalten: IMAGO / Steffen Schellhorn; Bearbeitung: netzpolitik.orgSuchtfördernde Mechanismen, personalisierte Werbung, unerwünschte E‑Mails – das und mehr fasst",
+      "link": "https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/"
+    }
+  ]
+}

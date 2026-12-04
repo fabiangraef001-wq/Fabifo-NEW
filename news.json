@@ -1,94 +1,94 @@
 {
-  "updated": "2026-12-03T04:45+00:00",
+  "updated": "2026-12-04T05:49+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25801.2,
+      "value": 25812.7,
       "unit": "Pkt.",
-      "change_pct": 0.95,
+      "change_pct": 0.04,
       "history": [
-        25017.8,
         24702.1,
         25215.5,
         25441.2,
         25373.7,
         25558.8,
-        25801.2
+        25801.2,
+        25812.7
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 27367.6,
+      "value": 27611.0,
       "unit": "Pkt.",
-      "change_pct": -0.57,
+      "change_pct": 0.89,
       "history": [
-        26746.1,
         26214.2,
         26046.9,
         26726.4,
         27065.4,
         27523.8,
-        27367.6
+        27367.6,
+        27611.0
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7401.3,
+      "value": 7406.0,
       "unit": "Pkt.",
-      "change_pct": -0.04,
+      "change_pct": 0.06,
       "history": [
-        7237.2,
         7201.1,
         7182.8,
         7297.5,
         7344.7,
         7404.2,
-        7401.3
+        7401.3,
+        7406.0
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 92.5,
+      "value": 89.3,
       "unit": "$",
-      "change_pct": -2.43,
+      "change_pct": -3.88,
       "history": [
-        89.4,
-        91.4,
         94.6,
         95.4,
         95.7,
         94.8,
-        92.5
+        95.3,
+        92.9,
+        89.3
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3690.0,
+      "value": 3677.9,
       "unit": "$",
-      "change_pct": 1.72,
+      "change_pct": -2.47,
       "history": [
-        3651.4,
-        3561.9,
         3535.8,
         3639.6,
         3665.8,
         3627.7,
-        3690.0
+        3679.5,
+        3770.9,
+        3677.9
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0818,
+      "value": 1.0813,
       "unit": "",
-      "change_pct": -0.37,
+      "change_pct": -0.29,
       "history": [
-        1.0962,
         1.097,
         1.0972,
         1.0933,
         1.0883,
         1.0858,
-        1.0818
+        1.0844,
+        1.0813
       ]
     },
     "fed_rate": {
@@ -108,158 +108,157 @@
   },
   "ticker_relevant": [
     "dax",
-    "brent",
-    "eurusd"
+    "brent"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
-    "text": "Kein Fehlverhalten gestehen der frühere Anwalt und Buchmacher des verurteilten Sexualstraftäters Epstein ein. Dafür leisten sie eine Zahlung von 35 Millionen Dollar und legen eine Klage aus dem Jahr 2024 bei.",
-    "link": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+    "title": "Europas Konservative blockieren das Ethikgremium",
+    "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+    "link": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
-        "text": "Kein Fehlverhalten gestehen der frühere Anwalt und Buchmacher des verurteilten Sexualstraftäters Epstein ein. Dafür leisten sie eine Zahlung von 35 Millionen Dollar und legen eine Klage aus dem Jahr 2024 bei.",
-        "link": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+        "title": "Europas Konservative blockieren das Ethikgremium",
+        "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-        "text": "Ein neues Gesetz soll die Aufarbeitung der Epstein-Akten beschleunigen. Nachdem nun auch der Kongress zugestimmt hat, fehlt nur noch die Unterschrift von US-Präsident Trump. Doch ob er unterzeichnet, bleibt unklar.",
-        "link": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+        "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
+        "text": "Ein AfD-Politiker steht künftig an der Spitze des Kontrollgremiums in Sachsen-Anhalt, das die Arbeit des Verfassungsschutzes überwacht. Die AfD wird in Sachsen-Anhalt vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was Anleger von Warren Buffett lernen können",
-        "text": "Warren Buffett prägte Generationen von Anlegern. Mit der Idee des \"Value Investing\" baute er Berkshire Hathaway zur Rendite-Maschine auf - und zeigte, dass Kapitalismus und Menschlichkeit zusammenpassen. Von Constantin Röse.",
-        "link": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html"
+        "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+        "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+        "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
-        "text": "Rund 22.500 Haushalte stehen derzeit allein in Sofia ohne Heizung und Warmwasser da - inmitten eisiger Temperaturen und Schneechaos. Bulgariens Strom- und Fernwärmenetz ist marode und müsste dringend saniert werden. Von Silke Hahne",
-        "link": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html"
+        "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+        "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Pläne der Bundesregierung - Milliarden für deutsche Weltraumbewaffnung",
-        "text": "Die Bundesregierung will im Eiltempo Offensivwaffen für den Weltraum beschaffen. Vertrauliche Papiere zeigen, wie wichtig das Deutsche Luft- und Raumfahrtzentrum künftig wird - und wie die bisherige Beschaffungspolitik umgangen wird.",
-        "link": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"
+        "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
+        "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
+        "link": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Kommentar: Ein Spritpreisdeckel, der enttäuschen wird",
-        "text": "Es ist erstmal gut, dass sich die Bundesregierung auf einen Spritpreisdeckel geeinigt hat, meint Philipp Eckstein. Viele Autofahrerinnen und Autofahrer dürften im Januar aber enttäuscht sein. Denn Benzin und Diesel werden wohl eher teurer.",
-        "link": "https://www.tagesschau.de/kommentar/spritpreisdeckel-126.html"
+        "title": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein",
+        "text": "Wie viel Rente gibt es - und was ist, wenn sie nicht reicht? Vielen Deutschen macht das Sorgen, ebenso wie die Absicherung im Pflegefall. Zur Wahl eines möglichen AfD-Ministerpräsidenten ist die Meinung im ARD-DeutschlandTrend gespalten. Von C. Müller.",
+        "link": "https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Israelischer Historiker Moshe Zimmermann ist tot",
-        "text": "Der von deutschen Juden abstammende Zimmermann forschte zu Lebzeiten an deutscher Geschichte. In der Gegenwart setzte er sich kritisch mit dem Kurs der israelischen Regierung auseinander. Er wurde 82 Jahre alt.",
-        "link": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html"
+        "title": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+        "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+        "link": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Russlandverbindungen: AfD-Fraktion in Bayern trennt sich von Mitarbeiter",
-        "text": "Ein Mitarbeiter der AfD hatte BR-Recherchen zufolge 2015 an Schießübungen in Russland teilgenommen. Nun beschloss die AfD-Fraktion im Bayerischen Landtag, sich mit sofortiger Wirkung von ihm zu trennen. Von S. Khamis und J. Streule.",
-        "link": "https://www.tagesschau.de/inland/regional/bayern/afd-bayern-landtag-trennung-mitarbeiter-100.html"
+        "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+        "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Abschuss russischer Raketen entzweit NATO-Staaten",
-        "text": "Die Sorge vor einer Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten.",
-        "link": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
+        "title": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+        "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+        "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-        "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
-        "link": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html"
+        "title": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
+        "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
-        "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit",
-        "text": "Wie soll die NATO mit wachsender russischer Provokation umgehen? Darüber beraten ab heute die NATO-Außenminister in Brüssel. Für Generalsekretär Rutte ist schon zu Beginn klar: Die NATO ist stärker als Russland. Von Sabrina Fritz.",
-        "link": "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html"
+        "title": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
+        "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
+        "link": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
-        "text": "European Commission Speech Brussels, 02 Dec 2026 Ladies and gentlemen,\nIt is a pleasure to be with you today and to contribute to this Life Sciences conference.\nLife sciences are about much more than scientifi...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672"
+        "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+        "text": "European Commission Speech Montevideo, 03 Dec 2026 Thank you, Minister Lubetkin – dear Mario – for your hospitality.\nTwo years ago in Montevideo, we concluded the EU-Mercosur Partnership Agreement. It was the fi...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694"
       },
       {
         "source": "EU-Kommission",
-        "title": "Erklärung von Präsidentin von der Leyen auf dem European Tech Creators Summit",
-        "text": "European Commission Erklärung Paris, 02 Dec 2026 Vielen Dank, sehr geehrter Herr Präsident, lieber Emmanuel,\nsehr geehrter Herr Ministerpräsident, lieber Rob, für die Ausrichtung dieses Gipfels.\nWir sehen den ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2671"
+        "title": "Joint statement following the first MERCOSUR-European Union Trade Council",
+        "text": "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693"
       },
       {
         "source": "EU-Kommission",
-        "title": "Remarks by Commissioner Zaharieva on the European Research Area Act",
-        "text": "European Commission Speech Brussels, 02 Dec 2026 Good morning,\nToday we are delivering on an important commitment of this Commission: a proposal on the European Research Area Act.\nThis initiative takes into ac...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667"
+        "title": "Speech by Commissioner Lahbib at the UNRWA Advisory Commission",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 Thank you for two days of honest and constructive discussions. Let me close with five points.\nFirst, more than a year after the so-called ceasefire, Gaza is sti...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685"
       },
       {
         "source": "EU-Kommission",
-        "title": "Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting",
-        "text": "European Commission Speech Brussels, 02 Dec 2026 In just a few months, years of fragile progress have been put at risk. The war is back, needs are rising, and the humanitarian space is under attack.\nDelivering...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2666"
+        "title": "Speech by Commissioner Serafin during the Warsaw European Conversation 2026 - Brussels Edition",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 Ladies and Gentlemen, It is a real pleasure to be here today with you and I would like to talk about topics that have been already raised. The 24 February 2022 ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2684"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission zieht Bilanz der EU-Agenda für Städte ein Jahr nach ihrer Einführung und kündigt 62 Mio. EUR für städtische Innovationen an",
-        "text": "European Commission Pressemitteilung Brussels, 02 Dec 2026 Ein Jahr nach dem Start der EU-Städteagenda veranstaltet Raffaele Fitto, Exekutiv-Vizepräsident für Kohäsion und Reformen, heute eine hochrangige Veranstaltung mit Stadtführern und EU- und internationalen Partnern, um ein",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2665"
+        "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 President Macron, dear Emmanuel,\nLadies and gentlemen,\nWelcome to the 2026 Adopt AI Summit. You have come together from different countries, industries, and dis...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683"
       },
       {
         "source": "EU-Kommission",
-        "title": "EU stellt im Jahr 2027 93 Mio. EUR an humanitärer Hilfe für Jemen bereit",
-        "text": "European Commission Pressemitteilung Brussels, 02 Dec 2026 Die Europäische Kommission stellt 93 Mio. EUR für die Unterstützung von Millionen von Menschen im Jemen bereit, die von Hunger, Vertreibung und Krankheiten betroffen sind. Der anhaltende Konflikt hat seit September 2026 m",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2664"
+        "title": "Keynote speech by Commissioner Albuquerque at the Digital Finance Summit 2026",
+        "text": "European Commission Speech Brussels, 03 Dec 2026 Good morning, ladies and gentlemen.\nMany thanks to Fintech Belgium for the opportunity to take part in today's event. And I would like to congratulate the organ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX schließt erneut im Plus",
-        "text": "Nach dem schwachen November hat der deutsche Aktienmarkt wieder Fahrt aufgenommen. Erneut beendete der DAX den Handel heute mit Gewinnen - trotz steigender Ölpreise und Schlagzeilen rund um Nvidia.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
+        "title": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+        "text": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpfert.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung",
-        "text": "Der neue Spritpreisdeckel der Bundesregierung wird die Preise an den Tankstellen wahrscheinlich nur minimal verringern. Das zeigen Berechnungen des Wirtschaftsforschungsinstituts RWI, die dem ARD-Hauptstadtstudio exklusiv vorliegen. Von J. Pentz.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: Ölpreise legen wieder zu",
-        "text": "Das Thema Ölpreise ist zurück an den Märkten. Angriffe auf Öltanker im Persischen Golf haben die Notierungen steigen lassen - und sorgen für wachsende Nervosität unter Anlegern.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
-        "text": "Der US-Investor und frühere Firmenchef Warren Buffett ist nach Angaben seiner Beteiligungsgesellschaft Berkshire Hathaway tot. Einer entsprechenden Mitteilung vom Dienstag zufolge starb Buffett im Alter von 96 Jahren.",
-        "link": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html"
+        "title": "Marktbericht: DAX-Erholung gerät ins Stocken",
+        "text": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
+      "text": "Für Bürger*innen zeichnen sich hohe Hürden bei der Datenkontrolle ab. (Symbolbild)    –   CC public domain: Hürdenläufer Eugène Choisel 1906: Wiki Commons / La Vie au grand air; Hürdenlauf Olympische Spiele London 1948: Flickr Commons / National Media Museum UKKünftig sollen Behö",
+      "link": "https://netzpolitik.org/2026/verwaltungsdigitalisierung-niedrige-huerden-fuer-datenaustausch-hohe-huerden-fuer-transparenz-und-widerspruch/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik",
+      "text": "Bekommen mit einer rot-grün-roten Regierung in Berlin die Grundrechte wieder mehr Bedeutung? (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Florian WehdeMenschenrechtsorganisationen erinnern die Verhandelnden daran, gefährliche Überwachungsprojekte abzuwic",
+      "link": "https://netzpolitik.org/2026/brief-an-rot-gruen-rot-ccc-amnesty-und-co-fordern-kurswechsel-in-berlins-sicherheitspolitik/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+      "text": "Die Pläne für die Datenschutzaufsicht stammen von Innenminister Alexander Dobrindt.    –   Alle Rechte vorbehalten: dts NachrichtenagenturWir veröffentlichen das Eckpunktepapier der Bundesregierung zur Reform der Datenschutzaufsicht. Während die Landesdatenschützer:innen die Aufs",
+      "link": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
@@ -277,24 +276,6 @@
       "title": "Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist",
       "text": "Nichts gegen Faultiere. Anders als Verbraucherschutz-Gesetze können die sich ruhig hängen lassen.    –   Alle Rechte vorbehalten: IMAGO / Steffen Schellhorn; Bearbeitung: netzpolitik.orgSuchtfördernde Mechanismen, personalisierte Werbung, unerwünschte E‑Mails – das und mehr fasst",
       "link": "https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Nudifier-Verbot: Wie die EU sexualisierte Deepfakes eindämmen will",
-      "text": "Fast jedes beliebige Porträt aus dem Internet kann zur Vorlage für ein sexualisiertes Deepfake werden.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Gregor KomarovSoftware, die Menschen mit ein paar Klicks nackt erscheinen lässt: Ab heute sind Generatoren für solche n",
-      "link": "https://netzpolitik.org/2026/nudifier-verbot-wie-die-eu-sexualisierte-deepfakes-eindaemmen-will/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Data Workers United: Datenarbeiter:innen hinter KI vereinen ihre Kräfte",
-      "text": "Eine neue Initiative will Datenarbeiter:innen vernetzen und bei Arbeitskämpfen unterstützen    –   Alle Rechte vorbehalten: Data workers UnitedNoch immer werden Arbeitskräfte hinter Künstlicher Intelligenz ausgebeutet und bleiben unsichtbar. Doch in vielen Ländern organisieren di",
-      "link": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Verfassungsbeschwerden: Wer verteidigt unsere Grundrechte?",
-      "text": "Franziska Görlitz, Juristin bei der GFF.    –   CC-BY-SA 4.0: re:publicaDie zivilgesellschaftliche Arbeit zum Schutz der Grund- und Menschenrechte wird auch vor Gerichten ausgetragen. Es lohnt sich, juristisch Widerstand zu leisten. Das sagt Franziska Görlitz. Wir sprechen mit ih",
-      "link": "https://netzpolitik.org/2026/verfassungsbeschwerden-wer-verteidigt-unsere-grundrechte/"
     }
   ]
 }
