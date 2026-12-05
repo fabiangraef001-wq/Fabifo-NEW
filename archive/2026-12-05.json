@@ -1,0 +1,293 @@
+{
+  "updated": "2026-12-05T14:07+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25917.1,
+      "unit": "Pkt.",
+      "change_pct": 0.4,
+      "history": [
+        25215.5,
+        25441.2,
+        25373.7,
+        25558.8,
+        25801.2,
+        25812.7,
+        25917.1
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26895.4,
+      "unit": "Pkt.",
+      "change_pct": -2.59,
+      "history": [
+        26046.9,
+        26726.4,
+        27065.4,
+        27523.8,
+        27367.6,
+        27611.0,
+        26895.4
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7297.1,
+      "unit": "Pkt.",
+      "change_pct": -1.47,
+      "history": [
+        7182.8,
+        7297.5,
+        7344.7,
+        7404.2,
+        7401.3,
+        7406.0,
+        7297.1
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 91.6,
+      "unit": "$",
+      "change_pct": -1.4,
+      "history": [
+        94.6,
+        95.4,
+        95.7,
+        94.8,
+        95.3,
+        92.9,
+        91.6
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3783.3,
+      "unit": "$",
+      "change_pct": 0.33,
+      "history": [
+        3535.8,
+        3639.6,
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0813,
+      "unit": "",
+      "change_pct": -0.29,
+      "history": [
+        1.097,
+        1.0972,
+        1.0933,
+        1.0883,
+        1.0858,
+        1.0844,
+        1.0813
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "nasdaq100",
+    "ecb_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+    "text": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+        "text": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Geiselnahme an Kupfermine in Pakistan",
+        "text": "In Pakistans Unruheregion Belutschistan kommt es immer wieder zu bewaffneten Zwischenfällen. Jetzt haben Angreifer viele Menschen als Geiseln genommen, unter ihnen auch Ausländer. Mindestens fünf Menschen wurden getötet.",
+        "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kanadischer Premierminister Carney erhält Karlspreis",
+        "text": "Adenauer, Selenskyj und zuletzt Draghi: Sie alle haben den Karlspreis bereits bekommen - die wichtigste Auszeichnung für Verdienste um die europäische Einigung. Der nächste Preisträger kommt erstmals aus Kanada.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/karlspreis-fuer-carney-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
+        "text": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
+        "text": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
+        "text": "Fahrten zum Arzt, einkaufen, Rasenmähen - im Westerwald vermittelt der Verein \"Wäller helfen\" Unterstützung im Alltag. Immer mehr Anfragen kommen nicht von Privatleuten, sondern von Behörden. Bei den Ehrenamtlern sorgt das für Frust. Von M. Eiden und H. Schäfer.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+        "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
+        "link": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Warum Polen in der NATO immer selbstbewusster auftritt",
+        "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+        "link": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+        "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf die Ukraine. Mindestens vier Menschen starben.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+        "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+        "text": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
+        "link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+        "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan,\nDear members of the press,\nLadies and Gentlemen,\n \nWe had a very productive Competitiveness Council.\nI thank the Irish Presiden...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+        "text": "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. \nSenior representatives of the European Union, National Security Adviso...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\n \nThis debate comes at the right moment. Our space sector is being reshaped. Fast.\nSpace d...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen,\nThank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM.\nThe na...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 04 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 04 Dec 2026 Frankreich erhält erste Zahlung in Höhe von 2,3 Mrd. EUR im Rahmen des SAFE-VerteidigungsinstrumentsHeute erhielt Frankreich seine erste Zahlung in Höhe von 2,3...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2701"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Speech by Commissioner Lahbib at the Access City Awards",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved.\nOn your way in this morning, maybe you used a ramp or took the lift. ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2700"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
+        "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
+        "link": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+        "text": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+        "text": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 49. Kalenderwoche geht zu Ende. Wir haben 21 neue Texte mit insgesamt 188.002 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "#315 Off The Record: „Hey Leute, wie brauchen übrigens noch fast 500.000 Euro“",
+      "text": "Das nächste Dreier-Selfie wieder ohne Portrait-Modus: Ole, Ingo und Daniel    –   CC-BY-NC-ND 4.0: netzpolitik.orgWoher kommt eigentlich unser Spendenziel? Wie wollen wir das erreichen? Und was passiert, wenn es nicht gelingt? Das bespricht Ingo in der neuen Folge unseres Hinterg",
+      "link": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Melde-Mechanismen: Meta bessert oberflächlich nach",
+      "text": "Ein dünner Anstrich reicht nicht aus.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Beca PérezMit ihrem Gesetz über digitale Dienste hat die EU-Kommission bewirkt, dass sich Inhalte auf Facebook und Instagram bald besser melden lassen. Es bleiben jedoch ungelöste Prob",
+      "link": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
+      "text": "SPD-Generalsekretär Tim Klüssendorf soll das neue Grundsatzprogramm der Sozialdemokraten verantworten – und muss dabei auf viele Stimmen hören.    –   Alle Rechte vorbehalten: Metodi PopowIn mehr als einhundert Thesen versucht sich die SPD daran, der nach cyberlibertären Vorstell",
+      "link": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
+      "text": "Nächtliche Sperrstunde: Bleib in deinem Zimmer, geh nicht auf TikTok. (Symbolbild)     –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Ivan Baton; Bearbeitung: netzpolitik.orgWer sein Alter nicht nachweisen kann, soll nachts nicht mehr daddeln dürfen. Bei den EU-Verhandlun",
+      "link": "https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
+      "text": "Hat sich in die USA abgesetzt: Der ehemalige polnische Justizminister Zbigniew Ziobro.    –   Alle Rechte vorbehalten: newspixDer polnische Premierminister Donald Tusk beschuldigt die rechte Vorgänger-Regierung, ihn mit dem Spionagetool Pegasus überwacht zu haben. Laut der parlam",
+      "link": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich/"
+    }
+  ]
+}
