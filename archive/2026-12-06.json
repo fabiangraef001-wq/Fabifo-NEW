@@ -1,0 +1,278 @@
+{
+  "updated": "2026-12-06T14:16+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25917.1,
+      "unit": "Pkt.",
+      "change_pct": 0.4,
+      "history": [
+        25215.5,
+        25441.2,
+        25373.7,
+        25558.8,
+        25801.2,
+        25812.7,
+        25917.1
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26895.4,
+      "unit": "Pkt.",
+      "change_pct": -2.59,
+      "history": [
+        26046.9,
+        26726.4,
+        27065.4,
+        27523.8,
+        27367.6,
+        27611.0,
+        26895.4
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7297.1,
+      "unit": "Pkt.",
+      "change_pct": -1.47,
+      "history": [
+        7182.8,
+        7297.5,
+        7344.7,
+        7404.2,
+        7401.3,
+        7406.0,
+        7297.1
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 91.6,
+      "unit": "$",
+      "change_pct": -1.4,
+      "history": [
+        95.4,
+        95.7,
+        94.8,
+        95.3,
+        92.9,
+        91.6
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3783.3,
+      "unit": "$",
+      "change_pct": 0.33,
+      "history": [
+        3639.6,
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0813,
+      "unit": "",
+      "change_pct": -0.29,
+      "history": [
+        1.097,
+        1.0972,
+        1.0933,
+        1.0883,
+        1.0858,
+        1.0844,
+        1.0813
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "eurusd"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+    "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+    "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+        "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+        "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+        "text": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
+        "link": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Gemälde von TV-Maler Bob Ross versteigert",
+        "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
+        "link": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+        "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
+        "link": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+        "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
+        "link": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
+        "text": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
+        "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+        "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+        "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wie China den Bau von Rechenzentren vorantreibt",
+        "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trump benennt Berg und Wald nach Western-Star John Wayne",
+        "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
+        "link": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+        "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
+        "link": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+        "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+        "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
+        "link": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan,\nDear members of the press,\nLadies and Gentlemen,\n \nWe had a very productive Competitiveness Council.\nI thank the Irish Presiden...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+        "text": "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. \nSenior representatives of the European Union, National Security Adviso...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\n \nThis debate comes at the right moment. Our space sector is being reshaped. Fast.\nSpace d...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen,\nThank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM.\nThe na...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 04 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 04 Dec 2026 Frankreich erhält erste Zahlung in Höhe von 2,3 Mrd. EUR im Rahmen des SAFE-VerteidigungsinstrumentsHeute erhielt Frankreich seine erste Zahlung in Höhe von 2,3...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2701"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Speech by Commissioner Lahbib at the Access City Awards",
+        "text": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved.\nOn your way in this morning, maybe you used a ramp or took the lift. ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2700"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
+        "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
+        "link": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Trugbild: Schoßhund als Nebenjob",
+      "text": "Diogenes oder: Der Sonderling als Attraktion.     –   Gemeinfrei: John William Waterhouse / Wikimedia CommonsDie Erotikmesse Venus hält so einige Überraschungen bereit, etwa die Wiederentdeckung zum Teil längst vergessener Berufe. Und das hat viel mit „künstlicher Intelligenz“ zu",
+      "link": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+      "text": "(Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Markus SpiskeSeit Tagen prasseln Hiobsbotschaften auf uns ein, wonach bestehende Verschlüsselungssysteme in Gefahr sind. Doch welche Risiken bestehen tatsächlich und wie können wir uns gegen sie schützen? Wir ",
+      "link": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 49. Kalenderwoche geht zu Ende. Wir haben 21 neue Texte mit insgesamt 188.002 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "#315 Off The Record: „Hey Leute, wir brauchen übrigens noch fast 500.000 Euro“",
+      "text": "Das nächste Dreier-Selfie wieder ohne Portrait-Modus: Ole, Ingo und Daniel    –   CC-BY-NC-ND 4.0: netzpolitik.orgWoher kommt eigentlich unser Spendenziel? Wie wollen wir das erreichen? Und was passiert, wenn es nicht gelingt? Das bespricht Ingo in der neuen Folge unseres Hinterg",
+      "link": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Melde-Mechanismen: Meta bessert oberflächlich nach",
+      "text": "Ein dünner Anstrich reicht nicht aus.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Beca PérezMit ihrem Gesetz über digitale Dienste hat die EU-Kommission bewirkt, dass sich Inhalte auf Facebook und Instagram bald besser melden lassen. Es bleiben jedoch ungelöste Prob",
+      "link": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
+      "text": "SPD-Generalsekretär Tim Klüssendorf soll das neue Grundsatzprogramm der Sozialdemokraten verantworten – und muss dabei auf viele Stimmen hören.    –   Alle Rechte vorbehalten: Metodi PopowIn mehr als einhundert Thesen versucht sich die SPD daran, der nach cyberlibertären Vorstell",
+      "link": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/"
+    }
+  ]
+}

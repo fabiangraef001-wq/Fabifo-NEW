@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:07+00:00",
+  "updated": "2026-12-06T14:16+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
@@ -52,7 +52,6 @@
       "unit": "$",
       "change_pct": -1.4,
       "history": [
-        94.6,
         95.4,
         95.7,
         94.8,
@@ -67,7 +66,6 @@
       "unit": "$",
       "change_pct": 0.33,
       "history": [
-        3535.8,
         3639.6,
         3665.8,
         3627.7,
@@ -107,90 +105,89 @@
     }
   },
   "ticker_relevant": [
-    "nasdaq100",
-    "ecb_rate"
+    "eurusd"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
-    "text": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+    "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+    "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+    "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
-        "text": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+        "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+        "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+        "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Geiselnahme an Kupfermine in Pakistan",
-        "text": "In Pakistans Unruheregion Belutschistan kommt es immer wieder zu bewaffneten Zwischenfällen. Jetzt haben Angreifer viele Menschen als Geiseln genommen, unter ihnen auch Ausländer. Mindestens fünf Menschen wurden getötet.",
-        "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html"
+        "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+        "text": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
+        "link": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Kanadischer Premierminister Carney erhält Karlspreis",
-        "text": "Adenauer, Selenskyj und zuletzt Draghi: Sie alle haben den Karlspreis bereits bekommen - die wichtigste Auszeichnung für Verdienste um die europäische Einigung. Der nächste Preisträger kommt erstmals aus Kanada.",
-        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/karlspreis-fuer-carney-100.html"
+        "title": "Gemälde von TV-Maler Bob Ross versteigert",
+        "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
+        "link": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
-        "text": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
+        "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+        "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
+        "link": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
-        "text": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
+        "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+        "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
+        "link": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
-        "text": "Fahrten zum Arzt, einkaufen, Rasenmähen - im Westerwald vermittelt der Verein \"Wäller helfen\" Unterstützung im Alltag. Immer mehr Anfragen kommen nicht von Privatleuten, sondern von Behörden. Bei den Ehrenamtlern sorgt das für Frust. Von M. Eiden und H. Schäfer.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html"
+        "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
+        "text": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
+        "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+        "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+        "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wie China den Bau von Rechenzentren vorantreibt",
+        "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trump benennt Berg und Wald nach Western-Star John Wayne",
+        "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
+        "link": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+        "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
+        "link": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+        "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
         "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
         "link": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Warum Polen in der NATO immer selbstbewusster auftritt",
-        "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-        "link": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-        "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf die Ukraine. Mindestens vier Menschen starben.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
-        "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
-        "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
-        "text": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
-        "link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-        "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html"
       }
     ],
     "eu": [
@@ -234,25 +231,25 @@
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-        "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
-        "link": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
-        "text": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
-        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
-        "text": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"
+        "title": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
+        "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
+        "link": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Trugbild: Schoßhund als Nebenjob",
+      "text": "Diogenes oder: Der Sonderling als Attraktion.     –   Gemeinfrei: John William Waterhouse / Wikimedia CommonsDie Erotikmesse Venus hält so einige Überraschungen bereit, etwa die Wiederentdeckung zum Teil längst vergessener Berufe. Und das hat viel mit „künstlicher Intelligenz“ zu",
+      "link": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+      "text": "(Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Markus SpiskeSeit Tagen prasseln Hiobsbotschaften auf uns ein, wonach bestehende Verschlüsselungssysteme in Gefahr sind. Doch welche Risiken bestehen tatsächlich und wie können wir uns gegen sie schützen? Wir ",
+      "link": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
@@ -261,7 +258,7 @@
     },
     {
       "source": "netzpolitik.org",
-      "title": "#315 Off The Record: „Hey Leute, wie brauchen übrigens noch fast 500.000 Euro“",
+      "title": "#315 Off The Record: „Hey Leute, wir brauchen übrigens noch fast 500.000 Euro“",
       "text": "Das nächste Dreier-Selfie wieder ohne Portrait-Modus: Ole, Ingo und Daniel    –   CC-BY-NC-ND 4.0: netzpolitik.orgWoher kommt eigentlich unser Spendenziel? Wie wollen wir das erreichen? Und was passiert, wenn es nicht gelingt? Das bespricht Ingo in der neuen Folge unseres Hinterg",
       "link": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro/"
     },
@@ -276,18 +273,6 @@
       "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
       "text": "SPD-Generalsekretär Tim Klüssendorf soll das neue Grundsatzprogramm der Sozialdemokraten verantworten – und muss dabei auf viele Stimmen hören.    –   Alle Rechte vorbehalten: Metodi PopowIn mehr als einhundert Thesen versucht sich die SPD daran, der nach cyberlibertären Vorstell",
       "link": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
-      "text": "Nächtliche Sperrstunde: Bleib in deinem Zimmer, geh nicht auf TikTok. (Symbolbild)     –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Ivan Baton; Bearbeitung: netzpolitik.orgWer sein Alter nicht nachweisen kann, soll nachts nicht mehr daddeln dürfen. Bei den EU-Verhandlun",
-      "link": "https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
-      "text": "Hat sich in die USA abgesetzt: Der ehemalige polnische Justizminister Zbigniew Ziobro.    –   Alle Rechte vorbehalten: newspixDer polnische Premierminister Donald Tusk beschuldigt die rechte Vorgänger-Regierung, ihn mit dem Spionagetool Pegasus überwacht zu haben. Laut der parlam",
-      "link": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich/"
     }
   ]
 }
