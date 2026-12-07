@@ -1,0 +1,279 @@
+{
+  "updated": "2026-12-07T16:46+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25790.1,
+      "unit": "Pkt.",
+      "change_pct": -0.49,
+      "history": [
+        25441.2,
+        25373.7,
+        25558.8,
+        25801.2,
+        25812.7,
+        25917.1,
+        25790.1
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26414.1,
+      "unit": "Pkt.",
+      "change_pct": -1.79,
+      "history": [
+        26726.4,
+        27065.4,
+        27523.8,
+        27367.6,
+        27611.0,
+        26895.4,
+        26414.1
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7216.5,
+      "unit": "Pkt.",
+      "change_pct": -1.1,
+      "history": [
+        7297.5,
+        7344.7,
+        7404.2,
+        7401.3,
+        7406.0,
+        7297.1,
+        7216.5
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.9,
+      "unit": "$",
+      "change_pct": -0.76,
+      "history": [
+        95.7,
+        94.8,
+        95.3,
+        92.9,
+        91.6,
+        90.9
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3782.1,
+      "unit": "$",
+      "change_pct": -0.03,
+      "history": [
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3,
+        3782.1
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0868,
+      "unit": "",
+      "change_pct": 0.51,
+      "history": [
+        1.0972,
+        1.0933,
+        1.0883,
+        1.0858,
+        1.0844,
+        1.0813,
+        1.0868
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "gold"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+    "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
+    "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+        "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
+        "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
+        "text": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+        "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
+        "link": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nvidia-Affäre zieht weitere Kreise",
+        "text": "Nicht nur der Nvidia-Chef, auch ein weiterer ehemaliger Topmanager des KI-Vorreiters hatte eine brisante Beziehung. Auch sie könnte die die nationalen Sicherheitsinteressen der USA betreffen. Von D. Landmesser.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Tesla und SpaceX beenden Fusionsgespräche",
+        "text": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
+        "text": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
+        "link": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+        "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
+        "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+        "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
+        "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
+        "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
+        "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+        "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+        "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Eisenkot meldet Regierungsbildung in Israel",
+        "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen.",
+        "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
+        "text": "European Commission Speech Brussels, 07 Dec 2026 I have the honour to speak on behalf of the European Union and its Member States.\nLet me start by thanking the International Committee of the Red Cross and the ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 07 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 07 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU 504 Mio. EUR an Lettland  ausDie Europäische Kommission hat heute 504 Mio. EUR im Rahmen der Aufbau- und Resilie...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2711"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines",
+        "text": "European Commission Speech Brussels, 07 Dec 2026 Today, we come up with something that is important, that has been part of our daily work for almost one year and a half, which are the merger guidelines.\nThe cu...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission nimmt neue EU-Fusionskontrollleitlinien an",
+        "text": "European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission hat heute nach einer ambitionierten Überarbeitung und einer historischen Reform in der EU-Fusionskontrolle die neuen EU-Fusionskontrollleitlinien angenommen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2673"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Eiropas komisāra Valda Dombrovska runa Latvijas Atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā",
+        "text": "European Commission Runa Riga, 07 Dec 2026 Augsti godātais finanšu ministra kungs,\nAugsti godātais Bērnu slimnīcas priekšsēdētāja kungs,\ngodātie klātesošie!\n \nMan ir prieks šodien atgriezties Bērnu slimn...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "EU erzielt Fortschritte bei der Verwirklichung der Null-Schadstoff-Ziele für 2030, einschließlich eines anhaltenden Rückgangs der Luftverschmutzung",
+        "text": "European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission und die Europäische Umweltagentur (EUA) haben heute den dritten Null-Schadstoff-Überwachungs- und Prospektivbericht veröffentlicht, der einen Überblick über die Arbeit der EU zur Erreichung der ",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2688"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
+        "text": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
+      "text": "Nach den Vorwürfen von Collien Fernandes an ihren Ex-Mann im Frühjahr haben mehr Menschen  Beratung gesucht.Auch Männer sind von digitaler sexualisierter Gewalt betroffen. Täterschaft wird nur Männern zugeschrieben und das sei falsch, sagt die Expertin Judith Neubauer im Intervie",
+      "link": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
+      "text": "Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton SavinovSeit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrec",
+      "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "AlgorithmWatch-Studie: Das Schufa-Monopol ist nicht alternativlos",
+      "text": "Der persönliche Schufa-Score: ein Zahlenwert, der darüber entscheidet, wie kreditwürdig ein Mensch ist. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / WolfilserDie Schufa steht immer wieder in der Kritik. Doch wie könnte ein gerechteres Kredit-Scoring in Deutschland aussehe",
+      "link": "https://netzpolitik.org/2026/algorithmwatch-studie-das-schufa-monopol-ist-nicht-alternativlos/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Trugbild: Schoßhund als Nebenjob",
+      "text": "Diogenes oder: Der Sonderling als Attraktion.     –   Gemeinfrei: John William Waterhouse / Wikimedia CommonsDie Erotikmesse Venus hält so einige Überraschungen bereit, etwa die Wiederentdeckung zum Teil längst vergessener Berufe. Und das hat viel mit „künstlicher Intelligenz“ zu",
+      "link": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+      "text": "(Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Markus SpiskeSeit Tagen prasseln Hiobsbotschaften auf uns ein, wonach bestehende Verschlüsselungssysteme in Gefahr sind. Doch welche Risiken bestehen tatsächlich und wie können wir uns gegen sie schützen? Wir ",
+      "link": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 49. Kalenderwoche geht zu Ende. Wir haben 21 neue Texte mit insgesamt 188.002 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/"
+    }
+  ]
+}

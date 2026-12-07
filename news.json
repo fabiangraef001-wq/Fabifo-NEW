@@ -1,92 +1,92 @@
 {
-  "updated": "2026-12-06T14:16+00:00",
+  "updated": "2026-12-07T16:46+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25917.1,
+      "value": 25790.1,
       "unit": "Pkt.",
-      "change_pct": 0.4,
+      "change_pct": -0.49,
       "history": [
-        25215.5,
         25441.2,
         25373.7,
         25558.8,
         25801.2,
         25812.7,
-        25917.1
+        25917.1,
+        25790.1
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 26895.4,
+      "value": 26414.1,
       "unit": "Pkt.",
-      "change_pct": -2.59,
+      "change_pct": -1.79,
       "history": [
-        26046.9,
         26726.4,
         27065.4,
         27523.8,
         27367.6,
         27611.0,
-        26895.4
+        26895.4,
+        26414.1
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7297.1,
+      "value": 7216.5,
       "unit": "Pkt.",
-      "change_pct": -1.47,
+      "change_pct": -1.1,
       "history": [
-        7182.8,
         7297.5,
         7344.7,
         7404.2,
         7401.3,
         7406.0,
-        7297.1
+        7297.1,
+        7216.5
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 91.6,
+      "value": 90.9,
       "unit": "$",
-      "change_pct": -1.4,
+      "change_pct": -0.76,
       "history": [
-        95.4,
         95.7,
         94.8,
         95.3,
         92.9,
-        91.6
+        91.6,
+        90.9
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3783.3,
+      "value": 3782.1,
       "unit": "$",
-      "change_pct": 0.33,
+      "change_pct": -0.03,
       "history": [
-        3639.6,
         3665.8,
         3627.7,
         3679.5,
         3770.9,
-        3783.3
+        3783.3,
+        3782.1
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0813,
+      "value": 1.0868,
       "unit": "",
-      "change_pct": -0.29,
+      "change_pct": 0.51,
       "history": [
-        1.097,
         1.0972,
         1.0933,
         1.0883,
         1.0858,
         1.0844,
-        1.0813
+        1.0813,
+        1.0868
       ]
     },
     "fed_rate": {
@@ -105,139 +105,158 @@
     }
   },
   "ticker_relevant": [
-    "eurusd"
+    "dax",
+    "gold"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-    "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
-    "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
+    "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+    "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
+    "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-        "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
-        "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
+        "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+        "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
+        "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
-        "text": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
-        "link": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html"
+        "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
+        "text": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Gemälde von TV-Maler Bob Ross versteigert",
-        "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
-        "link": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+        "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+        "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
+        "link": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
-        "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
-        "link": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html"
+        "title": "Nvidia-Affäre zieht weitere Kreise",
+        "text": "Nicht nur der Nvidia-Chef, auch ein weiterer ehemaliger Topmanager des KI-Vorreiters hatte eine brisante Beziehung. Auch sie könnte die die nationalen Sicherheitsinteressen der USA betreffen. Von D. Landmesser.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
-        "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
-        "link": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html"
+        "title": "Tesla und SpaceX beenden Fusionsgespräche",
+        "text": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
-        "text": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
-        "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html"
+        "title": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
+        "text": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
+        "link": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-        "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-        "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html"
+        "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+        "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wie China den Bau von Rechenzentren vorantreibt",
-        "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
-        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html"
+        "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
+        "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Trump benennt Berg und Wald nach Western-Star John Wayne",
-        "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
-        "link": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html"
+        "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+        "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
+        "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-        "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
-        "link": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+        "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
+        "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
+        "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-        "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html"
+        "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+        "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+        "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-        "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
-        "link": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html"
+        "title": "Eisenkot meldet Regierungsbildung in Israel",
+        "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen.",
+        "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
-        "text": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan,\nDear members of the press,\nLadies and Gentlemen,\n \nWe had a very productive Competitiveness Council.\nI thank the Irish Presiden...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708"
+        "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
+        "text": "European Commission Speech Brussels, 07 Dec 2026 I have the honour to speak on behalf of the European Union and its Member States.\nLet me start by thanking the International Committee of the Red Cross and the ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717"
       },
       {
         "source": "EU-Kommission",
-        "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
-        "text": "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. \nSenior representatives of the European Union, National Security Adviso...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707"
+        "title": "Tägliche Nachrichten 07 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 07 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU 504 Mio. EUR an Lettland  ausDie Europäische Kommission hat heute 504 Mio. EUR im Rahmen der Aufbau- und Resilie...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2711"
       },
       {
         "source": "EU-Kommission",
-        "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
-        "text": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\n \nThis debate comes at the right moment. Our space sector is being reshaped. Fast.\nSpace d...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706"
+        "title": "Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines",
+        "text": "European Commission Speech Brussels, 07 Dec 2026 Today, we come up with something that is important, that has been part of our daily work for almost one year and a half, which are the merger guidelines.\nThe cu...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
-        "text": "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen,\nThank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM.\nThe na...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702"
+        "title": "Kommission nimmt neue EU-Fusionskontrollleitlinien an",
+        "text": "European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission hat heute nach einer ambitionierten Überarbeitung und einer historischen Reform in der EU-Fusionskontrolle die neuen EU-Fusionskontrollleitlinien angenommen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2673"
       },
       {
         "source": "EU-Kommission",
-        "title": "Tägliche Nachrichten 04 / 12 / 2026",
-        "text": "European Commission Nachrichten des Tages Brussels, 04 Dec 2026 Frankreich erhält erste Zahlung in Höhe von 2,3 Mrd. EUR im Rahmen des SAFE-VerteidigungsinstrumentsHeute erhielt Frankreich seine erste Zahlung in Höhe von 2,3...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2701"
+        "title": "Eiropas komisāra Valda Dombrovska runa Latvijas Atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā",
+        "text": "European Commission Runa Riga, 07 Dec 2026 Augsti godātais finanšu ministra kungs,\nAugsti godātais Bērnu slimnīcas priekšsēdētāja kungs,\ngodātie klātesošie!\n \nMan ir prieks šodien atgriezties Bērnu slimn...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709"
       },
       {
         "source": "EU-Kommission",
-        "title": "Speech by Commissioner Lahbib at the Access City Awards",
-        "text": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved.\nOn your way in this morning, maybe you used a ramp or took the lift. ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2700"
+        "title": "EU erzielt Fortschritte bei der Verwirklichung der Null-Schadstoff-Ziele für 2030, einschließlich eines anhaltenden Rückgangs der Luftverschmutzung",
+        "text": "European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission und die Europäische Umweltagentur (EUA) haben heute den dritten Null-Schadstoff-Überwachungs- und Prospektivbericht veröffentlicht, der einen Überblick über die Arbeit der EU zur Erreichung der ",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2688"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
-        "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
-        "link": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html"
+        "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
+        "text": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
+      "text": "Nach den Vorwürfen von Collien Fernandes an ihren Ex-Mann im Frühjahr haben mehr Menschen  Beratung gesucht.Auch Männer sind von digitaler sexualisierter Gewalt betroffen. Täterschaft wird nur Männern zugeschrieben und das sei falsch, sagt die Expertin Judith Neubauer im Intervie",
+      "link": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
+      "text": "Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton SavinovSeit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrec",
+      "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "AlgorithmWatch-Studie: Das Schufa-Monopol ist nicht alternativlos",
+      "text": "Der persönliche Schufa-Score: ein Zahlenwert, der darüber entscheidet, wie kreditwürdig ein Mensch ist. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / WolfilserDie Schufa steht immer wieder in der Kritik. Doch wie könnte ein gerechteres Kredit-Scoring in Deutschland aussehe",
+      "link": "https://netzpolitik.org/2026/algorithmwatch-studie-das-schufa-monopol-ist-nicht-alternativlos/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Trugbild: Schoßhund als Nebenjob",
@@ -255,24 +274,6 @@
       "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
       "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 49. Kalenderwoche geht zu Ende. Wir haben 21 neue Texte mit insgesamt 188.002 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
       "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "#315 Off The Record: „Hey Leute, wir brauchen übrigens noch fast 500.000 Euro“",
-      "text": "Das nächste Dreier-Selfie wieder ohne Portrait-Modus: Ole, Ingo und Daniel    –   CC-BY-NC-ND 4.0: netzpolitik.orgWoher kommt eigentlich unser Spendenziel? Wie wollen wir das erreichen? Und was passiert, wenn es nicht gelingt? Das bespricht Ingo in der neuen Folge unseres Hinterg",
-      "link": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Melde-Mechanismen: Meta bessert oberflächlich nach",
-      "text": "Ein dünner Anstrich reicht nicht aus.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Beca PérezMit ihrem Gesetz über digitale Dienste hat die EU-Kommission bewirkt, dass sich Inhalte auf Facebook und Instagram bald besser melden lassen. Es bleiben jedoch ungelöste Prob",
-      "link": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
-      "text": "SPD-Generalsekretär Tim Klüssendorf soll das neue Grundsatzprogramm der Sozialdemokraten verantworten – und muss dabei auf viele Stimmen hören.    –   Alle Rechte vorbehalten: Metodi PopowIn mehr als einhundert Thesen versucht sich die SPD daran, der nach cyberlibertären Vorstell",
-      "link": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/"
     }
   ]
 }
