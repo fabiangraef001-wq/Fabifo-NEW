@@ -1,0 +1,287 @@
+{
+  "updated": "2026-12-08T16:27+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25709.4,
+      "unit": "Pkt.",
+      "change_pct": -0.35,
+      "history": [
+        25373.7,
+        25558.8,
+        25801.2,
+        25812.7,
+        25917.1,
+        25799.4,
+        25709.4
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26495.4,
+      "unit": "Pkt.",
+      "change_pct": 0.16,
+      "history": [
+        27065.4,
+        27523.8,
+        27367.6,
+        27611.0,
+        26895.4,
+        26454.2,
+        26495.4
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7215.6,
+      "unit": "Pkt.",
+      "change_pct": -0.1,
+      "history": [
+        7344.7,
+        7404.2,
+        7401.3,
+        7406.0,
+        7297.1,
+        7222.5,
+        7215.6
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 89.6,
+      "unit": "$",
+      "change_pct": -0.33,
+      "history": [
+        95.7,
+        94.8,
+        95.3,
+        92.9,
+        91.6,
+        89.9,
+        89.6
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3801.7,
+      "unit": "$",
+      "change_pct": 0.45,
+      "history": [
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3,
+        3784.8,
+        3801.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0877,
+      "unit": "",
+      "change_pct": 0.51,
+      "history": [
+        1.0933,
+        1.0883,
+        1.0858,
+        1.0844,
+        1.0813,
+        1.0822,
+        1.0877
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "fed_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
+    "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
+    "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
+        "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
+        "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
+        "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Schauspielerin und Sängerin Cornelia Froboess gestorben",
+        "text": "Ihr Lied \"Pack die Badehose ein\" machte Cornelia Froboess zum Kinderstar. Später feierte sie als Schauspielerin Erfolge - mit Charakterrollen in Film, Fernsehen und am Theater. Froeboess wurde 83 Jahre alt.",
+        "link": "https://www.tagesschau.de/kultur/tod-cornelia-froboess-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
+        "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
+        "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
+        "text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "NRW setzt Versprechen um - auch drittes Kitajahr wird kostenlos",
+        "text": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "KI-Boom treibt Chinas Handelsüberschuss",
+        "text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wadephul in China - Putin, Handel und viel Schnee",
+        "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+        "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+        "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+        "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+        "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+        "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+        "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Roswall's speech at the event, 'Water for Prosperity'",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished guests,\nThe European Union welcomes this Interactive Dialogue on “Water for Prosperity” and the strong vision set out in the concept...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Roswall's speech at the high-level event, ‘Accelerating Progress Towards SDG6: The Approach of the EU Water Resilience Strategy'",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished delegates, panellists, experts.\nA warm welcome to you all.\nI am delighted to see such experience and expertise here today.\nIt makes ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2747"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Opening address by Commissioner Dombrovskis at the first meeting of the Simplification Panel",
+        "text": "European Commission Statement Brussels, 08 Dec 2026 In today's challenging and unpredictable world, Europe needs to sharpen its competitive edge.\nThat is the only way to build our resilience and secure our prospe...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Erklärung von Exekutiv-Vizepräsidentin Virkkunen und Kommissionsmitglied McGrath vor dem Internationalen Tag der Korruptionsbekämpfung",
+        "text": "European Commission Erklärung Brussels, 08 Dec 2026 Am Internationalen Tag der Korruptionsbekämpfung bekräftigen wir unser Engagement für die Verhütung und Bekämpfung von Korruption in all ihren Formen und für die Stärkung einer Kultur der Integrität, Transparenz und Rechenschaft",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2742"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Roswall's Statement at the First Plenary of the UN Water Conference 2026",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Mr President,\nMr Secretary General,\nDistinguished Heads of State and Government,\nOn behalf of the European Union, let me thank the United Arab Emirates and Sene...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Roswall's speech at the event, ‘Water for Prosperity: Partnerships for Investment Readiness, Country Implementation Pathways and Delivery' hosted by the UN Development Programme",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Distinguished guests, ladies and gentlemen,\nThank you for joining us. And thank you to Deputy Administrator Xu and UNDP for helping to organise today's importan...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2740"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
+        "text": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
+        "text": "Der DAX startet heute einen Erholungsversuch. Dabei sind die Voraussetzungen nicht ideal: Die deutsche Industrieproduktion schrumpft, und in den USA steht am Mittwoch der Zinsentscheid der Notenbank an.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX gerät aus dem Tritt",
+        "text": "Neue Sorgen um Nvidia hielten die Märkte zu Wochenbeginn auf Trab. Der DAX konnte sich nach vier Gewinntagen nicht mehr im Plus halten. Zunehmend rückt auch die Geldpolitik wieder in den Fokus.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Gefahrenabwehr in Berlin: Dieser Mann soll eine elektronische Fußfessel tragen, weil er an einem Kraftwerk vorbeipaddelte",
+      "text": "Achtung! Wer in diese Richtung paddelt, macht sich ab der nächsten Kurve verdächtig.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Henry AddoVermutlich erstmals in Deutschland will die Polizei einem linken Aktivisten eine elektronische Fußfessel anlegen. Sie glaubt, d",
+      "link": "https://netzpolitik.org/2026/gefahrenabwehr-in-berlin-dieser-mann-soll-eine-elektronische-fussfessel-tragen-weil-er-an-einem-kraftwerk-vorbeipaddelte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Live-Blog aus Magdeburg: AfD-Regierung steht fest",
+      "text": "Drohende Eskalation nahe der Staatskanzlei in Magdeburg.Heute wurde das erste Mal seit 1945 ein Rechtsextremist zum Ministerpräsidenten gewählt. Ulrich Siegmund hat im zweiten Wahlgang gewonnen, dann sein Kabinett vorgestellt und vereidigen lassen. Wir waren mit zwei Reporter:inn",
+      "link": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-afd-regierung-steht-fest/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
+      "text": "Nach den Vorwürfen von Collien Fernandes an ihren Ex-Mann im Frühjahr haben mehr Menschen  Beratung gesucht.Auch Männer sind von digitaler sexualisierter Gewalt betroffen. Täterschaft wird nur Männern zugeschrieben und das sei falsch, sagt die Expertin Judith Neubauer im Intervie",
+      "link": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
+      "text": "Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton SavinovSeit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrec",
+      "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "AlgorithmWatch-Studie: Das Schufa-Monopol ist nicht alternativlos",
+      "text": "Der persönliche Schufa-Score: ein Zahlenwert, der darüber entscheidet, wie kreditwürdig ein Mensch ist. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / WolfilserDie Schufa steht immer wieder in der Kritik. Doch wie könnte ein gerechteres Kredit-Scoring in Deutschland aussehe",
+      "link": "https://netzpolitik.org/2026/algorithmwatch-studie-das-schufa-monopol-ist-nicht-alternativlos/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Trugbild: Schoßhund als Nebenjob",
+      "text": "Diogenes oder: Der Sonderling als Attraktion.     –   Gemeinfrei: John William Waterhouse / Wikimedia CommonsDie Erotikmesse Venus hält so einige Überraschungen bereit, etwa die Wiederentdeckung zum Teil längst vergessener Berufe. Und das hat viel mit „künstlicher Intelligenz“ zu",
+      "link": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/"
+    }
+  ]
+}

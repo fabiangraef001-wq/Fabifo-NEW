@@ -1,92 +1,94 @@
 {
-  "updated": "2026-12-07T16:46+00:00",
+  "updated": "2026-12-08T16:27+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25790.1,
+      "value": 25709.4,
       "unit": "Pkt.",
-      "change_pct": -0.49,
+      "change_pct": -0.35,
       "history": [
-        25441.2,
         25373.7,
         25558.8,
         25801.2,
         25812.7,
         25917.1,
-        25790.1
+        25799.4,
+        25709.4
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 26414.1,
+      "value": 26495.4,
       "unit": "Pkt.",
-      "change_pct": -1.79,
+      "change_pct": 0.16,
       "history": [
-        26726.4,
         27065.4,
         27523.8,
         27367.6,
         27611.0,
         26895.4,
-        26414.1
+        26454.2,
+        26495.4
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7216.5,
+      "value": 7215.6,
       "unit": "Pkt.",
-      "change_pct": -1.1,
+      "change_pct": -0.1,
       "history": [
-        7297.5,
         7344.7,
         7404.2,
         7401.3,
         7406.0,
         7297.1,
-        7216.5
+        7222.5,
+        7215.6
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 90.9,
+      "value": 89.6,
       "unit": "$",
-      "change_pct": -0.76,
+      "change_pct": -0.33,
       "history": [
         95.7,
         94.8,
         95.3,
         92.9,
         91.6,
-        90.9
+        89.9,
+        89.6
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3782.1,
+      "value": 3801.7,
       "unit": "$",
-      "change_pct": -0.03,
+      "change_pct": 0.45,
       "history": [
         3665.8,
         3627.7,
         3679.5,
         3770.9,
         3783.3,
-        3782.1
+        3784.8,
+        3801.7
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0868,
+      "value": 1.0877,
       "unit": "",
       "change_pct": 0.51,
       "history": [
-        1.0972,
         1.0933,
         1.0883,
         1.0858,
         1.0844,
         1.0813,
-        1.0868
+        1.0822,
+        1.0877
       ]
     },
     "fed_rate": {
@@ -106,139 +108,157 @@
   },
   "ticker_relevant": [
     "dax",
-    "gold"
+    "fed_rate"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
-    "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
-    "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
+    "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
+    "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
+    "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
-        "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
-        "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
+        "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
+        "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
+        "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
-        "text": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html"
+        "title": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
+        "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
-        "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
-        "link": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
+        "title": "Schauspielerin und Sängerin Cornelia Froboess gestorben",
+        "text": "Ihr Lied \"Pack die Badehose ein\" machte Cornelia Froboess zum Kinderstar. Später feierte sie als Schauspielerin Erfolge - mit Charakterrollen in Film, Fernsehen und am Theater. Froeboess wurde 83 Jahre alt.",
+        "link": "https://www.tagesschau.de/kultur/tod-cornelia-froboess-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Nvidia-Affäre zieht weitere Kreise",
-        "text": "Nicht nur der Nvidia-Chef, auch ein weiterer ehemaliger Topmanager des KI-Vorreiters hatte eine brisante Beziehung. Auch sie könnte die die nationalen Sicherheitsinteressen der USA betreffen. Von D. Landmesser.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html"
+        "title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
+        "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
+        "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Tesla und SpaceX beenden Fusionsgespräche",
-        "text": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
+        "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
+        "text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
-        "text": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
-        "link": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html"
+        "title": "NRW setzt Versprechen um - auch drittes Kitajahr wird kostenlos",
+        "text": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "KI-Boom treibt Chinas Handelsüberschuss",
+        "text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wadephul in China - Putin, Handel und viel Schnee",
+        "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+        "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+        "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+        "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+        "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+        "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
         "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
         "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-        "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
-        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-        "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-        "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
-        "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
-        "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-        "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
-        "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Eisenkot meldet Regierungsbildung in Israel",
-        "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen.",
-        "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
-        "text": "European Commission Speech Brussels, 07 Dec 2026 I have the honour to speak on behalf of the European Union and its Member States.\nLet me start by thanking the International Committee of the Red Cross and the ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717"
+        "title": "Commissioner Roswall's speech at the event, 'Water for Prosperity'",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished guests,\nThe European Union welcomes this Interactive Dialogue on “Water for Prosperity” and the strong vision set out in the concept...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748"
       },
       {
         "source": "EU-Kommission",
-        "title": "Tägliche Nachrichten 07 / 12 / 2026",
-        "text": "European Commission Nachrichten des Tages Brussels, 07 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU 504 Mio. EUR an Lettland  ausDie Europäische Kommission hat heute 504 Mio. EUR im Rahmen der Aufbau- und Resilie...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2711"
+        "title": "Commissioner Roswall's speech at the high-level event, ‘Accelerating Progress Towards SDG6: The Approach of the EU Water Resilience Strategy'",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished delegates, panellists, experts.\nA warm welcome to you all.\nI am delighted to see such experience and expertise here today.\nIt makes ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2747"
       },
       {
         "source": "EU-Kommission",
-        "title": "Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines",
-        "text": "European Commission Speech Brussels, 07 Dec 2026 Today, we come up with something that is important, that has been part of our daily work for almost one year and a half, which are the merger guidelines.\nThe cu...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710"
+        "title": "Opening address by Commissioner Dombrovskis at the first meeting of the Simplification Panel",
+        "text": "European Commission Statement Brussels, 08 Dec 2026 In today's challenging and unpredictable world, Europe needs to sharpen its competitive edge.\nThat is the only way to build our resilience and secure our prospe...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission nimmt neue EU-Fusionskontrollleitlinien an",
-        "text": "European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission hat heute nach einer ambitionierten Überarbeitung und einer historischen Reform in der EU-Fusionskontrolle die neuen EU-Fusionskontrollleitlinien angenommen.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2673"
+        "title": "Erklärung von Exekutiv-Vizepräsidentin Virkkunen und Kommissionsmitglied McGrath vor dem Internationalen Tag der Korruptionsbekämpfung",
+        "text": "European Commission Erklärung Brussels, 08 Dec 2026 Am Internationalen Tag der Korruptionsbekämpfung bekräftigen wir unser Engagement für die Verhütung und Bekämpfung von Korruption in all ihren Formen und für die Stärkung einer Kultur der Integrität, Transparenz und Rechenschaft",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2742"
       },
       {
         "source": "EU-Kommission",
-        "title": "Eiropas komisāra Valda Dombrovska runa Latvijas Atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā",
-        "text": "European Commission Runa Riga, 07 Dec 2026 Augsti godātais finanšu ministra kungs,\nAugsti godātais Bērnu slimnīcas priekšsēdētāja kungs,\ngodātie klātesošie!\n \nMan ir prieks šodien atgriezties Bērnu slimn...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709"
+        "title": "Commissioner Roswall's Statement at the First Plenary of the UN Water Conference 2026",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Mr President,\nMr Secretary General,\nDistinguished Heads of State and Government,\nOn behalf of the European Union, let me thank the United Arab Emirates and Sene...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741"
       },
       {
         "source": "EU-Kommission",
-        "title": "EU erzielt Fortschritte bei der Verwirklichung der Null-Schadstoff-Ziele für 2030, einschließlich eines anhaltenden Rückgangs der Luftverschmutzung",
-        "text": "European Commission Pressemitteilung Brussels, 07 Dec 2026 Die Europäische Kommission und die Europäische Umweltagentur (EUA) haben heute den dritten Null-Schadstoff-Überwachungs- und Prospektivbericht veröffentlicht, der einen Überblick über die Arbeit der EU zur Erreichung der ",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2688"
+        "title": "Commissioner Roswall's speech at the event, ‘Water for Prosperity: Partnerships for Investment Readiness, Country Implementation Pathways and Delivery' hosted by the UN Development Programme",
+        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Distinguished guests, ladies and gentlemen,\nThank you for joining us. And thank you to Deputy Administrator Xu and UNDP for helping to organise today's importan...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2740"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
-        "text": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
+        "title": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
+        "text": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
+        "text": "Der DAX startet heute einen Erholungsversuch. Dabei sind die Voraussetzungen nicht ideal: Die deutsche Industrieproduktion schrumpft, und in den USA steht am Mittwoch der Zinsentscheid der Notenbank an.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX gerät aus dem Tritt",
+        "text": "Neue Sorgen um Nvidia hielten die Märkte zu Wochenbeginn auf Trab. Der DAX konnte sich nach vier Gewinntagen nicht mehr im Plus halten. Zunehmend rückt auch die Geldpolitik wieder in den Fokus.",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Gefahrenabwehr in Berlin: Dieser Mann soll eine elektronische Fußfessel tragen, weil er an einem Kraftwerk vorbeipaddelte",
+      "text": "Achtung! Wer in diese Richtung paddelt, macht sich ab der nächsten Kurve verdächtig.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Henry AddoVermutlich erstmals in Deutschland will die Polizei einem linken Aktivisten eine elektronische Fußfessel anlegen. Sie glaubt, d",
+      "link": "https://netzpolitik.org/2026/gefahrenabwehr-in-berlin-dieser-mann-soll-eine-elektronische-fussfessel-tragen-weil-er-an-einem-kraftwerk-vorbeipaddelte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Live-Blog aus Magdeburg: AfD-Regierung steht fest",
+      "text": "Drohende Eskalation nahe der Staatskanzlei in Magdeburg.Heute wurde das erste Mal seit 1945 ein Rechtsextremist zum Ministerpräsidenten gewählt. Ulrich Siegmund hat im zweiten Wahlgang gewonnen, dann sein Kabinett vorgestellt und vereidigen lassen. Wir waren mit zwei Reporter:inn",
+      "link": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-afd-regierung-steht-fest/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
@@ -262,18 +282,6 @@
       "title": "Trugbild: Schoßhund als Nebenjob",
       "text": "Diogenes oder: Der Sonderling als Attraktion.     –   Gemeinfrei: John William Waterhouse / Wikimedia CommonsDie Erotikmesse Venus hält so einige Überraschungen bereit, etwa die Wiederentdeckung zum Teil längst vergessener Berufe. Und das hat viel mit „künstlicher Intelligenz“ zu",
       "link": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
-      "text": "(Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Markus SpiskeSeit Tagen prasseln Hiobsbotschaften auf uns ein, wonach bestehende Verschlüsselungssysteme in Gefahr sind. Doch welche Risiken bestehen tatsächlich und wie können wir uns gegen sie schützen? Wir ",
-      "link": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
-      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 49. Kalenderwoche geht zu Ende. Wir haben 21 neue Texte mit insgesamt 188.002 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
-      "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/"
     }
   ]
 }
