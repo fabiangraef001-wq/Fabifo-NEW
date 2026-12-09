@@ -1,94 +1,94 @@
 {
-  "updated": "2026-12-08T16:27+00:00",
+  "updated": "2026-12-09T18:45+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25709.4,
+      "value": 25975.3,
       "unit": "Pkt.",
-      "change_pct": -0.35,
+      "change_pct": 0.84,
       "history": [
-        25373.7,
         25558.8,
         25801.2,
         25812.7,
         25917.1,
         25799.4,
-        25709.4
+        25759.0,
+        25975.3
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 26495.4,
+      "value": 26755.1,
       "unit": "Pkt.",
-      "change_pct": 0.16,
+      "change_pct": 0.24,
       "history": [
-        27065.4,
         27523.8,
         27367.6,
         27611.0,
         26895.4,
         26454.2,
-        26495.4
+        26691.4,
+        26755.1
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7215.6,
+      "value": 7243.7,
       "unit": "Pkt.",
-      "change_pct": -0.1,
+      "change_pct": -0.18,
       "history": [
-        7344.7,
         7404.2,
         7401.3,
         7406.0,
         7297.1,
         7222.5,
-        7215.6
+        7257.1,
+        7243.7
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 89.6,
+      "value": 87.9,
       "unit": "$",
-      "change_pct": -0.33,
+      "change_pct": -3.19,
       "history": [
-        95.7,
         94.8,
         95.3,
         92.9,
         91.6,
         89.9,
-        89.6
+        90.8,
+        87.9
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3801.7,
+      "value": 3804.1,
       "unit": "$",
-      "change_pct": 0.45,
+      "change_pct": 0.18,
       "history": [
-        3665.8,
         3627.7,
         3679.5,
         3770.9,
         3783.3,
         3784.8,
-        3801.7
+        3797.1,
+        3804.1
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0877,
+      "value": 1.0872,
       "unit": "",
-      "change_pct": 0.51,
+      "change_pct": 0.01,
       "history": [
-        1.0933,
         1.0883,
         1.0858,
         1.0844,
         1.0813,
         1.0822,
-        1.0877
+        1.0871,
+        1.0872
       ]
     },
     "fed_rate": {
@@ -112,141 +112,171 @@
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
-    "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
-    "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+    "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will  Rundfunkstaatsverträge kündigen +",
+    "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
+    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
-        "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
-        "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"
+        "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will  Rundfunkstaatsverträge kündigen +",
+        "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
+        "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
-        "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
+        "title": "V-Leute in Sachsen-Anhalt - Operation Quellenschutz",
+        "text": "Das Bundesamt für Verfassungsschutz hat nach Recherchen von WDR und NDR bereits vor Wochen V-Leute aus der rechtsextremen Szene Sachsen-Anhalts übernommen - um sie vor einer möglichen Enttarnung durch die neue AfD-Landesregierung zu schützen.",
+        "link": "https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Schauspielerin und Sängerin Cornelia Froboess gestorben",
-        "text": "Ihr Lied \"Pack die Badehose ein\" machte Cornelia Froboess zum Kinderstar. Später feierte sie als Schauspielerin Erfolge - mit Charakterrollen in Film, Fernsehen und am Theater. Froeboess wurde 83 Jahre alt.",
-        "link": "https://www.tagesschau.de/kultur/tod-cornelia-froboess-100.html"
+        "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+        "text": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
-        "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
-        "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
+        "title": "Großeinsatz: Kinder nach Schulbus-Unfall in Bayern teils schwer verletzt",
+        "text": "Bei einem Unfall mit einem Schulbus im niederbayerischen Obernzell sind 19 Kinder verletzt worden, einige von ihnen schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen Straßengraben. Die Unfallursache ist noch unklar.",
+        "link": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
-        "text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html"
+        "title": "Das Fachwissen sitzt im Kabinett Siegmund in der zweiten Reihe",
+        "text": "Erstmals stellt die AfD in Sachsen-Anhalt eine Regierung. Acht Minister sollen das Parteiprogramm schnell umsetzen. Doch sie bringen wenig Erfahrung mit. Die Fachleute sitzen in der zweiten Reihe. Von Lars Frohmüller.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "NRW setzt Versprechen um - auch drittes Kitajahr wird kostenlos",
-        "text": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
-        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html"
+        "title": "Organspende: Ist eine Widerspruchsregelung die Lösung?",
+        "text": "Heute wird der Bundestag entscheiden, ob für eine Organspende künftig ausreicht, dass der potenzielle Spender nicht ausdrücklich widersprochen hat. Ob das allein zu Verbesserungen führen würde, ist umstritten. Von Thomas Denzel und Jenni Rieger.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "KI-Boom treibt Chinas Handelsüberschuss",
-        "text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html"
+        "title": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+        "text": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es Zweifel.",
+        "link": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wadephul in China - Putin, Handel und viel Schnee",
-        "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-        "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+        "title": "Teile von umstrittener Justizreform von israelischem Parlament gekippt",
+        "text": "Drei Jahre ist es her, dass Israels Premier Netanjahu mit seinen Plänen für eine Justizreform monatelange Proteste auslöste. Jetzt hat das neu zusammengesetzte Parlament wesentliche Teile zurückgenommen.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-        "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
-        "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"
+        "title": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
+        "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
+        "link": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-        "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
-        "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+        "title": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
+        "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
-        "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
-        "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+        "title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
+        "text": "Die Zahl der Kriegsdienstverweigerer in Deutschland steigt weiter steil an. Von Anfang Januar bis Ende November gingen bereits über 18.000 Anträge auf Kriegsdienstverweigerung beim zuständigen Amt ein.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+        "text": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Commissioner Roswall's speech at the event, 'Water for Prosperity'",
-        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished guests,\nThe European Union welcomes this Interactive Dialogue on “Water for Prosperity” and the strong vision set out in the concept...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748"
+        "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
+        "text": "European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies,  \nHonourable Ministers, \nDistinguished representatives of the African Union and African Ministers' Council on Water,  \nDear partners, ladies and g...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commissioner Roswall's speech at the high-level event, ‘Accelerating Progress Towards SDG6: The Approach of the EU Water Resilience Strategy'",
-        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Excellencies, distinguished delegates, panellists, experts.\nA warm welcome to you all.\nI am delighted to see such experience and expertise here today.\nIt makes ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2747"
+        "title": "Commissioner Roswall's speech at the event, ‘Meet the Leader Engagement with Young Water Envoys'",
+        "text": "European Commission Speech Abu Dhabi, 09 Dec 2026 Dear Global Youth Water Envoys, \nLadies and gentlemen, \nI am delighted to have this chance to meet you.  \nWater is a “super connector”.  \nIt connects people to ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793"
       },
       {
         "source": "EU-Kommission",
-        "title": "Opening address by Commissioner Dombrovskis at the first meeting of the Simplification Panel",
-        "text": "European Commission Statement Brussels, 08 Dec 2026 In today's challenging and unpredictable world, Europe needs to sharpen its competitive edge.\nThat is the only way to build our resilience and secure our prospe...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745"
+        "title": "Remarks by Commissioner Várhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'",
+        "text": "European Commission Speech Brussels, 09 Dec 2026 Good afternoon, everybody.\nIt has been two years to the day since we took up this mandate. At the start of the mandate, I think I made a very clear commitment t...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792"
       },
       {
         "source": "EU-Kommission",
-        "title": "Erklärung von Exekutiv-Vizepräsidentin Virkkunen und Kommissionsmitglied McGrath vor dem Internationalen Tag der Korruptionsbekämpfung",
-        "text": "European Commission Erklärung Brussels, 08 Dec 2026 Am Internationalen Tag der Korruptionsbekämpfung bekräftigen wir unser Engagement für die Verhütung und Bekämpfung von Korruption in all ihren Formen und für die Stärkung einer Kultur der Integrität, Transparenz und Rechenschaft",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2742"
+        "title": "Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain",
+        "text": "European Commission Speech Brussels, 09 Dec 2026 The humanitarian system is under immense pressure. 300 million people need aid just to survive. That is the equivalent of two out of every three people in the E...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commissioner Roswall's Statement at the First Plenary of the UN Water Conference 2026",
-        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Mr President,\nMr Secretary General,\nDistinguished Heads of State and Government,\nOn behalf of the European Union, let me thank the United Arab Emirates and Sene...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741"
+        "title": "Tägliche Nachrichten 09 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 09 Dec 2026 EU verbietet Ausfuhren von schwarzer Batteriemasse in Nicht-OECD-LänderAb dem 9. Dezember 2026 wird die Ausfuhr von Batterierecyclingabfällen – der sogenannten ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2789"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commissioner Roswall's speech at the event, ‘Water for Prosperity: Partnerships for Investment Readiness, Country Implementation Pathways and Delivery' hosted by the UN Development Programme",
-        "text": "European Commission Speech Abu Dhabi, 08 Dec 2026 Distinguished guests, ladies and gentlemen,\nThank you for joining us. And thank you to Deputy Administrator Xu and UNDP for helping to organise today's importan...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2740"
+        "title": "Speech by Commissioner Kubilius at ASD Brussels Conference 2026",
+        "text": "European Commission Speech Brussels, 09 Dec 2026 Soon we'll reach the 5th anniversary of the war against Ukraine.\nAnd recently we had the 2nd anniversary of this Commission.\nA lot has been achieved. But a lot ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
-        "text": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
-        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+        "title": "Marktbericht: DAX auf Klettertour",
+        "text": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
-        "text": "Der DAX startet heute einen Erholungsversuch. Dabei sind die Voraussetzungen nicht ideal: Die deutsche Industrieproduktion schrumpft, und in den USA steht am Mittwoch der Zinsentscheid der Notenbank an.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html"
+        "title": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
+        "text": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von Alina Leimbach.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX gerät aus dem Tritt",
-        "text": "Neue Sorgen um Nvidia hielten die Märkte zu Wochenbeginn auf Trab. Der DAX konnte sich nach vier Gewinntagen nicht mehr im Plus halten. Zunehmend rückt auch die Geldpolitik wieder in den Fokus.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
+        "title": "Marktbericht: Trump attackiert  US-Notenbank vor Zinsentscheid",
+        "text": "An den Kapitalmärkten gibt es keine Zweifel: Die US-Notenbank Federal Reserve (Fed) wird am Abend die Zinsen weiter erhöhen. Störfeuer kommt aber weiter aus dem politischen Washington. Von Robert Minde.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
+      "text": "Digitalminister Karsten Wildberger wärmt die Debatte um die Netzneutralität auf – und erntet Proteste aus der Zivilgesellschaft. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / dtsDie EU-Verhandlungen zum Digital Networks Act könnten eine Gelegenheit bieten, die Netzneutrali",
+      "link": "https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Bundespolizei: BfDI warnt vor Überwachung mit kommerziellen Handy-Standortdaten",
+      "text": "Geortet. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: John Simitopoulos; Bearbeitung: netzpolitik.orgEin Werkzeug, um Menschen anhand ihrer Standortdaten aus Handy-Apps zu verfolgen: So etwas soll die Bundespolizei laut einem Bericht erworben haben. Für ",
+      "link": "https://netzpolitik.org/2026/bundespolizei-bfdi-warnt-vor-ueberwachung-mit-kommerziellen-handy-standortdaten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Sachsen-Anhalt: Gelassenheit ist keine Option",
+      "text": "Überall in Deutschland haben Menschen gegen die Wahl Siegmunds zum Ministerpräsidenten protestiert, hier in Aachen.    –   Alle Rechte vorbehalten: IMAGO / STEINSIEK.CHDie AfD stellt erstmals einen Ministerpräsidenten. Was nun? Es gibt viele Möglichkeiten, sich für die Demokratie",
+      "link": "https://netzpolitik.org/2026/sachsen-anhalt-gelassenheit-ist-keine-option/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Wir befreien Informationen: Den Überwachern auf der Spur",
+      "text": "Die Polizei in Deutschland nutzt illegale Werbedaten und niemandem fällt es auf. Niemandem? Doch, uns! Wir von netzpolitik.org decken auf, mit welchen Mitteln uns Behörden überwachen. Dafür brauchen wir deine Unterstützung!",
+      "link": "https://netzpolitik.org/2026/wir-befreien-informationen-den-ueberwachern-auf-der-spur/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Gefahrenabwehr in Berlin: Dieser Mann soll eine elektronische Fußfessel tragen, weil er an einem Kraftwerk vorbeipaddelte",
@@ -256,32 +286,8 @@
     {
       "source": "netzpolitik.org",
       "title": "Live-Blog aus Magdeburg: AfD-Regierung steht fest",
-      "text": "Drohende Eskalation nahe der Staatskanzlei in Magdeburg.Heute wurde das erste Mal seit 1945 ein Rechtsextremist zum Ministerpräsidenten gewählt. Ulrich Siegmund hat im zweiten Wahlgang gewonnen, dann sein Kabinett vorgestellt und vereidigen lassen. Wir waren mit zwei Reporter:inn",
+      "text": "Drohende Eskalation nahe der Staatskanzlei in Magdeburg.Heute wurde das erste Mal seit 1945 eine rechtsextreme Landesregierung vereidigt. Wir waren mit zwei Reporter:innen in Magdeburg und haben den Tag mit einem Live-Blog begleitet.",
       "link": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-afd-regierung-steht-fest/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
-      "text": "Nach den Vorwürfen von Collien Fernandes an ihren Ex-Mann im Frühjahr haben mehr Menschen  Beratung gesucht.Auch Männer sind von digitaler sexualisierter Gewalt betroffen. Täterschaft wird nur Männern zugeschrieben und das sei falsch, sagt die Expertin Judith Neubauer im Intervie",
-      "link": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
-      "text": "Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton SavinovSeit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrec",
-      "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "AlgorithmWatch-Studie: Das Schufa-Monopol ist nicht alternativlos",
-      "text": "Der persönliche Schufa-Score: ein Zahlenwert, der darüber entscheidet, wie kreditwürdig ein Mensch ist. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / WolfilserDie Schufa steht immer wieder in der Kritik. Doch wie könnte ein gerechteres Kredit-Scoring in Deutschland aussehe",
-      "link": "https://netzpolitik.org/2026/algorithmwatch-studie-das-schufa-monopol-ist-nicht-alternativlos/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Trugbild: Schoßhund als Nebenjob",
-      "text": "Diogenes oder: Der Sonderling als Attraktion.     –   Gemeinfrei: John William Waterhouse / Wikimedia CommonsDie Erotikmesse Venus hält so einige Überraschungen bereit, etwa die Wiederentdeckung zum Teil längst vergessener Berufe. Und das hat viel mit „künstlicher Intelligenz“ zu",
-      "link": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/"
     }
   ]
 }
