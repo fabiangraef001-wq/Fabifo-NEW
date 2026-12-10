@@ -1,0 +1,282 @@
+{
+  "updated": "2026-12-10T20:42+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25605.1,
+      "unit": "Pkt.",
+      "change_pct": -1.43,
+      "history": [
+        25801.2,
+        25812.7,
+        25917.1,
+        25799.4,
+        25759.0,
+        25975.3,
+        25605.1
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26109.3,
+      "unit": "Pkt.",
+      "change_pct": -2.77,
+      "history": [
+        27367.6,
+        27611.0,
+        26895.4,
+        26454.2,
+        26691.4,
+        26852.4,
+        26109.3
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7069.8,
+      "unit": "Pkt.",
+      "change_pct": -2.59,
+      "history": [
+        7401.3,
+        7406.0,
+        7297.1,
+        7222.5,
+        7257.1,
+        7258.1,
+        7069.8
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 89.9,
+      "unit": "$",
+      "change_pct": 0.22,
+      "history": [
+        95.3,
+        92.9,
+        91.6,
+        89.9,
+        90.8,
+        89.7,
+        89.9
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3719.7,
+      "unit": "$",
+      "change_pct": -2.16,
+      "history": [
+        3679.5,
+        3770.9,
+        3783.3,
+        3784.8,
+        3797.1,
+        3801.8,
+        3719.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0765,
+      "unit": "",
+      "change_pct": -0.93,
+      "history": [
+        1.0858,
+        1.0844,
+        1.0813,
+        1.0822,
+        1.0871,
+        1.0866,
+        1.0765
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "brent",
+    "fed_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
+    "text": "Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom SPD-Parteivorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen. Von Moritz Rödle.",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
+        "text": "Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom SPD-Parteivorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen. Von Moritz Rödle.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
+        "text": "Auch Sicht des rheinland-pfälzischen Landeschefs Schnieder sollten Ministerpräsidentenkonferenzen mit AfD-Beteiligung nicht normal werden. Deshalb müsse \"ordentliche Politik für die Menschen\" gemacht werden, fordert er in den tagesthemen.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
+        "text": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik an Israel und den USA.",
+        "link": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kann die AfD die Medienstaatsverträge kündigen?",
+        "text": "Die AfD-Fraktion in Sachsen-Anhalt hat beantragt, mehrere Staatsverträge zum Rundfunk zu kündigen. Ein Überblick über das mögliche Verfahren, Fristen und Grenzen. Von Frank Bräutigam.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Anleger scheuen weitere Risiken",
+        "text": "Der DAX tut sich schwer damit, die runde Marke von 26.000 Punkten nachhaltig zu überwinden. Nach der US-Zinserhöhung am Vortag nahmen die Anleger heute wieder Gewinne mit.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+        "text": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
+        "text": "Im Zollstreit zwischen den USA und China gilt derzeit noch eine Pause, doch die Frist dafür endet im Januar. US-Präsident Trump hat nun eine Verlängerung in Aussicht gestellt. Beim G20-Gipfel will er mit Präsident Xi über das Thema beraten.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ex-CDU-Senator im AfD-Kabinett: Der Wandel des Peter Kurth",
+        "text": "Peter Kurth ist neuer Wirtschafts- und Finanzminister im nun AfD-regierten Sachsen-Anhalt. Lange Zeit seines Lebens hat er in Berlin verbracht - dort galt er einst als liberaler CDU-Hoffnungsträger. Von T. Gabriel und B. Hermel.",
+        "link": "https://www.tagesschau.de/inland/regional/berlin/peter-kurth-118.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
+        "text": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
+        "text": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
+        "link": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+        "text": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meier.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
+        "text": "European Commission Speech Riga, 10 Dec 2026 At 4:45 in the morning on 13 January 1991, a voice broke the silence on Latvian Radio. Hours earlier, Soviet troops had stormed the TV tower in Vilnius. Fourtee...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 10 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 10 Dec 2026 Kommission nimmt überarbeitete Leitlinien zur Unterstützung der Mitgliedstaaten bei der Gewährung vorübergehenden Schutzes für Vertriebene aus der Ukraine an Di...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2800"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Remarks by Commissioner Dombrovskis at the Eurogroup press conference",
+        "text": "European Commission Statement Brussels, 10 Dec 2026 Thank you, Kyriakos. Good evening, everyone.\nBefore turning to today's discussions, let me begin with some good news: The political agreement reached in the ear...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2798"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Remarks by Executive Vice-President Séjourné on the European Product Act",
+        "text": "European Commission Discours Brussels, 10 Dec 2026 Bonjour à toutes et à tous,\nAprès une grande loi pour notre défense commerciale – DiversifyEU,\nJe suis fier de vous présenter aujourd'hui une grande loi pour no...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/fr/speech_26_2797"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commissioner Albuquerque speech at the High-level discussion on Europe's venture capital ecosystem and the financing of European growth, European Parliament",
+        "text": "European Commission Speech Brussels, 10 Dec 2026 Thank you, Eva Maydell, for organising this important event.\nHonourable Members, ladies and gentlemen.\nBy 2024, Europe had four times as many early-stage compan...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2795"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt politische Einigung über die Schaffung der Grundlage für einen digitalen Euro bei gleichzeitiger Sicherung der Verwendung von Bargeld",
+        "text": "European Commission Pressemitteilung Brussels, 10 Dec 2026 Die Europäische Kommission begrüßt die heute vom Europäischen Parlament und vom Rat erzielte politische Einigung über die Schaffung eines Rahmens für einen digitalen Euro und über das gesetzliche Zahlungsmittel Bargeld. D",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2481"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Musicalboom in Deutschland: Wenn Musicals zum Wirtschaftsfaktor werden",
+        "text": "Musicals sind schon lange keine belächelte Theatersparte mehr. Sie funktionieren als wichtige Kultur-Magneten für Tourismus-orientierte Städte. Von Mathias Heller.",
+        "link": "https://www.tagesschau.de/kultur/musicals-boomen-wirtschaftsfaktor-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+        "text": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
+      "text": "Wie wird das Bezahlen mit dem Digitalen Euro künftig aussehen?    –   Alle Rechte vorbehalten: IMAGO / PanthermediaDer europäische Rechtsrahmen für eine Digitale Währung steht. Dank spezieller Schutzmechanismen soll sie auch von sanktionierten Personen und Menschen ohne Bankkonto",
+      "link": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Rechtsextreme Regierung in Sachsen-Anhalt: Digitalminister René Meiß startet mit Interessenkonflikt ins Amt",
+      "text": "Sachsen-Anhalts neuer Digitalminister René Meiß bei der Vereidigung am 8. Dezember.    –   Alle Rechte vorbehalten: IMAGO / dts NachrichtenagenturDer neue AfD-Minister für Landesentwicklung, Energie und Digitales hat ein Problem: Er verdient bisher Geld mit einem Unternehmen exak",
+      "link": "https://netzpolitik.org/2026/rechtsextreme-regierung-in-sachsen-anhalt-digitalminister-rene-meiss-startet-mit-interessenkonflikt-ins-amt/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Bedrohung eines stillgelegten Kraftwerks: Gericht will linkem Aktivisten elektronische Fußfessel aufzwingen",
+      "text": "Bringt die Polizei überall mit hin: Eine elektronische Fußfessel (Symbolbild).    –   CC-BY-SA 4.0: François GOGLINSDas Amtsgericht Berlin-Tiergarten verpflichtet erstmals einen linken Aktivisten, ab sofort eine elektronische Fußfessel zu tragen – wegen Terrorgefahr. Doch das ang",
+      "link": "https://netzpolitik.org/2026/bedrohung-eines-stillgelegten-kraftwerks-gericht-will-linkem-aktivisten-elektronische-fussfessel-aufzwingen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Polizeiregister-Indexsystem EPRIS: EU-Strafverfolger vernetzen jetzt auch Akten zu Verdächtigen",
+      "text": "Europol stellt die technische Infrastruktur für EPRIS bereit.    –   CC-BY 4.0: Europäische UnionDas neue EPRIS-System ermöglicht Abfragen in Polizeidatenbeständen aller EU-Staaten. Entwickelt wurde es unter Federführung des BKA und einem Fraunhofer-Institut. Es könnte dazu beitr",
+      "link": "https://netzpolitik.org/2026/polizeiregister-indexsystem-epris-eu-strafverfolger-vernetzen-jetzt-auch-akten-zu-verdaechtigen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
+      "text": "Digitalminister Karsten Wildberger wärmt die Debatte um die Netzneutralität auf – und erntet Proteste aus der Zivilgesellschaft. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / dtsDie EU-Verhandlungen zum Digital Networks Act könnten eine Gelegenheit bieten, die Netzneutrali",
+      "link": "https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Bundespolizei: BfDI warnt vor Überwachung mit kommerziellen Handy-Standortdaten",
+      "text": "Geortet. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: John Simitopoulos; Bearbeitung: netzpolitik.orgEin Werkzeug, um Menschen anhand ihrer Standortdaten aus Handy-Apps zu verfolgen: So etwas soll die Bundespolizei laut einem Bericht erworben haben. Für ",
+      "link": "https://netzpolitik.org/2026/bundespolizei-bfdi-warnt-vor-ueberwachung-mit-kommerziellen-handy-standortdaten/"
+    }
+  ]
+}
