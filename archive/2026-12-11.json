@@ -1,0 +1,287 @@
+{
+  "updated": "2026-12-11T21:49+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "Pkt.",
+      "change_pct": -1.13,
+      "history": [
+        25812.7,
+        25917.1,
+        25799.4,
+        25759.0,
+        25975.3,
+        25605.1,
+        25315.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26312.8,
+      "unit": "Pkt.",
+      "change_pct": 1.28,
+      "history": [
+        27611.0,
+        26895.4,
+        26454.2,
+        26691.4,
+        26852.4,
+        25980.1,
+        26312.8
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7066.2,
+      "unit": "Pkt.",
+      "change_pct": 0.28,
+      "history": [
+        7406.0,
+        7297.1,
+        7222.5,
+        7257.1,
+        7258.1,
+        7046.6,
+        7066.2
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 82.8,
+      "unit": "$",
+      "change_pct": -8.2,
+      "history": [
+        92.9,
+        91.6,
+        89.9,
+        90.8,
+        89.7,
+        90.2,
+        82.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3751.9,
+      "unit": "$",
+      "change_pct": 0.16,
+      "history": [
+        3770.9,
+        3783.3,
+        3784.8,
+        3797.1,
+        3801.8,
+        3745.8,
+        3751.9
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0786,
+      "unit": "",
+      "change_pct": -0.97,
+      "history": [
+        1.0844,
+        1.0813,
+        1.0822,
+        1.0871,
+        1.0866,
+        1.0892,
+        1.0786
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
+    "text": "Dürren, Brände, Preissteigerungen: Schon jetzt sind die El-Niño-Folgen verheerend. Dabei hat das Wetterphänomen seinen Höhepunkt noch gar nicht erreicht. Womit rechnen Forscher in den kommenden Monaten? Von J. Schreiber.",
+    "link": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
+        "text": "Dürren, Brände, Preissteigerungen: Schon jetzt sind die El-Niño-Folgen verheerend. Dabei hat das Wetterphänomen seinen Höhepunkt noch gar nicht erreicht. Womit rechnen Forscher in den kommenden Monaten? Von J. Schreiber.",
+        "link": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "\"Freedom Day\": Initiative kauft deutschlandweit Schwarzfahrer frei",
+        "text": "Die Initiative \"Freiheitsfonds\" hat die Geldstrafen von bundesweit etwa 100 Menschen bezahlt, die wegen Schwarzfahrens in Haft sitzen. Jedes Jahr landen deshalb etwa 9.000 Menschen im Gefängnis. Von Steven Hartig.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/schwarzfahren-haftstrafe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Russische Teams werden von Sportwettbewerben in EU verbannt",
+        "text": "Die neuen EU-Sanktionen gegen Russland treffen jetzt auch den Sport. Russische Mannschaften dürfen künftig nicht mehr bei Wettbewerben in der EU antreten. Für Einzelsportler soll es Ausnahmen geben.",
+        "link": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Ist der KI-Boom zu Ende?",
+        "text": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Polizei ermittelt nach Hinweisen auf geplanten Weihnachtsmarkt-Anschlag in Köln",
+        "text": "Nach Hinweisen aus Sicherheitskreisen hat die Polizei einen Mann in Gewahrsam genommen. Er soll an Planungen für einen Anschlag auf den Kölner Weihnachtsmarkt beteiligt gewesen sein und Bezüge zum \"Islamischen Staat\" haben.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/weihnachtsmarkt-koeln-verhaftung-anschlagsplanung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kühnert: \"Glaube nicht mehr an Zauberfaktor des Personalwechsels\"",
+        "text": "Der frühere SPD-Generalsekretär Kühnert geht nicht davon aus, dass ein Personalwechsel in seiner Partei allein zu etwas führt. Stattdessen müsse man lernen, die Menschen anders zu erreichen - über Emotionen. So wie die AfD das tue.",
+        "link": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+        "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
+        "text": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador.",
+        "link": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
+        "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
+        "text": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
+        "link": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kommentar zu Regierungswechsel in Israel: Noch kein Neuanfang",
+        "text": "Netanjahu ist weg, Eisenkot übernimmt. Es ist zwar das Ende einer Ära, aber noch kein Neuanfang für Israel, meint Bettina Meier. Denn Eisenkots Regierungsbündnis ist brüchig, ein echter Wandel nicht in Sicht.",
+        "link": "https://www.tagesschau.de/kommentar/israel-netanjahu-ende-aera-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+        "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
+        "link": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Commission will add two ship recycling facilities in India to the European List",
+        "text": "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Daily News 11 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 11 Dec 2026 Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation\nThe European Commission welcomes the gener...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt politische Einigung über europäische Brieftaschen für Unternehmen",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die Europäische Kommission begrüßt die politische Einigung des Europäischen Parlaments und des Rates über die europäischen Brieftaschen für Unternehmen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2812"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Fragen und Antworten zum NGEU-Bericht über die Zuweisung und Wirkung grüner Anleihen",
+        "text": "European Commission Fragen und Antworten Brussels, 11 Dec 2026 Warum begibt die EU grüne Anleihen?Grüne Anleihen im Rahmen von NextGenerationEU (NGEU) bieten Investoren die Möglichkeit, die Finanzierung von Klima- und Umwel...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/qanda_26_2811"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Grüne Anleihen im Rahmen von NextGenerationEU unterstützen weiterhin nachhaltige Investitionen in ganz Europa",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die gestern veröffentlichte Ausgabe 2026 des jährlichen Zuweisungs- und Wirkungsberichts für grüne NextGenerationEU-Anleihen (NGEU) zeigt, dass Mittel, die über grüne NGEU-Anleihen beschafft werden, zu einer geschätzten V",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2810"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt Zustimmung der Mitgliedstaaten zur Neufassung der Richtlinie über die Zusammenarbeit der Verwaltungsbehörden im Steuerbereich",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die Europäische Kommission begrüßt die allgemeine Ausrichtung, die die EU-Minister auf der heutigen Tagung des Rates (Wirtschaft und Finanzen) zur Neufassung der Richtlinie über die Zusammenarbeit der Verwaltungsbehörden ",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2806"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "AfD Sachsen-Anhalt: Neuer Verdacht von Vetternwirtschaft",
+        "text": "Nach der Affäre in der AfD Sachsen-Anhalt Anfang des Jahres gibt es erneut Vorwürfe der Vetternwirtschaft. Sie richten sich auch gegen den Europaabgeordneten Bausemer. Laut Recherchen von WDR und NDR ermitteln Behörden gegen den AfD-Politiker.",
+        "link": "https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+        "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen. Dazu zählt auch eine engere Kooperation miteinander. Von Florian Kellermann.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+      "text": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild)    –   CC-BY 4.0: Better Images of AI / Fanny MaurelUm den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung das Verwaltungsverfahrensgesetz anpassen. Doch das sei nicht nur überstürzt, ",
+      "link": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Elektronische Aufenthaltsüberwachung: Die entfesselte Fessel",
+      "text": "Fußfesseln sind seit Jahrtausenden ein bewährtes Kontrollinstrument (Symbolbild). Die aktuelle Version sendet zudem permanent ihren Aufenthaltsort an die Polizei. Und wenn sie entfernt wird, schlägt sie Alarm.     –   Vereinfachte Pixabay Lizenz: Ann YeagerLange habe ich elektron",
+      "link": "https://netzpolitik.org/2026/elektronische-aufenthaltsueberwachung-die-entfesselte-fessel/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pingback: Der neue Newsletter für Freund:innen von netzpolitik.org",
+      "text": "Pingback ist der Supporter:innen-Newsletter von netzpolitik.orgnetzpolitik.org ist nichts ohne euch – die Menschen, die unseren journalistischen Kampf für eine bessere digitale Welt unterstützen. Im neuen Newsletter Pingback erfahrt ihr, was eure Unterstützung genau bewirkt und w",
+      "link": "https://netzpolitik.org/2026/pingback-der-neue-newsletter-fuer-freundinnen-von-netzpolitik-org/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
+      "text": "Wie wird das Bezahlen mit dem Digitalen Euro künftig aussehen?    –   Alle Rechte vorbehalten: IMAGO / PanthermediaDer europäische Rechtsrahmen für eine Digitale Währung steht. Dank spezieller Schutzmechanismen soll sie auch von sanktionierten Personen und Menschen ohne Bankkonto",
+      "link": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Rechtsextreme Regierung in Sachsen-Anhalt: Digitalminister René Meiß startet mit Interessenkonflikt ins Amt",
+      "text": "Sachsen-Anhalts neuer Digitalminister René Meiß bei der Vereidigung am 8. Dezember.    –   Alle Rechte vorbehalten: IMAGO / dts NachrichtenagenturDer neue AfD-Minister für Landesentwicklung, Energie und Digitales hat ein Problem: Er verdient bisher Geld mit einem Unternehmen exak",
+      "link": "https://netzpolitik.org/2026/rechtsextreme-regierung-in-sachsen-anhalt-digitalminister-rene-meiss-startet-mit-interessenkonflikt-ins-amt/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Bedrohung eines stillgelegten Kraftwerks: Gericht will linkem Aktivisten elektronische Fußfessel aufzwingen",
+      "text": "Bringt die Polizei überall mit hin: Eine elektronische Fußfessel (Symbolbild).    –   CC-BY-SA 4.0: François GOGLINSDas Amtsgericht Berlin-Tiergarten verpflichtet erstmals einen linken Aktivisten, ab sofort eine elektronische Fußfessel zu tragen – wegen Terrorgefahr. Doch das ang",
+      "link": "https://netzpolitik.org/2026/bedrohung-eines-stillgelegten-kraftwerks-gericht-will-linkem-aktivisten-elektronische-fussfessel-aufzwingen/"
+    }
+  ]
+}
