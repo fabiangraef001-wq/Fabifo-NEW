@@ -1,0 +1,288 @@
+{
+  "updated": "2026-12-12T20:31+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "Pkt.",
+      "change_pct": -1.13,
+      "history": [
+        25812.7,
+        25917.1,
+        25799.4,
+        25759.0,
+        25975.3,
+        25605.1,
+        25315.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26312.8,
+      "unit": "Pkt.",
+      "change_pct": 1.28,
+      "history": [
+        27611.0,
+        26895.4,
+        26454.2,
+        26691.4,
+        26852.4,
+        25980.1,
+        26312.8
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7066.2,
+      "unit": "Pkt.",
+      "change_pct": 0.28,
+      "history": [
+        7406.0,
+        7297.1,
+        7222.5,
+        7257.1,
+        7258.1,
+        7046.6,
+        7066.2
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 84.8,
+      "unit": "$",
+      "change_pct": -5.99,
+      "history": [
+        92.9,
+        91.6,
+        89.9,
+        90.8,
+        89.7,
+        90.2,
+        84.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3743.7,
+      "unit": "$",
+      "change_pct": -0.06,
+      "history": [
+        3770.9,
+        3783.3,
+        3784.8,
+        3797.1,
+        3801.8,
+        3745.8,
+        3743.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0762,
+      "unit": "",
+      "change_pct": -1.19,
+      "history": [
+        1.0844,
+        1.0813,
+        1.0822,
+        1.0871,
+        1.0866,
+        1.0892,
+        1.0762
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "fed_rate",
+    "ecb_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+    "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
+    "link": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+        "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
+        "link": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+        "text": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben bislang friedlich.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+        "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
+        "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+        "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
+        "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+        "text": "Es verändert sich gerade etwas in der Stimmung bei der CDU. Nach der Ministerpräsidentenwahl in Sachsen-Anhalt meinen viele, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist. Von Kerstin Palzer.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+        "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
+        "text": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
+        "link": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+        "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
+        "text": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador.",
+        "link": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
+        "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
+        "text": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
+        "link": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Commission will add two ship recycling facilities in India to the European List",
+        "text": "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Daily News 11 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 11 Dec 2026 Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation\nThe European Commission welcomes the gener...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt politische Einigung über europäische Brieftaschen für Unternehmen",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die Europäische Kommission begrüßt die politische Einigung des Europäischen Parlaments und des Rates über die europäischen Brieftaschen für Unternehmen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2812"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Fragen und Antworten zum NGEU-Bericht über die Zuweisung und Wirkung grüner Anleihen",
+        "text": "European Commission Fragen und Antworten Brussels, 11 Dec 2026 Warum begibt die EU grüne Anleihen?Grüne Anleihen im Rahmen von NextGenerationEU (NGEU) bieten Investoren die Möglichkeit, die Finanzierung von Klima- und Umwel...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/qanda_26_2811"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Grüne Anleihen im Rahmen von NextGenerationEU unterstützen weiterhin nachhaltige Investitionen in ganz Europa",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die gestern veröffentlichte Ausgabe 2026 des jährlichen Zuweisungs- und Wirkungsberichts für grüne NextGenerationEU-Anleihen (NGEU) zeigt, dass Mittel, die über grüne NGEU-Anleihen beschafft werden, zu einer geschätzten V",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2810"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt Zustimmung der Mitgliedstaaten zur Neufassung der Richtlinie über die Zusammenarbeit der Verwaltungsbehörden im Steuerbereich",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die Europäische Kommission begrüßt die allgemeine Ausrichtung, die die EU-Minister auf der heutigen Tagung des Rates (Wirtschaft und Finanzen) zur Neufassung der Richtlinie über die Zusammenarbeit der Verwaltungsbehörden ",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2806"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "AfD Sachsen-Anhalt: Neuer Verdacht von Vetternwirtschaft",
+        "text": "Nach der Affäre in der AfD Sachsen-Anhalt Anfang des Jahres gibt es erneut Vorwürfe der Vetternwirtschaft. Sie richten sich auch gegen den Europaabgeordneten Bausemer. Laut Recherchen von WDR und NDR ermitteln Behörden gegen den AfD-Politiker.",
+        "link": "https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+        "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen. Dazu zählt auch eine engere Kooperation miteinander. Von Florian Kellermann.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 50: Die Woche, in der ich mich sehr erschrocken habe",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 50. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 158.836 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Geschlechtsspezifische Gewalt: Eine Datenbank gegen klagende Schutzsuchende",
+      "text": "Schutz im Frauenhaus: Das geht auch ohne den Namen zu nennen.    –   Alle Rechte vorbehalten: Imago / epdDas Gewalthilfegesetz sichert Frauen ab 2032 einen Rechtsanspruch auf Schutz und Beratung zu. Ausgerechnet der Kern des Gesetzes könnte Frauen nun aber erneut in Gefahr bringe",
+      "link": "https://netzpolitik.org/2026/geschlechtsspezifische-gewalt-eine-datenbank-gegen-klagende-schutzsuchende/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+      "text": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild)    –   CC-BY 4.0: Better Images of AI / Fanny MaurelUm den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung das Verwaltungsverfahrensgesetz anpassen. Doch das sei nicht nur überstürzt, ",
+      "link": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Elektronische Aufenthaltsüberwachung: Die entfesselte Fessel",
+      "text": "Fußfesseln sind seit Jahrtausenden ein bewährtes Kontrollinstrument (Symbolbild). Die aktuelle Version sendet zudem permanent ihren Aufenthaltsort an die Polizei. Und wenn sie entfernt wird, schlägt sie Alarm.     –   Vereinfachte Pixabay Lizenz: Ann YeagerLange habe ich elektron",
+      "link": "https://netzpolitik.org/2026/elektronische-aufenthaltsueberwachung-die-entfesselte-fessel/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pingback: Der neue Newsletter für Freund:innen von netzpolitik.org",
+      "text": "Pingback ist der Supporter:innen-Newsletter von netzpolitik.orgnetzpolitik.org ist nichts ohne euch – die Menschen, die unseren journalistischen Kampf für eine bessere digitale Welt unterstützen. Im neuen Newsletter Pingback erfahrt ihr, was eure Unterstützung genau bewirkt und w",
+      "link": "https://netzpolitik.org/2026/pingback-der-neue-newsletter-fuer-freundinnen-von-netzpolitik-org/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
+      "text": "Wie wird das Bezahlen mit dem Digitalen Euro künftig aussehen?    –   Alle Rechte vorbehalten: IMAGO / PanthermediaDer europäische Rechtsrahmen für eine Digitale Währung steht. Dank spezieller Schutzmechanismen soll sie auch von sanktionierten Personen und Menschen ohne Bankkonto",
+      "link": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/"
+    }
+  ]
+}
