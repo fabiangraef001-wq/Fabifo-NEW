@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:31+00:00",
+  "updated": "2026-12-13T19:48+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
@@ -48,17 +48,16 @@
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 84.8,
+      "value": 83.0,
       "unit": "$",
-      "change_pct": -5.99,
+      "change_pct": -7.98,
       "history": [
-        92.9,
         91.6,
         89.9,
         90.8,
         89.7,
         90.2,
-        84.8
+        83.0
       ]
     },
     "gold": {
@@ -67,7 +66,6 @@
       "unit": "$",
       "change_pct": -0.06,
       "history": [
-        3770.9,
         3783.3,
         3784.8,
         3797.1,
@@ -107,91 +105,83 @@
     }
   },
   "ticker_relevant": [
-    "dax",
-    "fed_rate",
-    "ecb_rate"
+    "eurusd"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
-    "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
-    "link": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+    "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+    "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+    "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
-        "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
-        "link": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+        "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+        "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
-        "text": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben bislang friedlich.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+        "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
+        "text": "Eine \"migrationspolitische Kehrtwende\" und eine Vielzahl von Einzelmaßnahmen kündigt die AfD in Sachsen-Anhalt an. Doch zwei Drittel davon wären rechtlich überhaupt nicht umsetzbar. Von Max Bauer und Nikolai Vack.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
-        "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
-        "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+        "title": "Papst will sieben neue Kardinäle ernennen",
+        "text": "Seit seiner Wahl hat Papst Leo XIV. noch keine neuen Kardinäle ernannt. Nun kündigt er seine erste Personalentscheidung an. Deutsche sind nicht unter den Auserwählten.",
+        "link": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
-        "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html"
+        "title": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot",
+        "text": "TV-Serien wie \"Ein Colt für alle Fälle\" und \"Der Sechs Millionen Dollar Mann\" machten Lee Majors in den 1970er und 80er Jahren berühmt. Nun ist der US-Schauspieler im Alter von 87 Jahren gestorben.",
+        "link": "https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
-        "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
+        "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
+        "text": "Der kleine Ort McAdenville in North Carolina wird jedes Jahr zur Adventszeit ein Weihnachtslichtermeer aus Kitsch und Klimbim. Hunderttausende kommen, wenn die Stadt sich verwandelt. Von Samuel Jackisch",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
-        "text": "Es verändert sich gerade etwas in der Stimmung bei der CDU. Nach der Ministerpräsidentenwahl in Sachsen-Anhalt meinen viele, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist. Von Kerstin Palzer.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html"
+        "title": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar",
+        "text": "Die Regierungschefs der ostdeutschen Bundesländer treffen sich regelmäßig. Doch wegen AfD-Ministerpräsident Siegmund in Sachsen-Anhalt gibt es nun eine Diskussion um die Zukunft des Formats. Der reagiert verärgert.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
+        "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+        "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
+        "text": "Der Kanzler reist heute zum G20-Gipfel in Miami. Wachstum, Energiesicherheit und Deregulierung sind aus US-Sicht die Themen. Der Ukraine-Krieg fehlt zumindest auf der offiziellen Themenliste - noch? Von Tim Aßmann.",
+        "link": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
+        "text": "Zum G20-Gipfel in Florida in der kommenden Woche hat der US-Präsident auch Kremlchef Putin eingeladen. Der russische Präsident wird nicht persönlich dabei sein - wohl aber virtuell, wie Trump nun bekannt gab.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+        "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+        "link": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
         "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
         "link": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
-        "text": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
-        "link": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
-        "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
-        "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
-        "text": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador.",
-        "link": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
-        "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
-        "text": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
-        "link": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html"
       }
     ],
     "eu": [
@@ -250,6 +240,12 @@
   "independent": [
     {
       "source": "netzpolitik.org",
+      "title": "Degitalisierung: The Day After…",
+      "text": "Bei der Vorbereitung auf Risikoszenarien kann ein Blick in die Vergangenheit helfen.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: cnbearDas Szenario aus einer 30 Jahre alten Übung für Bedrohungen im „Cyberspace“ kommt unserer derzeitigen Realität erstaunlich nahe. Do",
+      "link": "https://netzpolitik.org/2026/degitalisierung-the-day-after/"
+    },
+    {
+      "source": "netzpolitik.org",
       "title": "KW 50: Die Woche, in der ich mich sehr erschrocken habe",
       "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 50. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 158.836 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
       "link": "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/"
@@ -277,12 +273,6 @@
       "title": "Pingback: Der neue Newsletter für Freund:innen von netzpolitik.org",
       "text": "Pingback ist der Supporter:innen-Newsletter von netzpolitik.orgnetzpolitik.org ist nichts ohne euch – die Menschen, die unseren journalistischen Kampf für eine bessere digitale Welt unterstützen. Im neuen Newsletter Pingback erfahrt ihr, was eure Unterstützung genau bewirkt und w",
       "link": "https://netzpolitik.org/2026/pingback-der-neue-newsletter-fuer-freundinnen-von-netzpolitik-org/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
-      "text": "Wie wird das Bezahlen mit dem Digitalen Euro künftig aussehen?    –   Alle Rechte vorbehalten: IMAGO / PanthermediaDer europäische Rechtsrahmen für eine Digitale Währung steht. Dank spezieller Schutzmechanismen soll sie auch von sanktionierten Personen und Menschen ohne Bankkonto",
-      "link": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/"
     }
   ]
 }

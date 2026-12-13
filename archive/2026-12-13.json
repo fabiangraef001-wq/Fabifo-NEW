@@ -1,0 +1,278 @@
+{
+  "updated": "2026-12-13T19:48+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "Pkt.",
+      "change_pct": -1.13,
+      "history": [
+        25812.7,
+        25917.1,
+        25799.4,
+        25759.0,
+        25975.3,
+        25605.1,
+        25315.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 26312.8,
+      "unit": "Pkt.",
+      "change_pct": 1.28,
+      "history": [
+        27611.0,
+        26895.4,
+        26454.2,
+        26691.4,
+        26852.4,
+        25980.1,
+        26312.8
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7066.2,
+      "unit": "Pkt.",
+      "change_pct": 0.28,
+      "history": [
+        7406.0,
+        7297.1,
+        7222.5,
+        7257.1,
+        7258.1,
+        7046.6,
+        7066.2
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 83.0,
+      "unit": "$",
+      "change_pct": -7.98,
+      "history": [
+        91.6,
+        89.9,
+        90.8,
+        89.7,
+        90.2,
+        83.0
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3743.7,
+      "unit": "$",
+      "change_pct": -0.06,
+      "history": [
+        3783.3,
+        3784.8,
+        3797.1,
+        3801.8,
+        3745.8,
+        3743.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0762,
+      "unit": "",
+      "change_pct": -1.19,
+      "history": [
+        1.0844,
+        1.0813,
+        1.0822,
+        1.0871,
+        1.0866,
+        1.0892,
+        1.0762
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "eurusd"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+    "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+    "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+        "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
+        "text": "Eine \"migrationspolitische Kehrtwende\" und eine Vielzahl von Einzelmaßnahmen kündigt die AfD in Sachsen-Anhalt an. Doch zwei Drittel davon wären rechtlich überhaupt nicht umsetzbar. Von Max Bauer und Nikolai Vack.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Papst will sieben neue Kardinäle ernennen",
+        "text": "Seit seiner Wahl hat Papst Leo XIV. noch keine neuen Kardinäle ernannt. Nun kündigt er seine erste Personalentscheidung an. Deutsche sind nicht unter den Auserwählten.",
+        "link": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot",
+        "text": "TV-Serien wie \"Ein Colt für alle Fälle\" und \"Der Sechs Millionen Dollar Mann\" machten Lee Majors in den 1970er und 80er Jahren berühmt. Nun ist der US-Schauspieler im Alter von 87 Jahren gestorben.",
+        "link": "https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
+        "text": "Der kleine Ort McAdenville in North Carolina wird jedes Jahr zur Adventszeit ein Weihnachtslichtermeer aus Kitsch und Klimbim. Hunderttausende kommen, wenn die Stadt sich verwandelt. Von Samuel Jackisch",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar",
+        "text": "Die Regierungschefs der ostdeutschen Bundesländer treffen sich regelmäßig. Doch wegen AfD-Ministerpräsident Siegmund in Sachsen-Anhalt gibt es nun eine Diskussion um die Zukunft des Formats. Der reagiert verärgert.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
+        "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+        "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
+        "text": "Der Kanzler reist heute zum G20-Gipfel in Miami. Wachstum, Energiesicherheit und Deregulierung sind aus US-Sicht die Themen. Der Ukraine-Krieg fehlt zumindest auf der offiziellen Themenliste - noch? Von Tim Aßmann.",
+        "link": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
+        "text": "Zum G20-Gipfel in Florida in der kommenden Woche hat der US-Präsident auch Kremlchef Putin eingeladen. Der russische Präsident wird nicht persönlich dabei sein - wohl aber virtuell, wie Trump nun bekannt gab.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+        "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+        "link": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+        "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Commission will add two ship recycling facilities in India to the European List",
+        "text": "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Daily News 11 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 11 Dec 2026 Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation\nThe European Commission welcomes the gener...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt politische Einigung über europäische Brieftaschen für Unternehmen",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die Europäische Kommission begrüßt die politische Einigung des Europäischen Parlaments und des Rates über die europäischen Brieftaschen für Unternehmen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2812"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Fragen und Antworten zum NGEU-Bericht über die Zuweisung und Wirkung grüner Anleihen",
+        "text": "European Commission Fragen und Antworten Brussels, 11 Dec 2026 Warum begibt die EU grüne Anleihen?Grüne Anleihen im Rahmen von NextGenerationEU (NGEU) bieten Investoren die Möglichkeit, die Finanzierung von Klima- und Umwel...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/qanda_26_2811"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Grüne Anleihen im Rahmen von NextGenerationEU unterstützen weiterhin nachhaltige Investitionen in ganz Europa",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die gestern veröffentlichte Ausgabe 2026 des jährlichen Zuweisungs- und Wirkungsberichts für grüne NextGenerationEU-Anleihen (NGEU) zeigt, dass Mittel, die über grüne NGEU-Anleihen beschafft werden, zu einer geschätzten V",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2810"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission begrüßt Zustimmung der Mitgliedstaaten zur Neufassung der Richtlinie über die Zusammenarbeit der Verwaltungsbehörden im Steuerbereich",
+        "text": "European Commission Pressemitteilung Brussels, 11 Dec 2026 Die Europäische Kommission begrüßt die allgemeine Ausrichtung, die die EU-Minister auf der heutigen Tagung des Rates (Wirtschaft und Finanzen) zur Neufassung der Richtlinie über die Zusammenarbeit der Verwaltungsbehörden ",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2806"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "AfD Sachsen-Anhalt: Neuer Verdacht von Vetternwirtschaft",
+        "text": "Nach der Affäre in der AfD Sachsen-Anhalt Anfang des Jahres gibt es erneut Vorwürfe der Vetternwirtschaft. Sie richten sich auch gegen den Europaabgeordneten Bausemer. Laut Recherchen von WDR und NDR ermitteln Behörden gegen den AfD-Politiker.",
+        "link": "https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+        "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen. Dazu zählt auch eine engere Kooperation miteinander. Von Florian Kellermann.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Degitalisierung: The Day After…",
+      "text": "Bei der Vorbereitung auf Risikoszenarien kann ein Blick in die Vergangenheit helfen.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: cnbearDas Szenario aus einer 30 Jahre alten Übung für Bedrohungen im „Cyberspace“ kommt unserer derzeitigen Realität erstaunlich nahe. Do",
+      "link": "https://netzpolitik.org/2026/degitalisierung-the-day-after/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 50: Die Woche, in der ich mich sehr erschrocken habe",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 50. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 158.836 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Geschlechtsspezifische Gewalt: Eine Datenbank gegen klagende Schutzsuchende",
+      "text": "Schutz im Frauenhaus: Das geht auch ohne den Namen zu nennen.    –   Alle Rechte vorbehalten: Imago / epdDas Gewalthilfegesetz sichert Frauen ab 2032 einen Rechtsanspruch auf Schutz und Beratung zu. Ausgerechnet der Kern des Gesetzes könnte Frauen nun aber erneut in Gefahr bringe",
+      "link": "https://netzpolitik.org/2026/geschlechtsspezifische-gewalt-eine-datenbank-gegen-klagende-schutzsuchende/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+      "text": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild)    –   CC-BY 4.0: Better Images of AI / Fanny MaurelUm den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung das Verwaltungsverfahrensgesetz anpassen. Doch das sei nicht nur überstürzt, ",
+      "link": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Elektronische Aufenthaltsüberwachung: Die entfesselte Fessel",
+      "text": "Fußfesseln sind seit Jahrtausenden ein bewährtes Kontrollinstrument (Symbolbild). Die aktuelle Version sendet zudem permanent ihren Aufenthaltsort an die Polizei. Und wenn sie entfernt wird, schlägt sie Alarm.     –   Vereinfachte Pixabay Lizenz: Ann YeagerLange habe ich elektron",
+      "link": "https://netzpolitik.org/2026/elektronische-aufenthaltsueberwachung-die-entfesselte-fessel/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pingback: Der neue Newsletter für Freund:innen von netzpolitik.org",
+      "text": "Pingback ist der Supporter:innen-Newsletter von netzpolitik.orgnetzpolitik.org ist nichts ohne euch – die Menschen, die unseren journalistischen Kampf für eine bessere digitale Welt unterstützen. Im neuen Newsletter Pingback erfahrt ihr, was eure Unterstützung genau bewirkt und w",
+      "link": "https://netzpolitik.org/2026/pingback-der-neue-newsletter-fuer-freundinnen-von-netzpolitik-org/"
+    }
+  ]
+}
