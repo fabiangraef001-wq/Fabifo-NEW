@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:11+00:00",
+  "updated": "2026-12-16T00:58+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
@@ -18,75 +18,77 @@
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 25951.6,
+      "value": 25728.5,
       "unit": "Pkt.",
-      "change_pct": -1.37,
+      "change_pct": -0.86,
       "history": [
-        26895.4,
         26454.2,
         26691.4,
         26852.4,
         25980.1,
         26312.8,
-        25951.6
+        25951.6,
+        25728.5
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 6984.6,
+      "value": 6893.5,
       "unit": "Pkt.",
-      "change_pct": -1.15,
+      "change_pct": -1.3,
       "history": [
-        7297.1,
         7222.5,
         7257.1,
         7258.1,
         7046.6,
         7066.2,
-        6984.6
+        6984.6,
+        6893.5
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 84.5,
+      "value": 81.8,
       "unit": "$",
-      "change_pct": -0.35,
+      "change_pct": -3.54,
       "history": [
         89.9,
         90.8,
         89.7,
         90.2,
         84.8,
-        84.5
+        84.8,
+        81.8
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3686.5,
+      "value": 3716.7,
       "unit": "$",
-      "change_pct": -1.53,
+      "change_pct": 0.73,
       "history": [
         3784.8,
         3797.1,
         3801.8,
         3745.8,
         3743.7,
-        3686.5
+        3689.6,
+        3716.7
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0745,
+      "value": 1.0763,
       "unit": "",
-      "change_pct": -0.16,
+      "change_pct": 0.19,
       "history": [
-        1.0813,
-        1.0822,
         1.0871,
         1.0866,
         1.0892,
         1.0762,
-        1.0745
+        1.0785,
+        1.0743,
+        1.0763
       ]
     },
     "fed_rate": {
@@ -105,148 +107,157 @@
     }
   },
   "ticker_relevant": [
-    "dax",
-    "brent",
-    "gold",
-    "ecb_rate"
+    "dax"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
-    "text": "Sein Engagement für den Regenwald machte ihn weltbekannt. Indigenen-Anführer Raoni Metuktire traf Päpste, Monarchen und legte sich mit manchem Politiker an. Nun starb er im Alter von 94 Jahren.",
-    "link": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html"
+    "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+    "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+    "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
-        "text": "Sein Engagement für den Regenwald machte ihn weltbekannt. Indigenen-Anführer Raoni Metuktire traf Päpste, Monarchen und legte sich mit manchem Politiker an. Nun starb er im Alter von 94 Jahren.",
-        "link": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html"
+        "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+        "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
+        "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Holocaust-Gedenkstätte Yad Vashem errichtet Zentrum in München",
-        "text": "Die Holocaust-Gedenkstätte Yad Vashem wird in München ihr erstes Bildungszentrum außerhalb Israels errichten. Es soll innerhalb von drei Jahren eröffnen und ein Ort zum Erinnern werden. Andere Gedenkstätten äußern Bedenken.",
-        "link": "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html"
+        "title": "Breite Kritik an Siegmunds Regierungserklärung",
+        "text": "Mit seiner Regierungserklärung hat Ministerpräsident Siegmund den Kurs der AfD für Sachsen-Anhalt vorgeben. Vor allem an den Plänen zur Migration gibt es breite Kritik. Und auch die Medienpolitik stößt auf heftigen Widerspruch.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-        "text": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-        "link": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html"
+        "title": "Siegmunds erste Regierungserklärung: Viel Botschaft, wenig Konkretes",
+        "text": "Statt konkret zu werden, blieb Sachsen-Anhalts Ministerpräsident Siegmund in seiner Regierungserklärung oft vage. Während er betonte, seine Hand sei ausgestreckt, griff sein Fraktionschef SPD und Linke frontal an. Von L. Frohmüller.",
+        "link": "https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wohnungen an der Rigaer Straße 94 in Berlin sollen geräumt werden",
-        "text": "Seit Jahrzehnten beschäftigt das in Teilen besetzte Haus in Berlin die Eigentümer, Polizei und Gerichte. Am Dienstag sollen Wohnungen im Gebäude an der Rigaer Straße 94 geräumt werden - es gilt als Hochburg der linksextremen Szene.",
-        "link": "https://www.tagesschau.de/inland/regional/berlin/rigaer94-in-berlin-raeumung-100.html"
+        "title": "Bundesgerichtshof: Teilerfolg für Bund im Corona-Maskenstreit",
+        "text": "Masken wurden zu Beginn der Corona-Pandemie dringend gebraucht. Der Bund empfing zunächst alle Lieferanten mit offenen Armen - wollte dann aber nicht immer zahlen. Nun hat der BGH über vier Fälle entschieden. Von A. Stein und A. Stephany.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-        "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-        "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html"
+        "title": "Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen",
+        "text": "Nach der Rentenreform verschiebt die schwarz-rote Koalition zwei weitere wichtige Reformvorhaben in das kommende Jahr. Zu den neuen Regelungen bei der Einkommensteuer als auch beim Arbeitsrecht gab es keine Einigung.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was sich im Mietrecht ändern soll - und was nicht",
-        "text": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html"
+        "title": "Marktbericht: Der Markt bleibt angeschlagen",
+        "text": "Anders als meist zu dieser Jahreszeit kommt der DAX auf keinen grünen Zweig. Heute fiel der Leitindex wieder deutlich zurück, geplagt von Konjunktur- und Zinssorgen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
-        "text": "Dreimal sollen die Waffen im russischen Krieg gegen die Ukraine ruhen: Nach Feuerpausen zum Jahreswechsel hat Präsident Putin nun auch eine über das westliche Weihnachten angekündigt - unter der Bedingung, dass die Ukraine mitmacht.",
-        "link": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html"
+        "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+        "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-        "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
-        "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html"
+        "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+        "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+        "link": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-        "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-        "link": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
+        "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+        "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
       },
       {
         "source": "Tagesschau",
-        "title": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen",
-        "text": "Winterliche Bedingungen verschärfen die humanitäre Lage im Gazastreifen. Die UN drängen auf rasche Ausweitung der Hilfsmaßnahmen - und setzen auf Gespräche mit Israels neuer Regierung.",
-        "link": "https://www.tagesschau.de/ausland/asien/un-gaza-winterhilfe-100.html"
+        "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
+        "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html"
       },
       {
         "source": "Tagesschau",
-        "title": "G20 in Miami - Trumps etwas anderer Gipfel",
-        "text": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfresort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html"
+        "title": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
+        "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
+        "link": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-        "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-        "link": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+        "title": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
+        "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
+        "link": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Joint press statement by President von der Leyen and Prime Minister Takaichi in the margins of the G20",
-        "text": "European Commission Read-out Miami, 14 Dec 2026 President of the European Commission Ursula von der Leyen and Prime Minister of Japan Sanae Takaichi reaffirmed the importance of the strategic relationship bet...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832"
+        "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
+        "text": "European Commission Speech Rome, 15 Dec 2026 Dear President of the ESA Council, dear Minister Adolfo Urso,\nDear Director-General, dear Josef,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\nSixty-two years ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841"
       },
       {
         "source": "EU-Kommission",
-        "title": "Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation",
-        "text": "European Commission Statement Miami, 14 Dec 2026 Thank you very much, Donald, for hosting us in Miami, in the year America marks 250 years of independence. And thank you for putting growth at the top of the ag...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830"
+        "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
+        "text": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace.\nTwenty years ago, we did not have AI or today's always-on culture.\nToday, the European Commission is pr...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
       },
       {
         "source": "EU-Kommission",
-        "title": "Daily News 14 / 12 / 2026",
-        "text": "European Commission Daily news Brussels, 14 Dec 2026 Commission and High Representative present Blueprint to counter foreign information manipulation and interference\nToday, the European Commission and the High Re...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2826"
+        "title": "Daily News 15 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 15 Dec 2026 Latvia, Lithuania, and Romania receive payments worth over €2.1 billion under SAFE instrument\nToday, Latvia, Lithuania and Romania received payments worth over ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission und Hohe Vertreterin legen Konzeptentwurf zur Bekämpfung von Informationsmanipulation und Einflussnahme aus dem Ausland vor",
-        "text": "European Commission Pressemitteilung Brussels, 14 Dec 2026 Die Europäische Kommission und die Hohe Vertreterin der Union für Außen- und Sicherheitspolitik haben heute ein Konzept zur Bekämpfung von Informationsmanipulation und Einflussnahme aus dem Ausland (FIMI) veröffentlicht.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2822"
+        "title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
+        "text": "European Commission Speech Strasbourg, 15 Dec 2026 One year ago, the Commission adopted the automotive package. It has set an ambitious yet pragmatic policy framework to ensure 2050 climate neutrality and strate...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834"
       },
       {
         "source": "EU-Kommission",
-        "title": "Fragen und Antworten zum neuen EU-Sanktionsrahmen zur Abwehr von Bedrohungen durch die organisierte Kriminalität",
-        "text": "European Commission Fragen und Antworten Brussels, 14 Dec 2026 Warum haben die Mitgliedstaaten eine solche Regelung eingeführt?In ihrer Rede zur Lage der Union 2025 forderte Präsidentin von der Leyen eine neue Sanktionsrege...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/qanda_26_2821"
+        "title": "Europäische Kommission überträgt im dienstlichen Interesse Paula Abreu Marques als Leiterin der Vertretung in Lissabon",
+        "text": "European Commission Pressemitteilung Strasbourg, 15 Dec 2026 Die Europäische Kommission hat heute beschlossen, im Interesse der Dienststelle Paula Abreu Marques die neue Leiterin der Vertretung in Lissabon zu übernehmen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2833"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission begrüßt neue Sanktionsregelung zur Bekämpfung von Migrantenschleusung, Menschenhandel und organisierter Kriminalität",
-        "text": "European Commission Pressemitteilung Brussels, 14 Dec 2026 Die Europäische Kommission begrüßt den heutigen Beschluss des Rates, eine neue Sanktionsregelung zur Bekämpfung der Schleusung von Migranten und anderer schwerer Formen der organisierten Kriminalität, einschließlich des M",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2820"
+        "title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
+        "text": "European Commission Press release Brussels, 15 Dec 2026 Today, the European Commission proposes the Quality Jobs Act to strengthen European workers' rights and give businesses greater legal certainty in the evolving world of work.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX macht ein paar Punkte gut",
-        "text": "Der DAX ist leicht erholt in die neue Woche gestartet. Eine Weichenstellung ist das aber noch nicht. Die Märkte bleiben vor allem im Hinblick auf den KI-Boom nervös.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: Puma-Aktie bricht ein",
-        "text": "Die Aktionäre von Puma müssen am Montag einen weiteren Rückschlag verkraften. Die Aktie des Sportartikelherstellers verliert nach Bekanntwerden einer millionenschweren Abschreibung über 13 Prozent.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html"
+        "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
+        "text": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
+      "text": "Wie gehen die Gremien des öffentlich-rechtlichen Rundfunks mit der neuen AfD-Landesregierung um?    –   : Linda Deutsch/ZDFDer öffentlich-rechtliche Rundfunk ist der AfD ein Dorn im Auge. In Sachsen-Anhalt will sie nun als eine der ersten Amtshandlungen die Medienstaatsverträge k",
+      "link": "https://netzpolitik.org/2026/neues-aus-dem-fernsehrat-116-alle-zusammen-gegen-den-faschismus/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Archiv der Jugendkulturen vor dem Aus: „Uns brechen hier die wichtigsten Säulen weg“",
+      "text": "Gabriele Rohmann hat das Archiv der Jugendkulturen mitgegründet, nun weiß sie nicht, woher das Geld für das nächste Jahr kommen soll.    –   Alle Rechte vorbehalten: Florian SchwarzDas Archiv der Jugendkulturen in Berlin bringt jungen Menschen bei, wie sie sich gegen Hass im Netz",
+      "link": "https://netzpolitik.org/2026/archiv-der-jugendkulturen-vor-dem-aus-uns-brechen-hier-die-wichtigsten-saeulen-weg/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "UN-Klimakonferenz: KI soll Teil der Klimalösung werden",
+      "text": "Klare Ansage auf dem Veranstaltungsgelände der UN-Klimakonferenz COP31    –   CC-BY-NC-SA 4.0: Aljoscha HartmannEine Abschlusserklärung der UN-Klimakonferenz scheiterte. Doch einige Staaten sowie Unternehmen unterzeichneten den auf der COP31 vorgestellten „Antalya AI Pledge“. Der",
+      "link": "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Verwaltungsgericht Berlin: Polizei darf nicht anlasslos Menschen mit Demo-Schildern fotografieren",
@@ -264,24 +275,6 @@
       "title": "Degitalisierung: The Day After…",
       "text": "Bei der Vorbereitung auf Risikoszenarien kann ein Blick in die Vergangenheit helfen.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: cnbearDas Szenario aus einer 30 Jahre alten Übung für Bedrohungen im „Cyberspace“ kommt unserer derzeitigen Realität erstaunlich nahe. Do",
       "link": "https://netzpolitik.org/2026/degitalisierung-the-day-after/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "KW 50: Die Woche, in der ich mich sehr erschrocken habe",
-      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 50. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 158.836 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
-      "link": "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Geschlechtsspezifische Gewalt: Eine Datenbank gegen klagende Schutzsuchende",
-      "text": "Schutz im Frauenhaus: Das geht auch ohne den Namen zu nennen.    –   Alle Rechte vorbehalten: Imago / epdDas Gewalthilfegesetz sichert Frauen ab 2032 einen Rechtsanspruch auf Schutz und Beratung zu. Ausgerechnet der Kern des Gesetzes könnte Frauen nun aber erneut in Gefahr bringe",
-      "link": "https://netzpolitik.org/2026/geschlechtsspezifische-gewalt-eine-datenbank-gegen-klagende-schutzsuchende/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
-      "text": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild)    –   CC-BY 4.0: Better Images of AI / Fanny MaurelUm den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung das Verwaltungsverfahrensgesetz anpassen. Doch das sei nicht nur überstürzt, ",
-      "link": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/"
     }
   ]
 }
