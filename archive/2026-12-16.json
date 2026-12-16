@@ -1,86 +1,86 @@
 {
-  "updated": "2026-12-16T00:58+00:00",
+  "updated": "2026-12-16T15:52+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25358.3,
+      "value": 24852.1,
       "unit": "Pkt.",
-      "change_pct": 0.17,
+      "change_pct": -1.15,
       "history": [
-        25917.1,
-        25799.4,
         25759.0,
         25975.3,
         25605.1,
         25315.6,
-        25358.3
+        25358.3,
+        25141.8,
+        24852.1
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 25728.5,
+      "value": 25983.7,
       "unit": "Pkt.",
-      "change_pct": -0.86,
+      "change_pct": 0.99,
       "history": [
-        26454.2,
         26691.4,
         26852.4,
         25980.1,
         26312.8,
         25951.6,
-        25728.5
+        25728.5,
+        25983.7
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 6893.5,
+      "value": 6914.0,
       "unit": "Pkt.",
-      "change_pct": -1.3,
+      "change_pct": 0.3,
       "history": [
-        7222.5,
         7257.1,
         7258.1,
         7046.6,
         7066.2,
         6984.6,
-        6893.5
+        6893.5,
+        6914.0
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 81.8,
+      "value": 84.1,
       "unit": "$",
-      "change_pct": -3.54,
+      "change_pct": 1.08,
       "history": [
-        89.9,
         90.8,
         89.7,
         90.2,
         84.8,
         84.8,
-        81.8
+        83.2,
+        84.1
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3716.7,
+      "value": 3645.8,
       "unit": "$",
-      "change_pct": 0.73,
+      "change_pct": -2.47,
       "history": [
-        3784.8,
         3797.1,
         3801.8,
         3745.8,
         3743.7,
         3689.6,
-        3716.7
+        3738.1,
+        3645.8
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0763,
+      "value": 1.0695,
       "unit": "",
-      "change_pct": 0.19,
+      "change_pct": -0.45,
       "history": [
         1.0871,
         1.0866,
@@ -88,7 +88,7 @@
         1.0762,
         1.0785,
         1.0743,
-        1.0763
+        1.0695
       ]
     },
     "fed_rate": {
@@ -107,139 +107,176 @@
     }
   },
   "ticker_relevant": [
-    "dax"
+    "dax",
+    "ecb_rate"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
-    "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-    "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
+    "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+    "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
-        "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
-        "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+        "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
+        "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Breite Kritik an Siegmunds Regierungserklärung",
-        "text": "Mit seiner Regierungserklärung hat Ministerpräsident Siegmund den Kurs der AfD für Sachsen-Anhalt vorgeben. Vor allem an den Plänen zur Migration gibt es breite Kritik. Und auch die Medienpolitik stößt auf heftigen Widerspruch.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
+        "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+        "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Siegmunds erste Regierungserklärung: Viel Botschaft, wenig Konkretes",
-        "text": "Statt konkret zu werden, blieb Sachsen-Anhalts Ministerpräsident Siegmund in seiner Regierungserklärung oft vage. Während er betonte, seine Hand sei ausgestreckt, griff sein Fraktionschef SPD und Linke frontal an. Von L. Frohmüller.",
-        "link": "https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html"
+        "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
+        "text": "Jahrelang wurde verhandelt, im Januar stand die Einigung, nun folgt die Unterschrift: Die EU und Indien unterzeichnen ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
+        "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Bundesgerichtshof: Teilerfolg für Bund im Corona-Maskenstreit",
-        "text": "Masken wurden zu Beginn der Corona-Pandemie dringend gebraucht. Der Bund empfing zunächst alle Lieferanten mit offenen Armen - wollte dann aber nicht immer zahlen. Nun hat der BGH über vier Fälle entschieden. Von A. Stein und A. Stephany.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html"
+        "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+        "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
+        "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen",
-        "text": "Nach der Rentenreform verschiebt die schwarz-rote Koalition zwei weitere wichtige Reformvorhaben in das kommende Jahr. Zu den neuen Regelungen bei der Einkommensteuer als auch beim Arbeitsrecht gab es keine Einigung.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html"
+        "title": "Gender Pay Gap 2026 leicht verringert",
+        "text": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: Der Markt bleibt angeschlagen",
-        "text": "Anders als meist zu dieser Jahreszeit kommt der DAX auf keinen grünen Zweig. Heute fiel der Leitindex wieder deutlich zurück, geplagt von Konjunktur- und Zinssorgen.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
+        "title": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
+        "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
+        "link": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+        "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
+        "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+        "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+        "link": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
+        "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack.",
+        "link": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+        "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+        "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+        "link": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
         "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
         "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
-        "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
-        "link": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-        "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-        "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
-        "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
-        "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
-        "link": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-        "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-        "link": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
-        "text": "European Commission Speech Rome, 15 Dec 2026 Dear President of the ESA Council, dear Minister Adolfo Urso,\nDear Director-General, dear Josef,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\nSixty-two years ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841"
+        "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+        "text": "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra,\nAntónio and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
       },
       {
         "source": "EU-Kommission",
-        "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
-        "text": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace.\nTwenty years ago, we did not have AI or today's always-on culture.\nToday, the European Commission is pr...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
+        "title": "Joint press release following the EU-India Leaders' Meeting",
+        "text": "European Commission Read-out Brussels, 16 Dec 2026 The President of the European Commission, Ursula von der Leyen, the president of the European Council, António Costa, and the Prime Minister of India, Narendra ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
       },
       {
         "source": "EU-Kommission",
-        "title": "Daily News 15 / 12 / 2026",
-        "text": "European Commission Daily news Brussels, 15 Dec 2026 Latvia, Lithuania, and Romania receive payments worth over €2.1 billion under SAFE instrument\nToday, Latvia, Lithuania and Romania received payments worth over ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836"
+        "title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
+        "text": "European Commission News Brussels, 16 Dec 2026 \nCommission President Ursula von der Leyen was in Miami between Sunday 13 and Tuesday 15 December to participate in the G20 Summit hosted by US President Donald...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
       },
       {
         "source": "EU-Kommission",
-        "title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
-        "text": "European Commission Speech Strasbourg, 15 Dec 2026 One year ago, the Commission adopted the automotive package. It has set an ambitious yet pragmatic policy framework to ensure 2050 climate neutrality and strate...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834"
+        "title": "Daily News 16 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 16 Dec 2026 Commission adopts its December infringement procedures\nTo help citizens and businesses benefit fully from the European Union's legislation, the Commission maint...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853"
       },
       {
         "source": "EU-Kommission",
-        "title": "Europäische Kommission überträgt im dienstlichen Interesse Paula Abreu Marques als Leiterin der Vertretung in Lissabon",
-        "text": "European Commission Pressemitteilung Strasbourg, 15 Dec 2026 Die Europäische Kommission hat heute beschlossen, im Interesse der Dienststelle Paula Abreu Marques die neue Leiterin der Vertretung in Lissabon zu übernehmen.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2833"
+        "title": "Europäische Kommission begrüßt die Entscheidung der Schweiz, 2027 wieder am Programm Erasmus+ teilzunehmen",
+        "text": "European Commission Pressemitteilung Brussels, 16 Dec 2026 Die Europäische Kommission begrüßt das Votum des Schweizer Parlaments, 2027 wieder am Programm Erasmus+ teilzunehmen.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2851"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
-        "text": "European Commission Press release Brussels, 15 Dec 2026 Today, the European Commission proposes the Quality Jobs Act to strengthen European workers' rights and give businesses greater legal certainty in the evolving world of work.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807"
+        "title": "Remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the upcoming European Council meetings\" in Strasbourg",
+        "text": "European Commission Speech Strasbourg, 16 Dec 2026 OPENING REMARKS\nHonourable Members,\nLet me to set out the Commission's key points for the upcoming European Councils.\nAs you know, tomorrow's summit will start ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
-        "text": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html"
+        "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+        "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
+        "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX ringt um 25.000er Marke",
+        "text": "Der DAX hat im frühen Handel die Marke von 25.000 Punkten unterschritten. Der Kursrutsch in den USA belastet auch den deutschen Markt.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
+        "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
+        "link": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
+      "text": "Will nicht, dass man der Politik genau auf die Finger schaut: Alexander Dobrindt. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / Sven SimonIn einem Gesetz über Kritische Infrastruktur wollte das Innenministerium große Bereiche von der Informationsfreiheit ausnehmen. Nach ma",
+      "link": "https://netzpolitik.org/2026/staatliche-transparenz-dobrindt-scheitert-mit-angriff-auf-informationsfreiheit/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
+      "text": "Rechenzentrum im Bau im Gewerbegebiet Aschheim-Dornach bei München.    –   Alle Rechte vorbehalten: IMAGO / Sven SimonMehr Strom als ganz Spanien, eine Vervielfachung der Treibhausgas-Emissionen und an vielen Orten Wasserstress. Neue Analysen warnen: Wenn Rechenzentren so massiv ",
+      "link": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Für freiheitliche Grundrechte: Staatliche Überwachung zu beleuchten, ist Teil unserer DNA",
+      "text": "Innenminister Dobrindt hat weitreichende neue Befugnisse für die Geheimdienste durchgesetzt, auch in den Bundesländern wurde automatisierte Überwachung kräftig ausgebaut. Darüber haben wir uns fast die Finger wund geschrieben. Aber nun fehlen uns noch knapp 300.000 Euro, um auch ",
+      "link": "https://netzpolitik.org/2026/fuer-freiheitliche-grundrechte-staatliche-ueberwachung-zu-beleuchten-ist-teil-unserer-dna/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
@@ -257,24 +294,6 @@
       "title": "UN-Klimakonferenz: KI soll Teil der Klimalösung werden",
       "text": "Klare Ansage auf dem Veranstaltungsgelände der UN-Klimakonferenz COP31    –   CC-BY-NC-SA 4.0: Aljoscha HartmannEine Abschlusserklärung der UN-Klimakonferenz scheiterte. Doch einige Staaten sowie Unternehmen unterzeichneten den auf der COP31 vorgestellten „Antalya AI Pledge“. Der",
       "link": "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Verwaltungsgericht Berlin: Polizei darf nicht anlasslos Menschen mit Demo-Schildern fotografieren",
-      "text": "Eine Person fordert auf der Demo am 20.9.2025 die Legalisierung von Abtreibungen. Die Berliner Polizei fotografierte solche Transparente, Plakate und Meinungsäußerungen.    –   Alle Rechte vorbehalten: IMAGO / snapshotDie Polizei darf nicht einfach Plakate von Demonstrierenden oh",
-      "link": "https://netzpolitik.org/2026/verwaltungsgericht-berlin-polizei-gesteht-dass-abfotografieren-aller-demo-plakate-rechtswidrig-war/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "„Nahezu lückenlose Überwachung“: NRW-Spione sollen nicht mehr durch jede Linse schauen dürfen",
-      "text": "Aktivist*innen von Digitalcourage.    –   CC-BY 4.0: Jens ReimerdesAktuell darf der Landesverfassungsschutz von Nordrhein-Westfalen auf alle staatlichen und privaten Videokameras in Echtzeit zugreifen. Digitalcourage klagt nun dagegen und gegen weitere gruselige Befugnisse aus de",
-      "link": "https://netzpolitik.org/2026/nahezu-lueckenlose-ueberwachung-nrw-spione-sollen-nicht-mehr-durch-jede-linse-schauen-duerfen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Degitalisierung: The Day After…",
-      "text": "Bei der Vorbereitung auf Risikoszenarien kann ein Blick in die Vergangenheit helfen.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: cnbearDas Szenario aus einer 30 Jahre alten Übung für Bedrohungen im „Cyberspace“ kommt unserer derzeitigen Realität erstaunlich nahe. Do",
-      "link": "https://netzpolitik.org/2026/degitalisierung-the-day-after/"
     }
   ]
 }
