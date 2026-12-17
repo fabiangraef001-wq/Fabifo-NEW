@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T15:52+00:00",
+  "updated": "2026-12-17T11:31+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 24852.1,
+      "value": 25066.5,
       "unit": "Pkt.",
-      "change_pct": -1.15,
+      "change_pct": 0.98,
       "history": [
-        25759.0,
         25975.3,
         25605.1,
         25315.6,
         25358.3,
         25141.8,
-        24852.1
+        24823.4,
+        25066.5
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 25983.7,
+      "value": 26252.7,
       "unit": "Pkt.",
-      "change_pct": 0.99,
+      "change_pct": 2.04,
       "history": [
         26691.4,
         26852.4,
@@ -28,14 +28,14 @@
         26312.8,
         25951.6,
         25728.5,
-        25983.7
+        26252.7
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 6914.0,
+      "value": 6974.1,
       "unit": "Pkt.",
-      "change_pct": 0.3,
+      "change_pct": 1.17,
       "history": [
         7257.1,
         7258.1,
@@ -43,52 +43,52 @@
         7066.2,
         6984.6,
         6893.5,
-        6914.0
+        6974.1
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 84.1,
+      "value": 86.3,
       "unit": "$",
-      "change_pct": 1.08,
+      "change_pct": 0.12,
       "history": [
-        90.8,
         89.7,
         90.2,
         84.8,
         84.8,
         83.2,
-        84.1
+        86.2,
+        86.3
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3645.8,
+      "value": 3693.3,
       "unit": "$",
-      "change_pct": -2.47,
+      "change_pct": 1.5,
       "history": [
-        3797.1,
         3801.8,
         3745.8,
         3743.7,
         3689.6,
         3738.1,
-        3645.8
+        3638.8,
+        3693.3
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0695,
+      "value": 1.0701,
       "unit": "",
-      "change_pct": -0.45,
+      "change_pct": -0.55,
       "history": [
-        1.0871,
         1.0866,
         1.0892,
         1.0762,
         1.0785,
         1.0743,
-        1.0695
+        1.076,
+        1.0701
       ]
     },
     "fed_rate": {
@@ -108,130 +108,150 @@
   },
   "ticker_relevant": [
     "dax",
+    "brent",
+    "eurusd",
     "ecb_rate"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-    "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+    "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
+    "text": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterzeichnern eines offenen Briefs geht das nicht weit genug. Sie fordern einen sofortigen Antrag.",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-        "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
+        "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
+        "text": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterzeichnern eines offenen Briefs geht das nicht weit genug. Sie fordern einen sofortigen Antrag.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-        "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
+        "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
+        "text": "In Deutschland waren laut Statistischem Bundesamt Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen - mehr als doppelt so viel wie noch 2015. Die neue Pflegereform könnte die Zahl jedoch wieder sinken lassen.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-        "text": "Jahrelang wurde verhandelt, im Januar stand die Einigung, nun folgt die Unterschrift: Die EU und Indien unterzeichnen ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
-        "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
+        "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+        "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-        "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
-        "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html"
+        "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
+        "text": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Gender Pay Gap 2026 leicht verringert",
-        "text": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html"
+        "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+        "text": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tadey.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
-        "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
-        "link": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html"
+        "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
+        "text": "Google hat Funktionen mit Künstlicher Intelligenz in seine Suchmaschinen für Schulen in den USA integriert. Dafür muss das Unternehmen nun eine Milliarde Dollar Strafe zahlen.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
-        "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
+        "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
+        "text": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße gegen das Gesetz über digitale Dienste, ihr süchtig machendes Design schade den Nutzern. Von Kathrin Schmid.",
+        "link": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-        "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-        "link": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html"
+        "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+        "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
-        "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack.",
-        "link": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html"
+        "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+        "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+        "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html"
       },
       {
         "source": "Tagesschau",
-        "title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
-        "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
-        "link": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
+        "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+        "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-        "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-        "link": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+        "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+        "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
+        "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-        "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
+        "title": "UN-Soldaten bei israelischem Beschuss getötet",
+        "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
+        "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
-        "text": "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra,\nAntónio and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
+        "title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
+        "text": "European Commission Factsheet Brussels, 17 Dec 2026   Factsheet - Standard Eurobarometer Autumn 2026 'First Results' Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872"
       },
       {
         "source": "EU-Kommission",
-        "title": "Joint press release following the EU-India Leaders' Meeting",
-        "text": "European Commission Read-out Brussels, 16 Dec 2026 The President of the European Commission, Ursula von der Leyen, the president of the European Council, António Costa, and the Prime Minister of India, Narendra ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
+        "title": "Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
+        "text": "European Commission Factsheet Brussels, 17 Dec 2026   Factsheet - Standard Eurobarometer Autumn 2026 Infographic Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871"
       },
       {
         "source": "EU-Kommission",
-        "title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
-        "text": "European Commission News Brussels, 16 Dec 2026 \nCommission President Ursula von der Leyen was in Miami between Sunday 13 and Tuesday 15 December to participate in the G20 Summit hosted by US President Donald...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
+        "title": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
+        "text": "European Commission Factsheet Brussels, 17 Dec 2026   Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union' Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the Eu...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870"
       },
       {
         "source": "EU-Kommission",
-        "title": "Daily News 16 / 12 / 2026",
-        "text": "European Commission Daily news Brussels, 16 Dec 2026 Commission adopts its December infringement procedures\nTo help citizens and businesses benefit fully from the European Union's legislation, the Commission maint...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853"
+        "title": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
+        "text": "European Commission Press release Brussels, 17 Dec 2026 The European Commission is today proposing targeted amendments to the Common Agricultural Policy (CAP) for 2023-2027.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
       },
       {
         "source": "EU-Kommission",
-        "title": "Europäische Kommission begrüßt die Entscheidung der Schweiz, 2027 wieder am Programm Erasmus+ teilzunehmen",
-        "text": "European Commission Pressemitteilung Brussels, 16 Dec 2026 Die Europäische Kommission begrüßt das Votum des Schweizer Parlaments, 2027 wieder am Programm Erasmus+ teilzunehmen.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2851"
+        "title": "Questions and Answers on the 22nd package of sanctions against Russia",
+        "text": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES\nWhy have ports and airports in Russia been listed? \nTo further restrict Russia's ability to sustain its war economy, the package introduces more...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
       },
       {
         "source": "EU-Kommission",
-        "title": "Remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the upcoming European Council meetings\" in Strasbourg",
-        "text": "European Commission Speech Strasbourg, 16 Dec 2026 OPENING REMARKS\nHonourable Members,\nLet me to set out the Commission's key points for the upcoming European Councils.\nAs you know, tomorrow's summit will start ...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850"
+        "title": "EU adopts 22nd package of sanctions against Russia",
+        "text": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"
       }
     ],
     "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
+        "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX startet über 25.000 Punkten",
+        "text": "Der DAX startet mit deutlichem Plus in den Tag. Grund waren gute Halbleiter-Werte in den USA. Gute Nachrichten gibt es auch aus der deutschen Industrie: Sie verzeichnet mehr Aufträge.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+        "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+      },
       {
         "source": "Tagesschau",
         "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
@@ -243,22 +263,22 @@
         "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
         "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: DAX ringt um 25.000er Marke",
-        "text": "Der DAX hat im frühen Handel die Marke von 25.000 Punkten unterschritten. Der Kursrutsch in den USA belastet auch den deutschen Markt.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
-        "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
-        "link": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Nach OK aus Brüssel: Wann kommt denn nun Frankreichs Social-Media-Verbot?",
+      "text": "Präsident Emmanuel Macron hat das Social-Media-Verbot zur Chefsache erklärt.    –   Alle Rechte vorbehalten: IMAGO / Rainer Unkel, Bearbeitung: netzpolitik.orgNachdem die EU-Kommission keine Einwände mehr hat, drängt Präsident Emmanuel Macron auf ein Social-Media-Verbot für unter",
+      "link": "https://netzpolitik.org/2026/nach-ok-aus-bruessel-wann-kommt-denn-nun-frankreichs-social-media-verbot/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "UN-Sonderberichterstatterinnen: Zweifel an der irischen Datenschutzbehörde",
+      "text": "Margaret Satterthwaite, UN-Sonderberichterstatterin für die Unabhängigkeit von Richtern und Rechtsanwälten, hegt Zweifel an der Unabhängigkeit der irischen Datenschutzbehörde.    –   Alle Rechte vorbehalten: IMAGO / ZUMA PressZwei hochrangige Beamtinnen der Vereinten Nationen wer",
+      "link": "https://netzpolitik.org/2026/un-sonderberichterstatterinnen-zweifel-an-der-irischen-datenschutzbehoerde/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
@@ -282,18 +302,6 @@
       "title": "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
       "text": "Wie gehen die Gremien des öffentlich-rechtlichen Rundfunks mit der neuen AfD-Landesregierung um?    –   : Linda Deutsch/ZDFDer öffentlich-rechtliche Rundfunk ist der AfD ein Dorn im Auge. In Sachsen-Anhalt will sie nun als eine der ersten Amtshandlungen die Medienstaatsverträge k",
       "link": "https://netzpolitik.org/2026/neues-aus-dem-fernsehrat-116-alle-zusammen-gegen-den-faschismus/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Archiv der Jugendkulturen vor dem Aus: „Uns brechen hier die wichtigsten Säulen weg“",
-      "text": "Gabriele Rohmann hat das Archiv der Jugendkulturen mitgegründet, nun weiß sie nicht, woher das Geld für das nächste Jahr kommen soll.    –   Alle Rechte vorbehalten: Florian SchwarzDas Archiv der Jugendkulturen in Berlin bringt jungen Menschen bei, wie sie sich gegen Hass im Netz",
-      "link": "https://netzpolitik.org/2026/archiv-der-jugendkulturen-vor-dem-aus-uns-brechen-hier-die-wichtigsten-saeulen-weg/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "UN-Klimakonferenz: KI soll Teil der Klimalösung werden",
-      "text": "Klare Ansage auf dem Veranstaltungsgelände der UN-Klimakonferenz COP31    –   CC-BY-NC-SA 4.0: Aljoscha HartmannEine Abschlusserklärung der UN-Klimakonferenz scheiterte. Doch einige Staaten sowie Unternehmen unterzeichneten den auf der COP31 vorgestellten „Antalya AI Pledge“. Der",
-      "link": "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/"
     }
   ]
 }
