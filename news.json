@@ -1,94 +1,94 @@
 {
-  "updated": "2026-12-17T11:31+00:00",
+  "updated": "2026-12-18T11:02+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25066.5,
+      "value": 25309.1,
       "unit": "Pkt.",
-      "change_pct": 0.98,
+      "change_pct": 0.53,
       "history": [
-        25975.3,
         25605.1,
         25315.6,
         25358.3,
         25141.8,
         24823.4,
-        25066.5
+        25175.5,
+        25309.1
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 26252.7,
+      "value": 27406.3,
       "unit": "Pkt.",
-      "change_pct": 2.04,
+      "change_pct": 4.39,
       "history": [
-        26691.4,
         26852.4,
         25980.1,
         26312.8,
         25951.6,
         25728.5,
-        26252.7
+        26252.7,
+        27406.3
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 6974.1,
+      "value": 7196.6,
       "unit": "Pkt.",
-      "change_pct": 1.17,
+      "change_pct": 3.19,
       "history": [
-        7257.1,
         7258.1,
         7046.6,
         7066.2,
         6984.6,
         6893.5,
-        6974.1
+        6974.1,
+        7196.6
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 86.3,
+      "value": 87.0,
       "unit": "$",
-      "change_pct": 0.12,
+      "change_pct": -3.01,
       "history": [
-        89.7,
         90.2,
         84.8,
         84.8,
         83.2,
         86.2,
-        86.3
+        89.7,
+        87.0
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3693.3,
+      "value": 3666.5,
       "unit": "$",
-      "change_pct": 1.5,
+      "change_pct": -1.82,
       "history": [
-        3801.8,
         3745.8,
         3743.7,
         3689.6,
         3738.1,
         3638.8,
-        3693.3
+        3734.6,
+        3666.5
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0701,
+      "value": 1.0723,
       "unit": "",
-      "change_pct": -0.55,
+      "change_pct": 0.48,
       "history": [
-        1.0866,
         1.0892,
         1.0762,
         1.0785,
         1.0743,
         1.076,
-        1.0701
+        1.0672,
+        1.0723
       ]
     },
     "fed_rate": {
@@ -108,200 +108,205 @@
   },
   "ticker_relevant": [
     "dax",
-    "brent",
-    "eurusd",
+    "fed_rate",
     "ecb_rate"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-    "text": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterzeichnern eines offenen Briefs geht das nicht weit genug. Sie fordern einen sofortigen Antrag.",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html"
+    "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+    "text": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-        "text": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterzeichnern eines offenen Briefs geht das nicht weit genug. Sie fordern einen sofortigen Antrag.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html"
+        "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+        "text": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
-        "text": "In Deutschland waren laut Statistischem Bundesamt Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen - mehr als doppelt so viel wie noch 2015. Die neue Pflegereform könnte die Zahl jedoch wieder sinken lassen.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html"
+        "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+        "text": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen. Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor - ein Ansatz, der für deutliche Kritik sorgt.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Schwesig stellt sich hinter Koalition und Kanzler",
-        "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html"
+        "title": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
+        "text": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen soll. Von Christina Nagel.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
-        "text": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+        "title": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
+        "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und F. Flade.",
+        "link": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
-        "text": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tadey.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html"
+        "title": "Peru: Tote und Verletzte durch Erdrutsch",
+        "text": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
+        "link": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
-        "text": "Google hat Funktionen mit Künstlicher Intelligenz in seine Suchmaschinen für Schulen in den USA integriert. Dafür muss das Unternehmen nun eine Milliarde Dollar Strafe zahlen.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+        "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
+        "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
-        "text": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße gegen das Gesetz über digitale Dienste, ihr süchtig machendes Design schade den Nutzern. Von Kathrin Schmid.",
-        "link": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html"
+        "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+        "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-        "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
-        "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+        "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
+        "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-        "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-        "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html"
+        "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+        "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-        "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-        "link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+        "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+        "text": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
+        "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-        "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
-        "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html"
+        "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+        "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "UN-Soldaten bei israelischem Beschuss getötet",
-        "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
-        "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+        "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
+        "text": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
+        "link": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
-        "text": "European Commission Factsheet Brussels, 17 Dec 2026   Factsheet - Standard Eurobarometer Autumn 2026 'First Results' Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872"
+        "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+        "text": "European Commission News Brussels, 18 Dec 2026 \nCommission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
       },
       {
         "source": "EU-Kommission",
-        "title": "Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
-        "text": "European Commission Factsheet Brussels, 17 Dec 2026   Factsheet - Standard Eurobarometer Autumn 2026 Infographic Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871"
+        "title": "Kommission aktualisiert Verteilung der EU-Stahlzollkontingente",
+        "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Kommission hat heute einen neuen Durchführungsrechtsakt zur Aktualisierung der Aufteilung der Stahlzollkontingente auf die Handelspartner der EU veröffentlicht, der in einem im Juni 2026 erlassenen Durchfü",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2852"
       },
       {
         "source": "EU-Kommission",
-        "title": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
-        "text": "European Commission Factsheet Brussels, 17 Dec 2026   Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union' Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the Eu...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870"
+        "title": "Erklärung von Exekutiv-Vizepräsidentin Virkkunen und den Kommissionsmitgliedern Brunner und Šuica vor dem Internationalen Tag der Migranten",
+        "text": "European Commission Erklärung Brussels, 17 Dec 2026 Am Internationalen Tag der Migranten würdigt die Europäische Union die Widerstandsfähigkeit, die Bestrebungen und die Beiträge von Millionen von Migranten auf d...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2879"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
-        "text": "European Commission Press release Brussels, 17 Dec 2026 The European Commission is today proposing targeted amendments to the Common Agricultural Policy (CAP) for 2023-2027.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+        "title": "Kommission kündigt vorläufige Zuweisung von 12,7 Mrd. EUR im Rahmen von SAFE an",
+        "text": "European Commission Pressemitteilung Brussels, 17 Dec 2026 Die Europäische Kommission hat heute die vorläufige Mittelzuweisung im Rahmen der zweiten Aufforderung zur Einreichung von Vorschlägen für das Instrument „Sicherheitsmaßnahmen für Europa“ (SAFE) angenommen. Die im Rahmen ",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2877"
       },
       {
         "source": "EU-Kommission",
-        "title": "Questions and Answers on the 22nd package of sanctions against Russia",
-        "text": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES\nWhy have ports and airports in Russia been listed? \nTo further restrict Russia's ability to sustain its war economy, the package introduces more...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
+        "title": "Erklärung von Präsidentin von der Leyen mit dem amtierenden Präsidenten Serbiens, Aleksandar Čupić",
+        "text": "European Commission Erklärung Belgrade, 17 Dec 2026 Vielen Dank, Herr Präsident,\nals Sie mich am Eingang begrüßten, sagten Sie: „Freunde sind gekommen, um einander in schweren Zeiten beizustehen.“ Ich hätte es ni...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2876"
       },
       {
         "source": "EU-Kommission",
-        "title": "EU adopts 22nd package of sanctions against Russia",
-        "text": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"
+        "title": "Daily News 17 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 17 Dec 2026 Commission fines TikTok €1.91 billion for breaching the Digital Services Act\nToday, the Commission fined TikTok €1.91 billion for breaching the Digital Services...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
-        "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
-        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
+        "title": "Marktbericht: DAX startet gemächlich in den Tag",
+        "text": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX startet über 25.000 Punkten",
-        "text": "Der DAX startet mit deutlichem Plus in den Tag. Grund waren gute Halbleiter-Werte in den USA. Gute Nachrichten gibt es auch aus der deutschen Industrie: Sie verzeichnet mehr Aufträge.",
+        "title": "Börsenskandale: Was können die Anleger daraus lernen?",
+        "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
+        "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX auf Erholungskurs",
+        "text": "Nach der erwartungsgemäßen Zinsanhebung der Europäischen Zentralbank (EZB) hat der DAX seine Gewinne gehalten. Starke Vorgaben der US-Börsen sorgten für die solide Erholung.",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-        "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
-        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+        "title": "So schlagen Tages- und Festgeld die Inflation",
+        "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-        "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+        "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
+        "text": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
-        "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+        "title": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
+        "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
       }
     ]
   },
   "independent": [
     {
       "source": "netzpolitik.org",
-      "title": "Nach OK aus Brüssel: Wann kommt denn nun Frankreichs Social-Media-Verbot?",
-      "text": "Präsident Emmanuel Macron hat das Social-Media-Verbot zur Chefsache erklärt.    –   Alle Rechte vorbehalten: IMAGO / Rainer Unkel, Bearbeitung: netzpolitik.orgNachdem die EU-Kommission keine Einwände mehr hat, drängt Präsident Emmanuel Macron auf ein Social-Media-Verbot für unter",
-      "link": "https://netzpolitik.org/2026/nach-ok-aus-bruessel-wann-kommt-denn-nun-frankreichs-social-media-verbot/"
+      "title": "Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist",
+      "text": "Bundesjustizministerin Stefanie Hubig bei der Debatte im Bundestag: Ihr Ministerium hat die IP-Adressenspeicherung auf den Weg gebracht.    –   Alle Rechte vorbehalten: IMAGO / photothekDer Bundestag beschließt die Vorratsdatenspeicherung. Internetanbieter müssen ab 2027 die IP-A",
+      "link": "https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/"
     },
     {
       "source": "netzpolitik.org",
-      "title": "UN-Sonderberichterstatterinnen: Zweifel an der irischen Datenschutzbehörde",
-      "text": "Margaret Satterthwaite, UN-Sonderberichterstatterin für die Unabhängigkeit von Richtern und Rechtsanwälten, hegt Zweifel an der Unabhängigkeit der irischen Datenschutzbehörde.    –   Alle Rechte vorbehalten: IMAGO / ZUMA PressZwei hochrangige Beamtinnen der Vereinten Nationen wer",
-      "link": "https://netzpolitik.org/2026/un-sonderberichterstatterinnen-zweifel-an-der-irischen-datenschutzbehoerde/"
+      "title": "netzpolitik.org wirkt: Was unser Journalismus im Jahr 2026 bewegt hat",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Hannah Busingnetzpolitik.org spenden – bringt das was? Hier kommen ein Dutzend Geschichten, die zeigen, was wir in diesem Jahr bewegt haben. Von investigativen Recherchen mit internationalem Impact über die wichtigsten digita",
+      "link": "https://netzpolitik.org/2026/netzpolitik-org-wirkt-was-unser-journalismus-im-jahr-2026-bewegt-hat/"
     },
     {
       "source": "netzpolitik.org",
-      "title": "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
-      "text": "Will nicht, dass man der Politik genau auf die Finger schaut: Alexander Dobrindt. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / Sven SimonIn einem Gesetz über Kritische Infrastruktur wollte das Innenministerium große Bereiche von der Informationsfreiheit ausnehmen. Nach ma",
-      "link": "https://netzpolitik.org/2026/staatliche-transparenz-dobrindt-scheitert-mit-angriff-auf-informationsfreiheit/"
+      "title": "TKG-Novelle: Regierung wagt Balanceakt bei Open Access",
+      "text": "Zunehmend ist Glasfaser verbuddelt, bis in die Wohnung reicht es jedoch meist nicht. Jetzt soll ein Gesetz die Lage verbessern.     –   Alle Rechte vorbehalten: IMAGO / APressDie heute beschlossene Novelle des Telekommunikationsgesetzes versucht sich an einer Gratwanderung. Unter",
+      "link": "https://netzpolitik.org/2026/tkg-novelle-regierung-wagt-balanceakt-bei-open-access/"
     },
     {
       "source": "netzpolitik.org",
-      "title": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
-      "text": "Rechenzentrum im Bau im Gewerbegebiet Aschheim-Dornach bei München.    –   Alle Rechte vorbehalten: IMAGO / Sven SimonMehr Strom als ganz Spanien, eine Vervielfachung der Treibhausgas-Emissionen und an vielen Orten Wasserstress. Neue Analysen warnen: Wenn Rechenzentren so massiv ",
-      "link": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/"
+      "title": "Daten­zugang nach dem DSA: Forschende klagen gegen Zalando",
+      "text": "Hinter Mauern: die Zalando-Firmenzentrale in Berlin.    –   Alle Rechte vorbehalten: IMAGO / Christian KielmannDie Organisation AI Forensics wirft der Shopping-Plattform Zalando vor, ihr unrechtmäßig den Zugang zu Daten zu verwehren. Die Forschenden wollen Zalandos Empfehlungsalg",
+      "link": "https://netzpolitik.org/2026/forschende-klagen-gegen-zalando/"
     },
     {
       "source": "netzpolitik.org",
-      "title": "Für freiheitliche Grundrechte: Staatliche Überwachung zu beleuchten, ist Teil unserer DNA",
-      "text": "Innenminister Dobrindt hat weitreichende neue Befugnisse für die Geheimdienste durchgesetzt, auch in den Bundesländern wurde automatisierte Überwachung kräftig ausgebaut. Darüber haben wir uns fast die Finger wund geschrieben. Aber nun fehlen uns noch knapp 300.000 Euro, um auch ",
-      "link": "https://netzpolitik.org/2026/fuer-freiheitliche-grundrechte-staatliche-ueberwachung-zu-beleuchten-ist-teil-unserer-dna/"
+      "title": "Nach jahrelangem Patt: Bruno Gencarelli wird neuer EU-Datenschutzbeauftragter",
+      "text": "Bruno Gencarelli 2016 beim Lisbon Council. (Archivbild)    –   CC-BY-NC-ND 4.0: Lisbon CouncilFast zwei Jahre später als geplant hat die EU einen neuen Datenschutzbeauftragten. Der Kandidatenwahl gingen Bedenken voraus, dass der neue nicht unabhängig genug sein werde. Darüber gib",
+      "link": "https://netzpolitik.org/2026/nach-jahrelangem-patt-bruno-gencarelli-wird-neuer-eu-datenschutzbeauftragter/"
     },
     {
       "source": "netzpolitik.org",
-      "title": "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
-      "text": "Wie gehen die Gremien des öffentlich-rechtlichen Rundfunks mit der neuen AfD-Landesregierung um?    –   : Linda Deutsch/ZDFDer öffentlich-rechtliche Rundfunk ist der AfD ein Dorn im Auge. In Sachsen-Anhalt will sie nun als eine der ersten Amtshandlungen die Medienstaatsverträge k",
-      "link": "https://netzpolitik.org/2026/neues-aus-dem-fernsehrat-116-alle-zusammen-gegen-den-faschismus/"
+      "title": "Vorschlag der EU-Kommission: Wenig Schutz für Beschäftigte bei digitaler Leistungskontrolle",
+      "text": "Arbeitnehmer werden teilweise durch digitale Werkzeuge überwacht.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Icons8 TeamBloß nicht trödeln, immer effizient sein: Eigentlich sollte der neue „Quality Jobs Act“ Beschäftigte vor den Auswüchsen digitaler Leistungskontro",
+      "link": "https://netzpolitik.org/2026/vorschlag-der-eu-kommission-wenig-schutz-fuer-beschaeftigte-bei-digitaler-leistungskontrolle/"
     }
   ]
 }
