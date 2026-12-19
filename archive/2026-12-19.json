@@ -1,0 +1,299 @@
+{
+  "updated": "2026-12-19T10:32+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25464.9,
+      "unit": "Pkt.",
+      "change_pct": 1.15,
+      "history": [
+        25605.1,
+        25315.6,
+        25358.3,
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27826.8,
+      "unit": "Pkt.",
+      "change_pct": 1.53,
+      "history": [
+        25980.1,
+        26312.8,
+        25951.6,
+        25728.5,
+        26252.7,
+        27406.3,
+        27826.8
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7301.3,
+      "unit": "Pkt.",
+      "change_pct": 1.45,
+      "history": [
+        7046.6,
+        7066.2,
+        6984.6,
+        6893.5,
+        6974.1,
+        7196.6,
+        7301.3
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.0,
+      "unit": "$",
+      "change_pct": 0.33,
+      "history": [
+        90.2,
+        84.8,
+        84.8,
+        83.2,
+        86.2,
+        89.7,
+        90.0
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3677.9,
+      "unit": "$",
+      "change_pct": -1.52,
+      "history": [
+        3745.8,
+        3743.7,
+        3689.6,
+        3738.1,
+        3638.8,
+        3734.6,
+        3677.9
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0669,
+      "unit": "",
+      "change_pct": -0.58,
+      "history": [
+        1.0762,
+        1.0785,
+        1.0743,
+        1.076,
+        1.0672,
+        1.0731,
+        1.0669
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "ecb_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+    "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+    "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+        "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+        "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+        "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+        "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+        "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+        "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
+        "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+        "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+        "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+        "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+        "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
+        "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
+        "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
+        "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
+        "text": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 16 Menschen starben, ausschließlich Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch als die gefährlichste auf dem Weg nach Europa.",
+        "link": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+        "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
+        "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "EU und Vereinigtes Königreich vereinbaren Fangmöglichkeiten für Fischer in der EU im Wert von mehr als 1,55 Mrd. EUR für 2027",
+        "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Union und das Vereinigte Königreich haben heute eine Einigung erzielt, mit der Fangmöglichkeiten für die EU-Flotte von rund 337 248 Tonnen mit einem geschätzten Wert von mehr als 1,55 Mrd. EUR auf der Grun",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2885"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+        "text": "European Commission News Brussels, 18 Dec 2026 \nCommission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Daily News 18 / 12 / 2026",
+        "text": "European Commission Daily news Brussels, 18 Dec 2026 Commission announces tentative allocation of remaining €12.7 billion under SAFE \nThe European Commission has adopted the tentative allocation under the second c...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission gibt Übernahme von Penumbra durch Boston Scientific unter Auflagen frei",
+        "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Kommission hat die geplante Übernahme von Penumbra, Inc. („Penumbra“) durch Boston Scientific Corporation („Boston Scientific“) nach der EU-Fusionskontrollverordnung unter Auflagen genehmigt.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2863"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission aktualisiert Verteilung der EU-Stahlzollkontingente",
+        "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Kommission hat heute einen neuen Durchführungsrechtsakt zur Aktualisierung der Aufteilung der Stahlzollkontingente auf die Handelspartner der EU veröffentlicht, der in einem im Juni 2026 erlassenen Durchfü",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2852"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Solidarity with Ukraine",
+        "text": "European Commission Factsheet Brussels, 18 Dec 2026   Solidarity with Ukraine Solidarity with Ukraine",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
+        "text": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+        "text": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Anleger greifen bei Aktien wieder zu",
+        "text": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Börsenskandale: Was können die Anleger daraus lernen?",
+        "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
+        "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 51: Die Woche, in der uns rund 220.000 Euro fehlen",
+      "text": "Die 51. Kalenderwoche geht zu Ende. Wir haben 20 neue Texte mit insgesamt 186.684 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-51-die-woche-in-der-uns-rund-220-000-euro-fehlen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Neusprech der Bundesregierung: Überwachung ist Freiheit",
+      "text": "Straßenszene in Manchester, die an 1984 erinnert.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Greg WillsonDie Vorratsdatenspeicherung ist beschlossen, der Innenminister nennt sie ein „Freiheitsgesetz“. Dabei ist noch mehr anlasslose Massenüberwachung in dieser histo",
+      "link": "https://netzpolitik.org/2026/neusprech-der-bundesregierung-ueberwachung-ist-freiheit/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Vorstoß der Bundesregierung: Digitale Brieftasche „d‑you“ soll Standortdaten übermitteln",
+      "text": "Geht es nach dem Digitalministerium, sollen Banken bald Standortdaten von Wallet-Nutzer:innen erhalten.      –   Foto: Jakub Żerdzicki / Unsplash, location pin: Peach Mango/vecteezyDie digitale Brieftasche „d‑you“ verspricht Datenschutz: Händler sollen nicht nachverfolgen können,",
+      "link": "https://netzpolitik.org/2026/vorstoss-der-bundesregierung-digitale-brieftasche-d-you-soll-standortdaten-uebermitteln/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist",
+      "text": "Bundesjustizministerin Stefanie Hubig bei der Debatte im Bundestag: Ihr Ministerium hat die IP-Adressenspeicherung auf den Weg gebracht.    –   Alle Rechte vorbehalten: IMAGO / photothekDer Bundestag beschließt die Vorratsdatenspeicherung. Internetanbieter müssen ab 2027 die IP-A",
+      "link": "https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "netzpolitik.org wirkt: Was unser Journalismus im Jahr 2026 bewegt hat",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Hannah Busingnetzpolitik.org spenden – bringt das was? Hier kommen ein Dutzend Geschichten, die zeigen, was wir in diesem Jahr bewegt haben. Von investigativen Recherchen mit internationalem Impact über die wichtigsten digita",
+      "link": "https://netzpolitik.org/2026/netzpolitik-org-wirkt-was-unser-journalismus-im-jahr-2026-bewegt-hat/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "TKG-Novelle: Regierung wagt Balanceakt bei Open Access",
+      "text": "Zunehmend ist Glasfaser verbuddelt, bis in die Wohnung reicht es jedoch meist nicht. Jetzt soll ein Gesetz die Lage verbessern.     –   Alle Rechte vorbehalten: IMAGO / APressDie heute beschlossene Novelle des Telekommunikationsgesetzes versucht sich an einer Gratwanderung. Unter",
+      "link": "https://netzpolitik.org/2026/tkg-novelle-regierung-wagt-balanceakt-bei-open-access/"
+    }
+  ]
+}
