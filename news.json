@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:32+00:00",
+  "updated": "2026-12-20T10:40+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
@@ -48,17 +48,16 @@
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 90.0,
+      "value": 87.8,
       "unit": "$",
-      "change_pct": 0.33,
+      "change_pct": -2.12,
       "history": [
-        90.2,
         84.8,
         84.8,
         83.2,
         86.2,
         89.7,
-        90.0
+        87.8
       ]
     },
     "gold": {
@@ -67,7 +66,6 @@
       "unit": "$",
       "change_pct": -1.52,
       "history": [
-        3745.8,
         3743.7,
         3689.6,
         3738.1,
@@ -112,50 +110,74 @@
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-    "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-    "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+    "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+    "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+    "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-        "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html"
+        "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+        "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-        "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
-        "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+        "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+        "text": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+        "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-        "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-        "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html"
+        "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+        "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
+        "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-        "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
-        "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+        "title": "Neue Welle von Cyberangriffen in Australien",
+        "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+        "link": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-        "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+        "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+        "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+        "link": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-        "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+        "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+        "text": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
       }
     ],
     "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+        "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+        "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+        "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
+        "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+        "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+        "link": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html"
+      },
       {
         "source": "Tagesschau",
         "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
@@ -167,33 +189,21 @@
         "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
         "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
         "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-        "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
-        "text": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 16 Menschen starben, ausschließlich Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch als die gefährlichste auf dem Weg nach Europa.",
-        "link": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-        "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
-        "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
-        "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
       }
     ],
     "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+        "text": "European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step.\nThe acts of terrorism committed by those convicted were abhor...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+        "text": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters.\nThey threaten freedom of navigation and European security.\nEurope s...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
+      },
       {
         "source": "EU-Kommission",
         "title": "EU und Vereinigtes Königreich vereinbaren Fangmöglichkeiten für Fischer in der EU im Wert von mehr als 1,55 Mrd. EUR für 2027",
@@ -217,18 +227,6 @@
         "title": "Kommission gibt Übernahme von Penumbra durch Boston Scientific unter Auflagen frei",
         "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Kommission hat die geplante Übernahme von Penumbra, Inc. („Penumbra“) durch Boston Scientific Corporation („Boston Scientific“) nach der EU-Fusionskontrollverordnung unter Auflagen genehmigt.",
         "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2863"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "Kommission aktualisiert Verteilung der EU-Stahlzollkontingente",
-        "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Kommission hat heute einen neuen Durchführungsrechtsakt zur Aktualisierung der Aufteilung der Stahlzollkontingente auf die Handelspartner der EU veröffentlicht, der in einem im Juni 2026 erlassenen Durchfü",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2852"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "Solidarity with Ukraine",
-        "text": "European Commission Factsheet Brussels, 18 Dec 2026   Solidarity with Ukraine Solidarity with Ukraine",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565"
       }
     ],
     "markt": [

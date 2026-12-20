@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:32+00:00",
+  "updated": "2026-12-20T10:40+00:00",
   "etfs": [
     {
       "name": "L&G Gerd Kommer Multifactor",
@@ -197,17 +197,9 @@
       "ticker": "BTCE.DE",
       "category": "Krypto",
       "key": "bitcoin",
-      "price": 37.3,
-      "change_pct": 6.88,
-      "history": [
-        40.86,
-        38.58,
-        37.95,
-        38.21,
-        36.52,
-        34.9,
-        37.3
-      ]
+      "price": null,
+      "change_pct": null,
+      "history": null
     },
     {
       "name": "Rheinmetall",
