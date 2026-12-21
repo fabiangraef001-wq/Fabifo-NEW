@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-20T10:40+00:00",
+  "updated": "2026-12-21T12:47+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25464.9,
+      "value": 25783.5,
       "unit": "Pkt.",
-      "change_pct": 1.15,
+      "change_pct": 1.25,
       "history": [
-        25605.1,
         25315.6,
         25358.3,
         25141.8,
         24823.4,
         25175.5,
-        25464.9
+        25464.9,
+        25783.5
       ]
     },
     "nasdaq100": {
@@ -48,37 +48,37 @@
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 87.8,
+      "value": 88.2,
       "unit": "$",
-      "change_pct": -2.12,
+      "change_pct": -2.0,
       "history": [
-        84.8,
         84.8,
         83.2,
         86.2,
         89.7,
-        87.8
+        90.0,
+        88.2
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3677.9,
+      "value": 3653.9,
       "unit": "$",
-      "change_pct": -1.52,
+      "change_pct": -0.65,
       "history": [
-        3743.7,
         3689.6,
         3738.1,
         3638.8,
         3734.6,
-        3677.9
+        3677.9,
+        3653.9
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0669,
+      "value": 1.0711,
       "unit": "",
-      "change_pct": -0.58,
+      "change_pct": -0.19,
       "history": [
         1.0762,
         1.0785,
@@ -86,7 +86,7 @@
         1.076,
         1.0672,
         1.0731,
-        1.0669
+        1.0711
       ]
     },
     "fed_rate": {
@@ -105,96 +105,113 @@
     }
   },
   "ticker_relevant": [
-    "dax",
-    "ecb_rate"
+    "dax"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-    "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-    "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+    "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+    "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+    "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-        "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+        "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
+        "text": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-        "text": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-        "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+        "title": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
+        "text": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
-        "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
-        "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html"
+        "title": "Soundtrack für Generationen - Four-Seasons-Sänger Frankie Valli gestorben",
+        "text": "Er hatte eine unverwechselbare Falsettstimme, und seine Gruppe Four Seasons galt als Antwort der amerikanischen Ostküste auf die Beach Boys. Nun ist der Sänger Frankie Valli gestorben.",
+        "link": "https://www.tagesschau.de/kultur/saenger-frank-valli-tot-four-seasons-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Neue Welle von Cyberangriffen in Australien",
-        "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
-        "link": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
+        "title": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
+        "text": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
-        "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
-        "link": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html"
+        "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+        "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
+        "link": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-        "text": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+        "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
+        "text": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-        "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+        "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+        "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+        "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-        "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
-        "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+        "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+        "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-        "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
-        "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html"
+        "title": "\"Dunesday\" stellt neuen Kinorekord in den USA und Kanada auf",
+        "text": "In den USA und Kanada haben die Blockbuster \"Avengers: Doomsday\" und \"Dune: Part Three\" einen Umsatzrekord eingebracht. Das Phänomen erinnert an den Erfolg der Filme \"Barbie\" und \"Oppenheimer\" aus dem Jahr 2023.",
+        "link": "https://www.tagesschau.de/kultur/usa-kanada-kino-rekord-dune-avengers-dunesday-barbenheimer-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-        "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-        "link": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html"
+        "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+        "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
+        "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-        "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-        "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+        "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+        "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meier.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
-        "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
-        "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html"
+        "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+        "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+        "title": "Tägliche Nachrichten 21 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 21 Dec 2026 Vereinfachte EU-Vorschriften zur Entwaldung treten in Kraft Am 30. Dezember 2026 wird die überarbeitete, vereinfachte EU-Entwaldungsverordnung (EUDR) in Kraft t...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2893"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
+        "text": "European Commission News Brussels, 21 Dec 2026 \nPresident of the European Commission, Ursula von der Leyen, was in Barič last week to express the EU's solidarity with Serbia following the devastating factory...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission genehmigt nach den EU-Beihilfevorschriften Ausgleichszahlungen Frankreichs in Höhe von 3 Mrd. EUR für drei Gemeinwohlaufgaben von La Poste",
+        "text": "European Commission Pressemitteilung Brussels, 21 Dec 2026 Die Europäische Kommission hat die Pläne Frankreichs zur Kompensation von La Poste für die Erfüllung der Universalpostdienstverpflichtung, die Gewährleistung einer flächendeckenden Versorgung sowie Presse-Transport- und -",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2881"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
         "text": "European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step.\nThe acts of terrorism committed by those convicted were abhor...",
         "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
       },
@@ -209,54 +226,42 @@
         "title": "EU und Vereinigtes Königreich vereinbaren Fangmöglichkeiten für Fischer in der EU im Wert von mehr als 1,55 Mrd. EUR für 2027",
         "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Union und das Vereinigte Königreich haben heute eine Einigung erzielt, mit der Fangmöglichkeiten für die EU-Flotte von rund 337 248 Tonnen mit einem geschätzten Wert von mehr als 1,55 Mrd. EUR auf der Grun",
         "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2885"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
-        "text": "European Commission News Brussels, 18 Dec 2026 \nCommission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "Daily News 18 / 12 / 2026",
-        "text": "European Commission Daily news Brussels, 18 Dec 2026 Commission announces tentative allocation of remaining €12.7 billion under SAFE \nThe European Commission has adopted the tentative allocation under the second c...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "Kommission gibt Übernahme von Penumbra durch Boston Scientific unter Auflagen frei",
-        "text": "European Commission Pressemitteilung Brussels, 18 Dec 2026 Die Europäische Kommission hat die geplante Übernahme von Penumbra, Inc. („Penumbra“) durch Boston Scientific Corporation („Boston Scientific“) nach der EU-Fusionskontrollverordnung unter Auflagen genehmigt.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2863"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-        "text": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
+        "title": "Marktbericht: DAX setzt Erholung fort",
+        "text": "Der DAX erholt sich zum Auftakt der Weihnachtswoche weiter. Experten trauen den Märkten nun wieder eine Jahresendrally zu - wenn auch in abgespeckter Form. Entscheidend könnten US-Inflationsdaten am Mittwoch sein.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-        "text": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
-        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html"
+        "title": "Steigende Kurse sind nicht selbstverständlich",
+        "text": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
+        "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: Anleger greifen bei Aktien wieder zu",
-        "text": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Börsenskandale: Was können die Anleger daraus lernen?",
-        "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
-        "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html"
+        "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+        "text": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
+      "text": "Zeitschriften-Reklame mit John Cleese für Compaq aus dem Jahr 1984    –   CC-BY-NC 2.0: jbcurioZu seinem 75. Geburtstag bekam das BKA ein lang ersehntes Geschenk: Erweiterte digitale Ermittlungsbefugnisse wie Gesichtersuche im Internet und automatisierte Datenanalyse sollen komme",
+      "link": "https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Alarm: Uns fehlen noch 205.000 Euro – jetzt wird es ernst.",
+      "text": "Bei uns gehen die Warnleuchten an.    –   Alle Rechte vorbehalten: giphy.comWir machen die Arbeit, die sonst keiner macht. Wenn wir das Spendenziel nicht erreichen, müssen wir unsere Berichterstattung zurückfahren – und das ausgerechnet in Zeiten, in denen der Kampf für Grund- un",
+      "link": "https://netzpolitik.org/2026/alarm-uns-fehlen-noch-205-000-euro-jetzt-wird-es-ernst/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "KW 51: Die Woche, in der uns rund 220.000 Euro fehlen",
@@ -280,18 +285,6 @@
       "title": "Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist",
       "text": "Bundesjustizministerin Stefanie Hubig bei der Debatte im Bundestag: Ihr Ministerium hat die IP-Adressenspeicherung auf den Weg gebracht.    –   Alle Rechte vorbehalten: IMAGO / photothekDer Bundestag beschließt die Vorratsdatenspeicherung. Internetanbieter müssen ab 2027 die IP-A",
       "link": "https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "netzpolitik.org wirkt: Was unser Journalismus im Jahr 2026 bewegt hat",
-      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Hannah Busingnetzpolitik.org spenden – bringt das was? Hier kommen ein Dutzend Geschichten, die zeigen, was wir in diesem Jahr bewegt haben. Von investigativen Recherchen mit internationalem Impact über die wichtigsten digita",
-      "link": "https://netzpolitik.org/2026/netzpolitik-org-wirkt-was-unser-journalismus-im-jahr-2026-bewegt-hat/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "TKG-Novelle: Regierung wagt Balanceakt bei Open Access",
-      "text": "Zunehmend ist Glasfaser verbuddelt, bis in die Wohnung reicht es jedoch meist nicht. Jetzt soll ein Gesetz die Lage verbessern.     –   Alle Rechte vorbehalten: IMAGO / APressDie heute beschlossene Novelle des Telekommunikationsgesetzes versucht sich an einer Gratwanderung. Unter",
-      "link": "https://netzpolitik.org/2026/tkg-novelle-regierung-wagt-balanceakt-bei-open-access/"
     }
   ]
 }
