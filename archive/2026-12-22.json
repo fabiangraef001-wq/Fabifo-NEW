@@ -1,0 +1,293 @@
+{
+  "updated": "2026-12-22T12:29+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 25933.7,
+      "unit": "Pkt.",
+      "change_pct": 0.57,
+      "history": [
+        25358.3,
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        25933.7
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27897.9,
+      "unit": "Pkt.",
+      "change_pct": 0.26,
+      "history": [
+        26312.8,
+        25951.6,
+        25728.5,
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7349.2,
+      "unit": "Pkt.",
+      "change_pct": 0.66,
+      "history": [
+        7066.2,
+        6984.6,
+        6893.5,
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.0,
+      "unit": "$",
+      "change_pct": -0.66,
+      "history": [
+        84.8,
+        83.2,
+        86.2,
+        89.7,
+        90.0,
+        90.6,
+        90.0
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3606.5,
+      "unit": "$",
+      "change_pct": -0.81,
+      "history": [
+        3689.6,
+        3738.1,
+        3638.8,
+        3734.6,
+        3677.9,
+        3635.9,
+        3606.5
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0703,
+      "unit": "",
+      "change_pct": 0.21,
+      "history": [
+        1.0785,
+        1.0743,
+        1.076,
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0703
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "ecb_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
+    "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert.",
+    "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
+        "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert.",
+        "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Aus für telefonische Krankschreibung - oder nicht?",
+        "text": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+        "text": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+        "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+        "link": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
+        "text": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+        "text": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+        "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
+        "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+        "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
+        "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+        "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+        "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+        "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+        "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+        "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+        "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+        "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 22 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 22 Dec 2026 Kommission zahlt im Rahmen des Unterstützungsdarlehens für die Ukraine in Höhe von 90 Mrd. EUR fast 10 Mrd. EUR an die Ukraine ausHeute hat die Europäische Komm...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2910"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027)",
+        "text": "European Commission Factsheet Brussels, 22 Dec 2026   Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027) Entry into force or application of EU legislation - Key milestones (1...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet - EU solidarity with Ukraine",
+        "text": "European Commission Factsheet Brussels, 22 Dec 2026   Factsheet - EU solidarity with Ukraine Factsheet - EU solidarity with Ukraine",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU mehr als 29 Mrd. EUR an Belgien, Irland, Litauen, Malta, Portugal, Spanien, Slowenien und Zypern aus",
+        "text": "European Commission Pressemitteilung Brussels, 22 Dec 2026 Die Europäische Kommission hat heute mehr als 29 Mrd. EUR an Belgien, Irland, Litauen, Malta, Portugal, Spanien, Slowenien und Zypern ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nation",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2905"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen des Unterstützungsdarlehens für die Ukraine in Höhe von 90 Mrd. EUR fast 10 Mrd. EUR an die Ukraine aus",
+        "text": "European Commission Pressemitteilung Brussels, 22 Dec 2026 Heute hat die Europäische Kommission im Rahmen des Ukraine Support Loan (UASL) fast 10 Mrd. EUR an die Ukraine ausgezahlt.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2898"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commission approves Czech State aid for construction and operation of two new nuclear units in Dukovany",
+        "text": "European Commission Press release Brussels, 22 Dec 2026 The European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new nuclear units at the Dukovany site.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+        "text": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
+        "text": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Steigende Kurse sind nicht selbstverständlich",
+        "text": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
+        "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren",
+      "text": "Ab nächstem Jahr ist das Android-Ökosystem nicht mehr ganz so frei.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Android auf Wiese: Alexander London. Zaun: Jarrod Erbe. Collage: netzpolitik.orgGoogle will, dass Entwickler*innen von Android-Apps sich ausweisen. Andern",
+      "link": "https://netzpolitik.org/2026/ausweispflicht-fuer-app-entwickler-2027-macht-google-es-schwerer-selbstbestimmt-software-zu-installieren/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Predator-Skandal: Trojaner-Hersteller bringt griechische Regierung in Bedrängnis",
+      "text": "Dem griechischen Ministerpräsidenten Kyriakos Mitsotakis, rechts im Bild, kommt der Predator-Abhörskandal immer näher. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / ZUMA PressIm Berufungsverfahren rund um den Überwachungsskandal platzt eine Bombe nach der anderen. In der h",
+      "link": "https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
+      "text": "Zeitschriften-Reklame mit John Cleese für Compaq aus dem Jahr 1984    –   CC-BY-NC 2.0: jbcurioZu seinem 75. Geburtstag bekam das BKA ein lang ersehntes Geschenk: Erweiterte digitale Ermittlungsbefugnisse wie Gesichtersuche im Internet und automatisierte Datenanalyse sollen komme",
+      "link": "https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Alarm: Uns fehlen noch 205.000 Euro – jetzt wird es ernst.",
+      "text": "Bei uns gehen die Warnleuchten an.    –   Alle Rechte vorbehalten: giphy.comWir machen die Arbeit, die sonst keiner macht. Wenn wir das Spendenziel nicht erreichen, müssen wir unsere Berichterstattung zurückfahren – und das ausgerechnet in Zeiten, in denen der Kampf für Grund- un",
+      "link": "https://netzpolitik.org/2026/alarm-uns-fehlen-noch-205-000-euro-jetzt-wird-es-ernst/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 51: Die Woche, in der uns rund 220.000 Euro fehlen",
+      "text": "Die 51. Kalenderwoche geht zu Ende. Wir haben 20 neue Texte mit insgesamt 186.684 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-51-die-woche-in-der-uns-rund-220-000-euro-fehlen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Neusprech der Bundesregierung: Überwachung ist Freiheit",
+      "text": "Straßenszene in Manchester, die an 1984 erinnert.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Greg WillsonDie Vorratsdatenspeicherung ist beschlossen, der Innenminister nennt sie ein „Freiheitsgesetz“. Dabei ist noch mehr anlasslose Massenüberwachung in dieser histo",
+      "link": "https://netzpolitik.org/2026/neusprech-der-bundesregierung-ueberwachung-ist-freiheit/"
+    }
+  ]
+}
