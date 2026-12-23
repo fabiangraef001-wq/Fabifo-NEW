@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T12:29+00:00",
+  "updated": "2026-12-23T12:04+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 25933.7,
+      "value": 26317.3,
       "unit": "Pkt.",
-      "change_pct": 0.57,
+      "change_pct": 2.06,
       "history": [
         25358.3,
         25141.8,
@@ -13,7 +13,7 @@
         25175.5,
         25464.9,
         25787.0,
-        25933.7
+        26317.3
       ]
     },
     "nasdaq100": {
@@ -48,47 +48,47 @@
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 90.0,
+      "value": 88.5,
       "unit": "$",
-      "change_pct": -0.66,
+      "change_pct": -5.75,
       "history": [
-        84.8,
         83.2,
         86.2,
         89.7,
         90.0,
         90.6,
-        90.0
+        93.9,
+        88.5
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3606.5,
+      "value": 3617.0,
       "unit": "$",
-      "change_pct": -0.81,
+      "change_pct": 0.27,
       "history": [
-        3689.6,
         3738.1,
         3638.8,
         3734.6,
         3677.9,
         3635.9,
-        3606.5
+        3607.3,
+        3617.0
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0703,
+      "value": 1.0685,
       "unit": "",
-      "change_pct": 0.21,
+      "change_pct": -0.21,
       "history": [
-        1.0785,
         1.0743,
         1.076,
         1.0672,
         1.0731,
         1.0681,
-        1.0703
+        1.0707,
+        1.0685
       ]
     },
     "fed_rate": {
@@ -108,151 +108,181 @@
   },
   "ticker_relevant": [
     "dax",
-    "ecb_rate"
+    "fed_rate"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-    "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert.",
-    "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html"
+    "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
+    "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
+    "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-        "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert.",
-        "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html"
+        "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
+        "text": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Aus für telefonische Krankschreibung - oder nicht?",
-        "text": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+        "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+        "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
+        "link": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-        "text": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
+        "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+        "text": "Die \"Barber Angels\" schneiden Bedürftigen kostenlos die Haare und schenken damit Würde und Selbstwert. Ihr Markenzeichen ist der Rocker-Look. Von Juri Sonnenholzner.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-        "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
-        "link": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html"
+        "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+        "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
-        "text": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
-        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html"
+        "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+        "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
-        "text": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html"
+        "title": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+        "text": "Tagesschau24 wird eingestellt. Hintergrund ist die Reform des öffentlich-rechtlichen Rundfunks. Ab Januar gibt es tagesschau live mit digitalen Live-Videos der tagesschau. Sie werden zudem bei phoenix im klassischen Fernsehen zu sehen sein.",
+        "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
-        "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-        "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
-        "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
+        "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+        "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-        "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
-        "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+        "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+        "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-        "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-        "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html"
+        "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+        "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+        "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-        "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+        "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+        "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-        "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-        "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+        "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+        "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? Von J. Budde.",
+        "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-        "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-        "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html"
+        "title": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
+        "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
+        "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
-        "title": "Tägliche Nachrichten 22 / 12 / 2026",
-        "text": "European Commission Nachrichten des Tages Brussels, 22 Dec 2026 Kommission zahlt im Rahmen des Unterstützungsdarlehens für die Ukraine in Höhe von 90 Mrd. EUR fast 10 Mrd. EUR an die Ukraine ausHeute hat die Europäische Komm...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2910"
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausDie Europäische ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
       },
       {
         "source": "EU-Kommission",
-        "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027)",
-        "text": "European Commission Factsheet Brussels, 22 Dec 2026   Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027) Entry into force or application of EU legislation - Key milestones (1...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909"
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
       },
       {
         "source": "EU-Kommission",
-        "title": "Factsheet - EU solidarity with Ukraine",
-        "text": "European Commission Factsheet Brussels, 22 Dec 2026   Factsheet - EU solidarity with Ukraine Factsheet - EU solidarity with Ukraine",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862"
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission zahlt im Rahmen von NextGenerationEU mehr als 29 Mrd. EUR an Belgien, Irland, Litauen, Malta, Portugal, Spanien, Slowenien und Zypern aus",
-        "text": "European Commission Pressemitteilung Brussels, 22 Dec 2026 Die Europäische Kommission hat heute mehr als 29 Mrd. EUR an Belgien, Irland, Litauen, Malta, Portugal, Spanien, Slowenien und Zypern ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nation",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2905"
+        "title": "Factsheet: A strong Europe in a volatile world",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918"
       },
       {
         "source": "EU-Kommission",
-        "title": "Kommission zahlt im Rahmen des Unterstützungsdarlehens für die Ukraine in Höhe von 90 Mrd. EUR fast 10 Mrd. EUR an die Ukraine aus",
-        "text": "European Commission Pressemitteilung Brussels, 22 Dec 2026 Heute hat die Europäische Kommission im Rahmen des Ukraine Support Loan (UASL) fast 10 Mrd. EUR an die Ukraine ausgezahlt.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2898"
+        "title": "Factsheet: EU Solidarity in action in 2026",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917"
       },
       {
         "source": "EU-Kommission",
-        "title": "Commission approves Czech State aid for construction and operation of two new nuclear units in Dukovany",
-        "text": "European Commission Press release Brussels, 22 Dec 2026 The European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new nuclear units at the Dukovany site.",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+        "title": "Factsheet: A safe, fair and sovereign digital Europe",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A safe, fair and sovereign digital Europe Factsheet: A safe, fair and sovereign digital Europe",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-        "text": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+        "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
+        "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
+        "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX klettert weiter",
+        "text": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+        "text": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-        "text": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Steigende Kurse sind nicht selbstverständlich",
-        "text": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
-        "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html"
+        "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
+        "text": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von Jakob Mayr.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+      "text": "Die Datenschutzbeauftragten von Berlin und Baden-Württemberg: Meike Kamp und Tobias Keber    –   Alle Rechte vorbehalten: Annette Koroll und LfDI BWMehr Beschwerden, mehr Anfragen, mehr Datenpannen: Im Interview erklären zwei Landesdatenschutzbeauftragte, ob sie KI-generierte Bes",
+      "link": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
+      "text": "BSI-Präsidentin Claudia Plattner (Archivbild)    –   : IMAGO / Jürgen HeinrichDas Bundesamt für Sicherheit in der Informationstechnik sorgt sich um die Sicherheit der digitalen Brieftasche „d‑you“ und formuliert Nachbesserungen. Das Digitalministerium will zwischen den Jahren nac",
+      "link": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "So funktioniert die Elektrofessel: Polizeieinsatz wegen Akkuproblem",
+      "text": "Elektronische Fußfessel. Ist der Akku leer, wird das Gerät beschädigt oder der Gurt durchtrennt, kommt die Polizei.    –   Alle Rechte vorbehalten: privatSeit vergangener Woche muss erstmals in Deutschland ein linker Aktivist eine elektronische Fußfessel tragen. Was das praktisch",
+      "link": "https://netzpolitik.org/2026/so-funktioniert-die-elektrofessel-polizeieinsatz-wegen-akkuproblem/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Kritik an Vorratsdatenspeicherung: Drei Monate auf Vorrat – aber ohne Begründung",
+      "text": "Die Proteste gegen die Vorratsdatenspeicherung brachten rund um die 2010er-Jahre Zehntausende auf die Straße - jetzt wurde sie kurz vor Weihnachten beschlossen. (Archivbild von 2008)    –   Alle Rechte vorbehalten: IMAGO / IPONDeutschlands Datenschutzkonferenz ist sich einig: Der",
+      "link": "https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren",
@@ -264,30 +294,6 @@
       "title": "Predator-Skandal: Trojaner-Hersteller bringt griechische Regierung in Bedrängnis",
       "text": "Dem griechischen Ministerpräsidenten Kyriakos Mitsotakis, rechts im Bild, kommt der Predator-Abhörskandal immer näher. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / ZUMA PressIm Berufungsverfahren rund um den Überwachungsskandal platzt eine Bombe nach der anderen. In der h",
       "link": "https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
-      "text": "Zeitschriften-Reklame mit John Cleese für Compaq aus dem Jahr 1984    –   CC-BY-NC 2.0: jbcurioZu seinem 75. Geburtstag bekam das BKA ein lang ersehntes Geschenk: Erweiterte digitale Ermittlungsbefugnisse wie Gesichtersuche im Internet und automatisierte Datenanalyse sollen komme",
-      "link": "https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Alarm: Uns fehlen noch 205.000 Euro – jetzt wird es ernst.",
-      "text": "Bei uns gehen die Warnleuchten an.    –   Alle Rechte vorbehalten: giphy.comWir machen die Arbeit, die sonst keiner macht. Wenn wir das Spendenziel nicht erreichen, müssen wir unsere Berichterstattung zurückfahren – und das ausgerechnet in Zeiten, in denen der Kampf für Grund- un",
-      "link": "https://netzpolitik.org/2026/alarm-uns-fehlen-noch-205-000-euro-jetzt-wird-es-ernst/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "KW 51: Die Woche, in der uns rund 220.000 Euro fehlen",
-      "text": "Die 51. Kalenderwoche geht zu Ende. Wir haben 20 neue Texte mit insgesamt 186.684 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
-      "link": "https://netzpolitik.org/2026/kw-51-die-woche-in-der-uns-rund-220-000-euro-fehlen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Neusprech der Bundesregierung: Überwachung ist Freiheit",
-      "text": "Straßenszene in Manchester, die an 1984 erinnert.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Greg WillsonDie Vorratsdatenspeicherung ist beschlossen, der Innenminister nennt sie ein „Freiheitsgesetz“. Dabei ist noch mehr anlasslose Massenüberwachung in dieser histo",
-      "link": "https://netzpolitik.org/2026/neusprech-der-bundesregierung-ueberwachung-ist-freiheit/"
     }
   ]
 }

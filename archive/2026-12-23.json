@@ -1,0 +1,299 @@
+{
+  "updated": "2026-12-23T12:04+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26317.3,
+      "unit": "Pkt.",
+      "change_pct": 2.06,
+      "history": [
+        25358.3,
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        26317.3
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27897.9,
+      "unit": "Pkt.",
+      "change_pct": 0.26,
+      "history": [
+        26312.8,
+        25951.6,
+        25728.5,
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7349.2,
+      "unit": "Pkt.",
+      "change_pct": 0.66,
+      "history": [
+        7066.2,
+        6984.6,
+        6893.5,
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 88.5,
+      "unit": "$",
+      "change_pct": -5.75,
+      "history": [
+        83.2,
+        86.2,
+        89.7,
+        90.0,
+        90.6,
+        93.9,
+        88.5
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3617.0,
+      "unit": "$",
+      "change_pct": 0.27,
+      "history": [
+        3738.1,
+        3638.8,
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3617.0
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0685,
+      "unit": "",
+      "change_pct": -0.21,
+      "history": [
+        1.0743,
+        1.076,
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0685
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "fed_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
+    "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
+    "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
+        "text": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+        "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
+        "link": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+        "text": "Die \"Barber Angels\" schneiden Bedürftigen kostenlos die Haare und schenken damit Würde und Selbstwert. Ihr Markenzeichen ist der Rocker-Look. Von Juri Sonnenholzner.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+        "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+        "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+        "text": "Tagesschau24 wird eingestellt. Hintergrund ist die Reform des öffentlich-rechtlichen Rundfunks. Ab Januar gibt es tagesschau live mit digitalen Live-Videos der tagesschau. Sie werden zudem bei phoenix im klassischen Fernsehen zu sehen sein.",
+        "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+        "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+        "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+        "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+        "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+        "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+        "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? Von J. Budde.",
+        "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
+        "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
+        "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausDie Europäische ...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: A strong Europe in a volatile world",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: EU Solidarity in action in 2026",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: A safe, fair and sovereign digital Europe",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A safe, fair and sovereign digital Europe Factsheet: A safe, fair and sovereign digital Europe",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
+        "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
+        "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX klettert weiter",
+        "text": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+        "text": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
+        "text": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von Jakob Mayr.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+      "text": "Die Datenschutzbeauftragten von Berlin und Baden-Württemberg: Meike Kamp und Tobias Keber    –   Alle Rechte vorbehalten: Annette Koroll und LfDI BWMehr Beschwerden, mehr Anfragen, mehr Datenpannen: Im Interview erklären zwei Landesdatenschutzbeauftragte, ob sie KI-generierte Bes",
+      "link": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
+      "text": "BSI-Präsidentin Claudia Plattner (Archivbild)    –   : IMAGO / Jürgen HeinrichDas Bundesamt für Sicherheit in der Informationstechnik sorgt sich um die Sicherheit der digitalen Brieftasche „d‑you“ und formuliert Nachbesserungen. Das Digitalministerium will zwischen den Jahren nac",
+      "link": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "So funktioniert die Elektrofessel: Polizeieinsatz wegen Akkuproblem",
+      "text": "Elektronische Fußfessel. Ist der Akku leer, wird das Gerät beschädigt oder der Gurt durchtrennt, kommt die Polizei.    –   Alle Rechte vorbehalten: privatSeit vergangener Woche muss erstmals in Deutschland ein linker Aktivist eine elektronische Fußfessel tragen. Was das praktisch",
+      "link": "https://netzpolitik.org/2026/so-funktioniert-die-elektrofessel-polizeieinsatz-wegen-akkuproblem/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Kritik an Vorratsdatenspeicherung: Drei Monate auf Vorrat – aber ohne Begründung",
+      "text": "Die Proteste gegen die Vorratsdatenspeicherung brachten rund um die 2010er-Jahre Zehntausende auf die Straße - jetzt wurde sie kurz vor Weihnachten beschlossen. (Archivbild von 2008)    –   Alle Rechte vorbehalten: IMAGO / IPONDeutschlands Datenschutzkonferenz ist sich einig: Der",
+      "link": "https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren",
+      "text": "Ab nächstem Jahr ist das Android-Ökosystem nicht mehr ganz so frei.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Android auf Wiese: Alexander London. Zaun: Jarrod Erbe. Collage: netzpolitik.orgGoogle will, dass Entwickler*innen von Android-Apps sich ausweisen. Andern",
+      "link": "https://netzpolitik.org/2026/ausweispflicht-fuer-app-entwickler-2027-macht-google-es-schwerer-selbstbestimmt-software-zu-installieren/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Predator-Skandal: Trojaner-Hersteller bringt griechische Regierung in Bedrängnis",
+      "text": "Dem griechischen Ministerpräsidenten Kyriakos Mitsotakis, rechts im Bild, kommt der Predator-Abhörskandal immer näher. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / ZUMA PressIm Berufungsverfahren rund um den Überwachungsskandal platzt eine Bombe nach der anderen. In der h",
+      "link": "https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/"
+    }
+  ]
+}
