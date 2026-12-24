@@ -1,94 +1,94 @@
 {
-  "updated": "2026-12-23T12:04+00:00",
+  "updated": "2026-12-24T12:14+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 26317.3,
+      "value": 26305.6,
       "unit": "Pkt.",
-      "change_pct": 2.06,
+      "change_pct": 1.41,
       "history": [
-        25358.3,
         25141.8,
         24823.4,
         25175.5,
         25464.9,
         25787.0,
-        26317.3
+        25939.9,
+        26305.6
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 27897.9,
+      "value": 27865.0,
       "unit": "Pkt.",
-      "change_pct": 0.26,
+      "change_pct": 1.22,
       "history": [
-        26312.8,
-        25951.6,
         25728.5,
         26252.7,
         27406.3,
         27826.8,
-        27897.9
+        27897.9,
+        27528.3,
+        27865.0
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7349.2,
+      "value": 7378.4,
       "unit": "Pkt.",
-      "change_pct": 0.66,
+      "change_pct": 0.82,
       "history": [
-        7066.2,
-        6984.6,
         6893.5,
         6974.1,
         7196.6,
         7301.3,
-        7349.2
+        7349.2,
+        7318.1,
+        7378.4
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 88.5,
+      "value": 88.4,
       "unit": "$",
-      "change_pct": -5.75,
+      "change_pct": -2.54,
       "history": [
-        83.2,
         86.2,
         89.7,
         90.0,
         90.6,
         93.9,
-        88.5
+        90.7,
+        88.4
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3617.0,
+      "value": 3658.6,
       "unit": "$",
-      "change_pct": 0.27,
+      "change_pct": 1.11,
       "history": [
-        3738.1,
         3638.8,
         3734.6,
         3677.9,
         3635.9,
         3607.3,
-        3617.0
+        3618.6,
+        3658.6
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0685,
+      "value": 1.0695,
       "unit": "",
-      "change_pct": -0.21,
+      "change_pct": -0.07,
       "history": [
-        1.0743,
         1.076,
         1.0672,
         1.0731,
         1.0681,
         1.0707,
-        1.0685
+        1.0703,
+        1.0695
       ]
     },
     "fed_rate": {
@@ -108,96 +108,103 @@
   },
   "ticker_relevant": [
     "dax",
+    "brent",
     "fed_rate"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
-    "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
-    "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+    "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+    "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
+    "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-        "text": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
-        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+        "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+        "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
+        "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
-        "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
-        "link": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
+        "title": "Italien: Das Krippenspiel in der Höhlenstadt",
+        "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
+        "link": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
-        "text": "Die \"Barber Angels\" schneiden Bedürftigen kostenlos die Haare und schenken damit Würde und Selbstwert. Ihr Markenzeichen ist der Rocker-Look. Von Juri Sonnenholzner.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html"
+        "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
+        "text": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston.",
+        "link": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-        "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
-        "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+        "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+        "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-        "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html"
+        "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
+        "text": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
-        "text": "Tagesschau24 wird eingestellt. Hintergrund ist die Reform des öffentlich-rechtlichen Rundfunks. Ab Januar gibt es tagesschau live mit digitalen Live-Videos der tagesschau. Sie werden zudem bei phoenix im klassischen Fernsehen zu sehen sein.",
-        "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html"
+        "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+        "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
+        "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+        "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+        "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+        "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
+        "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+        "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
+        "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
         "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
         "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-        "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-        "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
-        "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-        "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
-        "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? Von J. Budde.",
-        "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-        "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
-        "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html"
       }
     ],
     "eu": [
       {
         "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
         "title": "Tägliche Nachrichten 23 / 12 / 2026",
-        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausDie Europäische ...",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
         "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
       },
       {
@@ -223,15 +230,27 @@
         "title": "Factsheet: EU Solidarity in action in 2026",
         "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
         "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "Factsheet: A safe, fair and sovereign digital Europe",
-        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A safe, fair and sovereign digital Europe Factsheet: A safe, fair and sovereign digital Europe",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916"
       }
     ],
     "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+        "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+        "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
+        "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
+        "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+        "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html"
+      },
       {
         "source": "Tagesschau",
         "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
@@ -240,25 +259,37 @@
       },
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX klettert weiter",
-        "text": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
+        "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
+        "text": "An der Frankfurter Börse gelingt dem DAX eine kleine Weihnachtsrally. Er beendet den Handel mit dem fünften gewinnbringenden Tag in Folge. Verhaltene US-Konjunkturdaten taten dem keinen Abbruch.",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: Weihnachtsrally am Aktienmarkt",
-        "text": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
-        "text": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von Jakob Mayr.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja PreussEin ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen",
+      "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+      "text": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild)    –   Alle Rechte vorbehalten: IMAGO / Jens SchickeDie EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten b",
+      "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "2026: Das Jahr in Zahlen",
+      "text": "Hier kommt \"netzpolitik.org unwrapped\"    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Cooper HofmannHier kommen die ziemlich harten Zahlen zu netzpolitik.org im Jahr 2026. Wir haben zusammengesucht, was sich beziffern lässt: Klickzahlen, Newsletter-Abonnent:innen, aktu",
+      "link": "https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+      "text": "Das Gerät, das Einar Aufurths Mandant tragen muss, ist nicht ganz so mittelalterlich.    –   Vereinfachte Pixabay Lizenz: MasterTuxN. muss eine elektronische Fußfessel tragen. Er ist eines linksradikalen Brandanschlags mitverdächtig. Doch Ermittlungsmaßnahmen gegen ihn waren rech",
+      "link": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
@@ -270,30 +301,6 @@
       "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
       "text": "BSI-Präsidentin Claudia Plattner (Archivbild)    –   : IMAGO / Jürgen HeinrichDas Bundesamt für Sicherheit in der Informationstechnik sorgt sich um die Sicherheit der digitalen Brieftasche „d‑you“ und formuliert Nachbesserungen. Das Digitalministerium will zwischen den Jahren nac",
       "link": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "So funktioniert die Elektrofessel: Polizeieinsatz wegen Akkuproblem",
-      "text": "Elektronische Fußfessel. Ist der Akku leer, wird das Gerät beschädigt oder der Gurt durchtrennt, kommt die Polizei.    –   Alle Rechte vorbehalten: privatSeit vergangener Woche muss erstmals in Deutschland ein linker Aktivist eine elektronische Fußfessel tragen. Was das praktisch",
-      "link": "https://netzpolitik.org/2026/so-funktioniert-die-elektrofessel-polizeieinsatz-wegen-akkuproblem/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Kritik an Vorratsdatenspeicherung: Drei Monate auf Vorrat – aber ohne Begründung",
-      "text": "Die Proteste gegen die Vorratsdatenspeicherung brachten rund um die 2010er-Jahre Zehntausende auf die Straße - jetzt wurde sie kurz vor Weihnachten beschlossen. (Archivbild von 2008)    –   Alle Rechte vorbehalten: IMAGO / IPONDeutschlands Datenschutzkonferenz ist sich einig: Der",
-      "link": "https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren",
-      "text": "Ab nächstem Jahr ist das Android-Ökosystem nicht mehr ganz so frei.    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Android auf Wiese: Alexander London. Zaun: Jarrod Erbe. Collage: netzpolitik.orgGoogle will, dass Entwickler*innen von Android-Apps sich ausweisen. Andern",
-      "link": "https://netzpolitik.org/2026/ausweispflicht-fuer-app-entwickler-2027-macht-google-es-schwerer-selbstbestimmt-software-zu-installieren/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Predator-Skandal: Trojaner-Hersteller bringt griechische Regierung in Bedrängnis",
-      "text": "Dem griechischen Ministerpräsidenten Kyriakos Mitsotakis, rechts im Bild, kommt der Predator-Abhörskandal immer näher. (Symbolbild)    –   Alle Rechte vorbehalten: IMAGO / ZUMA PressIm Berufungsverfahren rund um den Überwachungsskandal platzt eine Bombe nach der anderen. In der h",
-      "link": "https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/"
     }
   ]
 }

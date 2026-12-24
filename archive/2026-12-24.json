@@ -1,0 +1,306 @@
+{
+  "updated": "2026-12-24T12:14+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26305.6,
+      "unit": "Pkt.",
+      "change_pct": 1.41,
+      "history": [
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27865.0,
+      "unit": "Pkt.",
+      "change_pct": 1.22,
+      "history": [
+        25728.5,
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7378.4,
+      "unit": "Pkt.",
+      "change_pct": 0.82,
+      "history": [
+        6893.5,
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 88.4,
+      "unit": "$",
+      "change_pct": -2.54,
+      "history": [
+        86.2,
+        89.7,
+        90.0,
+        90.6,
+        93.9,
+        90.7,
+        88.4
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3658.6,
+      "unit": "$",
+      "change_pct": 1.11,
+      "history": [
+        3638.8,
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3658.6
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0695,
+      "unit": "",
+      "change_pct": -0.07,
+      "history": [
+        1.076,
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0695
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "brent",
+    "fed_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+    "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
+    "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+        "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
+        "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Italien: Das Krippenspiel in der Höhlenstadt",
+        "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
+        "link": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
+        "text": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston.",
+        "link": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+        "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
+        "text": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+        "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
+        "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+        "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+        "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+        "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
+        "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+        "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
+        "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+        "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: A strong Europe in a volatile world",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: EU Solidarity in action in 2026",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+        "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+        "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
+        "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
+        "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+        "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
+        "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
+        "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
+        "text": "An der Frankfurter Börse gelingt dem DAX eine kleine Weihnachtsrally. Er beendet den Handel mit dem fünften gewinnbringenden Tag in Folge. Verhaltene US-Konjunkturdaten taten dem keinen Abbruch.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja PreussEin ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen",
+      "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+      "text": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild)    –   Alle Rechte vorbehalten: IMAGO / Jens SchickeDie EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten b",
+      "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "2026: Das Jahr in Zahlen",
+      "text": "Hier kommt \"netzpolitik.org unwrapped\"    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Cooper HofmannHier kommen die ziemlich harten Zahlen zu netzpolitik.org im Jahr 2026. Wir haben zusammengesucht, was sich beziffern lässt: Klickzahlen, Newsletter-Abonnent:innen, aktu",
+      "link": "https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+      "text": "Das Gerät, das Einar Aufurths Mandant tragen muss, ist nicht ganz so mittelalterlich.    –   Vereinfachte Pixabay Lizenz: MasterTuxN. muss eine elektronische Fußfessel tragen. Er ist eines linksradikalen Brandanschlags mitverdächtig. Doch Ermittlungsmaßnahmen gegen ihn waren rech",
+      "link": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+      "text": "Die Datenschutzbeauftragten von Berlin und Baden-Württemberg: Meike Kamp und Tobias Keber    –   Alle Rechte vorbehalten: Annette Koroll und LfDI BWMehr Beschwerden, mehr Anfragen, mehr Datenpannen: Im Interview erklären zwei Landesdatenschutzbeauftragte, ob sie KI-generierte Bes",
+      "link": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
+      "text": "BSI-Präsidentin Claudia Plattner (Archivbild)    –   : IMAGO / Jürgen HeinrichDas Bundesamt für Sicherheit in der Informationstechnik sorgt sich um die Sicherheit der digitalen Brieftasche „d‑you“ und formuliert Nachbesserungen. Das Digitalministerium will zwischen den Jahren nac",
+      "link": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/"
+    }
+  ]
+}
