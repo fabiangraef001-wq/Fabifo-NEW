@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:14+00:00",
+  "updated": "2026-12-25T12:00+00:00",
   "etfs": [
     {
       "name": "L&G Gerd Kommer Multifactor",
@@ -217,16 +217,16 @@
       "category": "Aktie",
       "currency": "$",
       "key": "nvidia",
-      "price": 140.81,
-      "change_pct": 4.36,
+      "price": 141.83,
+      "change_pct": 0.72,
       "history": [
-        119.22,
         123.28,
         137.77,
         141.22,
         141.44,
         134.93,
-        140.81
+        140.81,
+        141.83
       ]
     }
   ]

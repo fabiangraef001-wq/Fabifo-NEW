@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:14+00:00",
+  "updated": "2026-12-25T12:00+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
@@ -18,39 +18,39 @@
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 27865.0,
+      "value": 28003.5,
       "unit": "Pkt.",
-      "change_pct": 1.22,
+      "change_pct": 0.5,
       "history": [
-        25728.5,
         26252.7,
         27406.3,
         27826.8,
         27897.9,
         27528.3,
-        27865.0
+        27865.0,
+        28003.5
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7378.4,
+      "value": 7430.9,
       "unit": "Pkt.",
-      "change_pct": 0.82,
+      "change_pct": 0.71,
       "history": [
-        6893.5,
         6974.1,
         7196.6,
         7301.3,
         7349.2,
         7318.1,
-        7378.4
+        7378.4,
+        7430.9
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 88.4,
+      "value": 90.8,
       "unit": "$",
-      "change_pct": -2.54,
+      "change_pct": 0.11,
       "history": [
         86.2,
         89.7,
@@ -58,14 +58,14 @@
         90.6,
         93.9,
         90.7,
-        88.4
+        90.8
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3658.6,
+      "value": 3646.7,
       "unit": "$",
-      "change_pct": 1.11,
+      "change_pct": 0.78,
       "history": [
         3638.8,
         3734.6,
@@ -73,22 +73,22 @@
         3635.9,
         3607.3,
         3618.6,
-        3658.6
+        3646.7
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0695,
+      "value": 1.0716,
       "unit": "",
-      "change_pct": -0.07,
+      "change_pct": 0.38,
       "history": [
-        1.076,
         1.0672,
         1.0731,
         1.0681,
         1.0707,
         1.0703,
-        1.0695
+        1.0675,
+        1.0716
       ]
     },
     "fed_rate": {
@@ -107,60 +107,82 @@
     }
   },
   "ticker_relevant": [
-    "dax",
-    "brent",
-    "fed_rate"
+    "brent"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-    "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
-    "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+    "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+    "text": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+    "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-        "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
-        "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+        "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+        "text": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+        "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Italien: Das Krippenspiel in der Höhlenstadt",
-        "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
-        "link": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html"
+        "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+        "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+        "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
-        "text": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston.",
-        "link": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html"
+        "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+        "text": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-        "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+        "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+        "text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
-        "text": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+        "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+        "text": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-        "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
-        "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
+        "title": "Harry Potter kehrt zurück - diesmal als Serie",
+        "text": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+        "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+        "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+        "text": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+        "link": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+        "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+        "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+        "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-        "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
+        "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
         "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
       },
       {
@@ -168,30 +190,6 @@
         "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
         "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
         "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-        "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
-        "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-        "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
-        "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
-        "link": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-        "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
       }
     ],
     "eu": [
@@ -238,34 +236,22 @@
         "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
         "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
         "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-        "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
-        "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
-        "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
-        "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
-        "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
-        "text": "An der Frankfurter Börse gelingt dem DAX eine kleine Weihnachtsrally. Er beendet den Handel mit dem fünften gewinnbringenden Tag in Folge. Verhaltene US-Konjunkturdaten taten dem keinen Abbruch.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+      "text": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das?    –   CC-BY 4.0: https://betterimagesofai.orgWeniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gesp",
+      "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+      "text": "Szene vom 37C3.    –   CC-BY-NC 2.0: Karol Roller, Bearbeitung: netzpolitik.orgStudierende stürzen einen Autokraten, Aktivist*innen entlarven einen Spitzel und Betriebsräte bekämpfen KI. Wer nicht zu den Vor-Ort-Besucher*innen gehört, kann viele Vorträge von Europas größtem Hacke",
+      "link": "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
@@ -289,18 +275,6 @@
       "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
       "text": "Das Gerät, das Einar Aufurths Mandant tragen muss, ist nicht ganz so mittelalterlich.    –   Vereinfachte Pixabay Lizenz: MasterTuxN. muss eine elektronische Fußfessel tragen. Er ist eines linksradikalen Brandanschlags mitverdächtig. Doch Ermittlungsmaßnahmen gegen ihn waren rech",
       "link": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
-      "text": "Die Datenschutzbeauftragten von Berlin und Baden-Württemberg: Meike Kamp und Tobias Keber    –   Alle Rechte vorbehalten: Annette Koroll und LfDI BWMehr Beschwerden, mehr Anfragen, mehr Datenpannen: Im Interview erklären zwei Landesdatenschutzbeauftragte, ob sie KI-generierte Bes",
-      "link": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
-      "text": "BSI-Präsidentin Claudia Plattner (Archivbild)    –   : IMAGO / Jürgen HeinrichDas Bundesamt für Sicherheit in der Informationstechnik sorgt sich um die Sicherheit der digitalen Brieftasche „d‑you“ und formuliert Nachbesserungen. Das Digitalministerium will zwischen den Jahren nac",
-      "link": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/"
     }
   ]
 }

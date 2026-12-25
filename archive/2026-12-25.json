@@ -1,0 +1,280 @@
+{
+  "updated": "2026-12-25T12:00+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26305.6,
+      "unit": "Pkt.",
+      "change_pct": 1.41,
+      "history": [
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 28003.5,
+      "unit": "Pkt.",
+      "change_pct": 0.5,
+      "history": [
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0,
+        28003.5
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7430.9,
+      "unit": "Pkt.",
+      "change_pct": 0.71,
+      "history": [
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4,
+        7430.9
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.8,
+      "unit": "$",
+      "change_pct": 0.11,
+      "history": [
+        86.2,
+        89.7,
+        90.0,
+        90.6,
+        93.9,
+        90.7,
+        90.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3646.7,
+      "unit": "$",
+      "change_pct": 0.78,
+      "history": [
+        3638.8,
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0716,
+      "unit": "",
+      "change_pct": 0.38,
+      "history": [
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0675,
+        1.0716
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+    "text": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+    "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+        "text": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+        "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+        "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+        "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+        "text": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
+        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+        "text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+        "text": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Harry Potter kehrt zurück - diesmal als Serie",
+        "text": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+        "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+        "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+        "text": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+        "link": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+        "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+        "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+        "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+        "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+        "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: A strong Europe in a volatile world",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: EU Solidarity in action in 2026",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+        "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+        "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+      "text": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das?    –   CC-BY 4.0: https://betterimagesofai.orgWeniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gesp",
+      "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+      "text": "Szene vom 37C3.    –   CC-BY-NC 2.0: Karol Roller, Bearbeitung: netzpolitik.orgStudierende stürzen einen Autokraten, Aktivist*innen entlarven einen Spitzel und Betriebsräte bekämpfen KI. Wer nicht zu den Vor-Ort-Besucher*innen gehört, kann viele Vorträge von Europas größtem Hacke",
+      "link": "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja PreussEin ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen",
+      "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+      "text": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild)    –   Alle Rechte vorbehalten: IMAGO / Jens SchickeDie EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten b",
+      "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "2026: Das Jahr in Zahlen",
+      "text": "Hier kommt \"netzpolitik.org unwrapped\"    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Cooper HofmannHier kommen die ziemlich harten Zahlen zu netzpolitik.org im Jahr 2026. Wir haben zusammengesucht, was sich beziffern lässt: Klickzahlen, Newsletter-Abonnent:innen, aktu",
+      "link": "https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+      "text": "Das Gerät, das Einar Aufurths Mandant tragen muss, ist nicht ganz so mittelalterlich.    –   Vereinfachte Pixabay Lizenz: MasterTuxN. muss eine elektronische Fußfessel tragen. Er ist eines linksradikalen Brandanschlags mitverdächtig. Doch Ermittlungsmaßnahmen gegen ihn waren rech",
+      "link": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/"
+    }
+  ]
+}
