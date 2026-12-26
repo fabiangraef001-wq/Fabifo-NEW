@@ -1,0 +1,282 @@
+{
+  "updated": "2026-12-26T11:31+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26305.6,
+      "unit": "Pkt.",
+      "change_pct": 1.41,
+      "history": [
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 28003.5,
+      "unit": "Pkt.",
+      "change_pct": 0.5,
+      "history": [
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0,
+        28003.5
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7430.9,
+      "unit": "Pkt.",
+      "change_pct": 0.71,
+      "history": [
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4,
+        7430.9
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.8,
+      "unit": "$",
+      "change_pct": 0.11,
+      "history": [
+        86.2,
+        89.7,
+        90.0,
+        90.6,
+        93.9,
+        90.7,
+        90.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3646.7,
+      "unit": "$",
+      "change_pct": 0.78,
+      "history": [
+        3638.8,
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0675,
+      "unit": "",
+      "change_pct": -0.26,
+      "history": [
+        1.076,
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0675
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "fed_rate",
+    "ecb_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+    "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
+    "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+        "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
+        "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+        "text": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
+        "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+        "text": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
+        "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+        "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
+        "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+        "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+        "text": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+        "text": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Finnland meldet Luftraumverletzung durch Russland",
+        "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+        "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+        "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+        "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+        "text": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+        "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+        "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+        "text": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace.\nThis time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: A strong Europe in a volatile world",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+        "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+        "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Widerstand gegen Überwachung: Zwei Leben für Grundrechte",
+      "text": "Proteste für Datenschutz wie im Jahr 1987 erscheinen heute weit weg.    –   Alle Rechte vorbehalten: IMAGO / teamworkChrista Wiese und Udo Kauß waren schon beim Protest gegen die Volkszählung in den 80er Jahren dabei – und sie kämpfen noch heute für Datenschutz. Weil der für sie ",
+      "link": "https://netzpolitik.org/2026/widerstand-gegen-ueberwachung-zwei-leben-fuer-grundrechte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+      "text": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das?    –   CC-BY 4.0: https://betterimagesofai.orgWeniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gesp",
+      "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+      "text": "Szene vom 37C3.    –   CC-BY-NC 2.0: Karol Roller, Bearbeitung: netzpolitik.orgStudierende stürzen einen Autokraten, Aktivist*innen entlarven einen Spitzel und Betriebsräte bekämpfen KI. Wer nicht zu den Vor-Ort-Besucher*innen gehört, kann viele Vorträge von Europas größtem Hacke",
+      "link": "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja PreussEin ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen",
+      "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+      "text": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild)    –   Alle Rechte vorbehalten: IMAGO / Jens SchickeDie EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten b",
+      "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/"
+    }
+  ]
+}
